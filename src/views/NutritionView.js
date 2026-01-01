@@ -34,6 +34,9 @@ import {
   TrendLineChart,
   YearlyHeatmap,
 } from '../components/WeeklySummaryChart';
+import { EnhancedAddFoodModal, FoodDetailModal } from '../components/FoodModals';
+import { MuscleHeatmap, MicronutrientDetailGraph, MacroDetailGraph } from '../components/AdvancedCharts';
+
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
@@ -593,6 +596,17 @@ const NutritionView = ({ state, dispatch }) => {
                 goals={state.user.goals}
                 showAll={true}
               />
+              <View style={{ marginTop: 20, paddingTop: 20, borderTopWidth: 1, borderTopColor: COLORS.surfaceLight }}>
+                <Text style={[styles.sectionTitle, { fontSize: 14 }]}>Verlauf & Details</Text>
+                <MicronutrientDetailGraph
+                  history={state.nutritionHistory}
+                  timeRange={timePeriod}
+                  goals={state.user.goals}
+                />
+              </View>
+            </Card>
+            <Card>
+              <MacroDetailGraph history={state.nutritionHistory} timeRange={timePeriod} goals={state.user.goals} />
             </Card>
 
             {/* Trend-Chart */}
@@ -657,10 +671,21 @@ const NutritionView = ({ state, dispatch }) => {
             </Card>
 
             {monthlyData.length > 0 && (
-              <Card>
-                <Text style={styles.sectionTitle}>Monatstrend</Text>
-                <TrendLineChart data={monthlyData} dataKey="avgKcal" color={COLORS.secondary} />
-              </Card>
+              <>
+                <Card>
+                  <Text style={styles.sectionTitle}>Monatstrend</Text>
+                  <TrendLineChart data={monthlyData} dataKey="avgKcal" color={COLORS.secondary} />
+                </Card>
+
+                <Card>
+                  <MacroDetailGraph history={state.nutritionHistory} timeRange={timePeriod} goals={state.user.goals} />
+                </Card>
+
+                <Card>
+                  <Text style={styles.sectionTitle}>Mikronährstoff-Verlauf</Text>
+                  <MicronutrientDetailGraph history={state.nutritionHistory} timeRange={timePeriod} goals={state.user.goals} />
+                </Card>
+              </>
             )}
           </>
         )}
@@ -686,6 +711,19 @@ const NutritionView = ({ state, dispatch }) => {
             <Card>
               <Text style={styles.sectionTitle}>Monatliche Durchschnitte</Text>
               <TrendLineChart data={yearlyData} dataKey="avgKcal" color={COLORS.primary} height={180} />
+            </Card>
+
+            <Card>
+              <Text style={styles.sectionTitle}>Mikronährstoff-Verlauf</Text>
+              <MicronutrientDetailGraph
+                history={state.nutritionHistory}
+                timeRange={timePeriod}
+                goals={state.user.goals}
+              />
+            </Card>
+
+            <Card>
+              <MacroDetailGraph history={state.nutritionHistory} timeRange={timePeriod} goals={state.user.goals} />
             </Card>
 
             <Card>
@@ -717,7 +755,7 @@ const NutritionView = ({ state, dispatch }) => {
       </ScrollView>
 
       {/* Modals */}
-      <AddFoodModal
+      <EnhancedAddFoodModal
         visible={modalOpen}
         onClose={() => setModalOpen(false)}
         onSave={handleSaveFood}

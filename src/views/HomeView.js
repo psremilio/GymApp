@@ -1,7 +1,7 @@
 import React, { useMemo } from 'react';
 import { ScrollView, StyleSheet, Text, View, TouchableOpacity, Dimensions } from 'react-native';
 import { Feather, MaterialCommunityIcons } from '@expo/vector-icons';
-import { COLORS } from '../logic/theme';
+import { COLORS, SPACING, RADIUS, SHADOWS, CHART_COLORS } from '../logic/theme';
 import { getSmartSuggestions, calculateDailySummary, analyzeDeficiencies } from '../logic/reducer';
 import Card from '../components/Card';
 import BodyModel from '../components/BodyModel';
@@ -9,424 +9,545 @@ import { ProgressRing } from '../components/WeeklySummaryChart';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
-// Quick Action Button
+// Quick Action Button - Minimalistischer
 const QuickAction = ({ icon, label, color, onPress }) => (
   <TouchableOpacity style={styles.quickAction} onPress={onPress} activeOpacity={0.7}>
-    <View style={[styles.quickActionIcon, { backgroundColor: `${color}15` }]}>
+    <View style={[styles.quickActionIcon, { backgroundColor: COLORS.surfaceLight }]}>
       <MaterialCommunityIcons name={icon} size={24} color={color} />
     </View>
     <Text style={styles.quickActionLabel}>{label}</Text>
   </TouchableOpacity>
 );
 
-// Streak Badge
+// Streak Badge - Eleganter
 const StreakBadge = ({ streak }) => {
   if (streak === 0) return null;
 
   return (
     <View style={styles.streakBadge}>
-      <MaterialCommunityIcons name="fire" size={16} color="#FF6B35" />
-      <Text style={styles.streakText}>{streak} Tage Streak</Text>
+      <MaterialCommunityIcons name="fire" size={14} color={COLORS.danger} />
+      <Text style={styles.streakText}>{streak}</Text>
     </View>
   );
 };
 
 const HomeView = ({ state, dispatch, setView }) => {
-  // Tagesübersicht
   const todaySummary = useMemo(() =>
     calculateDailySummary(state.foodLog), [state.foodLog]);
 
-  // Kalorien-Fortschritt
   const kcalProgress = Math.min(todaySummary.kcal / state.user.goals.kcal, 1);
-  const remainingKcal = Math.max(state.user.goals.kcal - todaySummary.kcal, 0);
 
-  // Smart Suggestion
   const suggestion = useMemo(() =>
     getSmartSuggestions(state.foodLog, state.user.goals, state.foodDB),
     [state.foodLog, state.foodDB]);
 
-  // Deficiency Check
   const deficiencyData = useMemo(() =>
     analyzeDeficiencies(state.nutritionHistory, state.user.goals, 7),
     [state.nutritionHistory, state.user.goals]);
 
   const hasDeficiencies = deficiencyData.deficiencies?.length > 0;
-
-  // Letzte Workouts zählen
   const lastWorkoutIntensity = Object.keys(state.muscleIntensity).length > 0;
 
-  // Streak berechnen (vereinfacht)
   const streak = useMemo(() => {
-    let count = 0;
+    if (!state.history || state.history.length === 0) return 0;
+
+    // Sortiere workouts nach Datum (neueste zuerst)
+    const sortedWorkouts = [...state.history].sort((a, b) =>
+      new Date(b.endTime || b.date) - new Date(a.endTime || a.date)
+    );
+
+    let currentStreak = 0;
     const today = new Date();
     today.setHours(0, 0, 0, 0);
 
-    for (let i = 0; i < 365; i++) {
-      const checkDate = new Date(today);
-      checkDate.setDate(checkDate.getDate() - i);
-      const dateKey = checkDate.toISOString().split('T')[0];
+    // Helper: Datum auf Mitternacht setzen
+    const getDateOnly = (d) => {
+      const date = new Date(d);
+      date.setHours(0, 0, 0, 0);
+      return date;
+    };
 
-      const hasFood = (state.nutritionHistory[dateKey] || []).length > 0;
-      const hasWorkout = state.history.some(w => {
-        const wDate = new Date(w.endTime);
-        wDate.setHours(0, 0, 0, 0);
-        return wDate.getTime() === checkDate.getTime();
+    // Prüfe ob es heute oder gestern ein Workout gab
+    const latestWorkoutDate = getDateOnly(sortedWorkouts[0].endTime || sortedWorkouts[0].date);
+    const yesterday = new Date(today);
+    yesterday.setDate(yesterday.getDate() - 1);
+
+    // Wenn das letzte Workout weder heute noch gestern war, ist der Streak 0
+    if (latestWorkoutDate < yesterday) return 0;
+
+    // Berechne Streak
+    let checkDate = latestWorkoutDate.getTime() === today.getTime() ? today : yesterday;
+
+    for (let i = 0; i < 365; i++) {
+      const hasWorkout = sortedWorkouts.some(w => {
+        const workoutDate = getDateOnly(w.endTime || w.date);
+        return workoutDate.getTime() === checkDate.getTime();
       });
 
-      if (hasFood || hasWorkout) {
-        count++;
-      } else if (i > 0) {
+      if (hasWorkout) {
+        currentStreak++;
+        checkDate.setDate(checkDate.getDate() - 1);
+      } else {
         break;
       }
     }
 
-    return count;
-  }, [state.nutritionHistory, state.history]);
+    return currentStreak;
+  }, [state.history]);
 
-  // PR Anzahl
   const prCount = Object.values(state.prs).reduce((acc, pr) =>
     acc + Object.keys(pr.repPRs || {}).length + (pr.maxWeight > 0 ? 1 : 0), 0);
 
   return (
-    <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 120 }} showsVerticalScrollIndicator={false}>
+    <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 100 }} showsVerticalScrollIndicator={false}>
       {/* Header */}
       <View style={styles.header}>
         <View>
-          <Text style={styles.greeting}>Willkommen zurück,</Text>
-          <Text style={styles.username}>{state.user.name} 💪</Text>
+          <Text style={styles.greeting}>Guten Tag,</Text>
+          <Text style={styles.username}>{state.user.name}</Text>
         </View>
         <View style={styles.headerRight}>
           <StreakBadge streak={streak} />
-          <View style={styles.profileBtn}>
-            <Feather name="user" size={22} color={COLORS.text} />
-          </View>
-        </View>
-      </View>
-
-      {/* Quick Stats */}
-      <View style={styles.quickStatsRow}>
-        <Card style={styles.quickStatCard} onPress={() => setView('nutrition')}>
-          <View style={styles.quickStatHeader}>
-            <Text style={styles.quickStatLabel}>Heute</Text>
-            {kcalProgress >= 0.9 && (
-              <MaterialCommunityIcons name="check-circle" size={16} color={COLORS.success} />
-            )}
-          </View>
-          <ProgressRing
-            value={todaySummary.kcal}
-            maxValue={state.user.goals.kcal}
-            size={70}
-            color={kcalProgress >= 0.9 ? COLORS.success : COLORS.primary}
-          />
-          <Text style={styles.quickStatValue}>{todaySummary.kcal}</Text>
-          <Text style={styles.quickStatUnit}>von {state.user.goals.kcal} kcal</Text>
-        </Card>
-
-        <Card style={styles.quickStatCard} onPress={() => setView('stats')}>
-          <View style={styles.quickStatHeader}>
-            <Text style={styles.quickStatLabel}>Rekorde</Text>
-            <MaterialCommunityIcons name="trophy" size={16} color={COLORS.success} />
-          </View>
-          <Text style={styles.bigStatValue}>{prCount}</Text>
-          <Text style={styles.quickStatUnit}>PRs gesetzt</Text>
-          <View style={styles.workoutCount}>
-            <Text style={styles.workoutCountValue}>{state.history.length}</Text>
-            <Text style={styles.workoutCountLabel}>Workouts</Text>
-          </View>
-        </Card>
-      </View>
-
-      {/* Makro-Übersicht */}
-      <Card>
-        <View style={styles.macroHeader}>
-          <Text style={styles.sectionTitle}>Makros heute</Text>
-          <TouchableOpacity onPress={() => setView('nutrition')}>
-            <Text style={styles.sectionLink}>Details</Text>
+          <TouchableOpacity onPress={() => setView('settings')} style={styles.profileBtn}>
+            <Text style={{ color: COLORS.primary, fontWeight: 'bold', fontSize: 16 }}>
+              {state.user.name.charAt(0).toUpperCase()}
+            </Text>
           </TouchableOpacity>
         </View>
-        <View style={styles.macroRow}>
-          <View style={styles.macroItem}>
-            <View style={[styles.macroDot, { backgroundColor: COLORS.chart.p }]} />
-            <View style={styles.macroInfo}>
-              <Text style={styles.macroName}>Protein</Text>
-              <Text style={styles.macroValue}>{Math.round(todaySummary.p)}g</Text>
-            </View>
-            <View style={styles.macroBar}>
-              <View style={[styles.macroBarFill, { width: `${Math.min((todaySummary.p / state.user.goals.p) * 100, 100)}%`, backgroundColor: COLORS.chart.p }]} />
-            </View>
-          </View>
-          <View style={styles.macroItem}>
-            <View style={[styles.macroDot, { backgroundColor: COLORS.chart.c }]} />
-            <View style={styles.macroInfo}>
-              <Text style={styles.macroName}>Carbs</Text>
-              <Text style={styles.macroValue}>{Math.round(todaySummary.c)}g</Text>
-            </View>
-            <View style={styles.macroBar}>
-              <View style={[styles.macroBarFill, { width: `${Math.min((todaySummary.c / state.user.goals.c) * 100, 100)}%`, backgroundColor: COLORS.chart.c }]} />
-            </View>
-          </View>
-          <View style={styles.macroItem}>
-            <View style={[styles.macroDot, { backgroundColor: COLORS.chart.f }]} />
-            <View style={styles.macroInfo}>
-              <Text style={styles.macroName}>Fett</Text>
-              <Text style={styles.macroValue}>{Math.round(todaySummary.f)}g</Text>
-            </View>
-            <View style={styles.macroBar}>
-              <View style={[styles.macroBarFill, { width: `${Math.min((todaySummary.f / state.user.goals.f) * 100, 100)}%`, backgroundColor: COLORS.chart.f }]} />
-            </View>
-          </View>
-        </View>
-      </Card>
+      </View>
 
-      {/* Deficiency Warning */}
-      {hasDeficiencies && (
-        <Card style={styles.warningCard} onPress={() => setView('nutrition')}>
-          <View style={styles.warningContent}>
-            <MaterialCommunityIcons name="alert-circle" size={28} color={COLORS.warning} />
-            <View style={styles.warningText}>
-              <Text style={styles.warningTitle}>Nährstoffmängel erkannt</Text>
-              <Text style={styles.warningSubtitle}>
-                {deficiencyData.deficiencies.length} Nährstoffe unter Ziel
-              </Text>
-            </View>
-            <Feather name="chevron-right" size={24} color={COLORS.textSec} />
-          </View>
-        </Card>
-      )}
 
-      {/* Smart Coach */}
-      <Text style={styles.sectionTitle}>Smart Coach</Text>
-      <Card
-        style={[styles.suggestionCard, { borderLeftColor: suggestion.color }]}
-        onPress={() => suggestion.food && dispatch({ type: 'ADD_FOOD', payload: suggestion.food })}
-      >
-        <MaterialCommunityIcons name={suggestion.icon} size={32} color={suggestion.color} />
-        <View style={styles.suggestionText}>
-          <Text style={styles.suggestionTitle}>{suggestion.title}</Text>
-          <Text style={styles.suggestionSubtitle}>{suggestion.text}</Text>
-        </View>
-        {suggestion.food && (
-          <View style={styles.suggestionAction}>
-            <Feather name="plus" size={20} color={COLORS.primary} />
-          </View>
-        )}
-      </Card>
-
-      {/* Quick Actions */}
-      <Text style={styles.sectionTitle}>Schnellaktionen</Text>
-      <View style={styles.quickActionsRow}>
-        <QuickAction
-          icon="dumbbell"
-          label="Workout"
-          color={COLORS.primary}
-          onPress={() => setView('planner')}
-        />
-        <QuickAction
-          icon="food-apple"
-          label="Essen"
-          color={COLORS.success}
+      {/* Hero Stats Card */}
+      <View style={styles.heroRow}>
+        <TouchableOpacity
+          style={[styles.heroCard, styles.caloriesCard]}
+          activeOpacity={0.9}
           onPress={() => setView('nutrition')}
-        />
-        <QuickAction
-          icon="chart-line"
-          label="Stats"
-          color={COLORS.secondary}
-          onPress={() => setView('stats')}
-        />
-        <QuickAction
-          icon="calendar-check"
-          label="Planen"
-          color="#9B59B6"
-          onPress={() => setView('planner')}
-        />
+        >
+          <View style={styles.heroHeader}>
+            <Text style={styles.heroTitle}>Kalorien</Text>
+            <Feather name="activity" size={16} color={COLORS.textSec} />
+          </View>
+          <View style={styles.ringContainer}>
+            <ProgressRing
+              value={todaySummary.kcal}
+              maxValue={state.user.goals.kcal}
+              size={80}
+              strokeWidth={8}
+              color={COLORS.primary}
+            />
+            <View style={styles.ringInner}>
+              <Text style={styles.ringValue}>{Math.round(Math.max(state.user.goals.kcal - todaySummary.kcal, 0))}</Text>
+              <Text style={styles.ringLabel}>übrig</Text>
+            </View>
+          </View>
+          <View style={styles.heroFooter}>
+            <Text style={styles.heroFooterText}>{todaySummary.kcal} / {state.user.goals.kcal} kcal</Text>
+          </View>
+        </TouchableOpacity>
+
+        <View style={styles.rightColumn}>
+          <TouchableOpacity
+            style={[styles.heroCard, styles.miniCard]}
+            onPress={() => setView('stats')}
+          >
+            <View style={styles.miniCardIcon}>
+              <MaterialCommunityIcons name="trophy-outline" size={20} color={COLORS.secondary} />
+            </View>
+            <Text style={styles.miniCardValue}>{prCount}</Text>
+            <Text style={styles.miniCardLabel}>Personal Records</Text>
+          </TouchableOpacity>
+
+          <TouchableOpacity
+            style={[styles.heroCard, styles.miniCard]}
+            onPress={() => setView('planner')}
+          >
+            <View style={[styles.miniCardIcon, { backgroundColor: COLORS.surfaceLight }]}>
+              <MaterialCommunityIcons name="dumbbell" size={20} color={COLORS.accent} />
+            </View>
+            <Text style={styles.miniCardValue}>{state.history.length}</Text>
+            <Text style={styles.miniCardLabel}>Workouts Done</Text>
+          </TouchableOpacity>
+        </View>
       </View>
 
-      {/* Letzte Intensität */}
-      {lastWorkoutIntensity && (
-        <>
-          <Text style={styles.sectionTitle}>Letzte Trainingsintensität</Text>
-          <Card>
-            <BodyModel muscleIntensity={state.muscleIntensity} size="small" />
-            <View style={styles.intensityLegend}>
-              <View style={styles.intensityLegendItem}>
-                <View style={[styles.intensityDot, { backgroundColor: COLORS.surfaceLight }]} />
-                <Text style={styles.intensityLabel}>Wenig</Text>
-              </View>
-              <View style={styles.intensityLegendItem}>
-                <View style={[styles.intensityDot, { backgroundColor: COLORS.primary }]} />
-                <Text style={styles.intensityLabel}>Viel</Text>
-              </View>
-            </View>
-          </Card>
-        </>
-      )}
+      {/* Makros Simple Bar */}
+      <View style={styles.sectionHeader}>
+        <Text style={styles.sectionTitle}>Deine Ernährung</Text>
+        <TouchableOpacity onPress={() => setView('nutrition')}>
+          <Text style={styles.sectionLink}>Details</Text>
+        </TouchableOpacity>
+      </View>
 
-      {/* Letzte Workouts */}
-      <Text style={styles.sectionTitle}>Letzte Workouts</Text>
-      {state.history.length === 0 ? (
-        <Card style={styles.emptyCard}>
-          <MaterialCommunityIcons name="dumbbell" size={40} color={COLORS.surfaceLight} />
-          <Text style={styles.emptyText}>Noch keine Workouts absolviert</Text>
-          <TouchableOpacity style={styles.emptyButton} onPress={() => setView('planner')}>
-            <Text style={styles.emptyButtonText}>Jetzt starten</Text>
-          </TouchableOpacity>
-        </Card>
-      ) : (
-        state.history.slice(-3).reverse().map((w, i) => {
-          const exerciseCount = Object.keys(w.logs || {}).length;
-          const totalVolume = Object.values(w.logs || {}).reduce((acc, sets) => {
-            return acc + sets.reduce((setAcc, set) => {
-              return setAcc + (parseFloat(set.weight) || 0) * (parseInt(set.reps) || 0);
-            }, 0);
-          }, 0);
+      <View style={styles.macroContainer}>
+        {['p', 'c', 'f'].map((macro) => {
+          // Mapping short keys to full names and colors
+          const map = {
+            p: { label: 'Protein', color: CHART_COLORS.p, goal: state.user.goals.p },
+            c: { label: 'Carbs', color: CHART_COLORS.c, goal: state.user.goals.c },
+            f: { label: 'Fett', color: CHART_COLORS.f, goal: state.user.goals.f }
+          };
+          const item = map[macro];
+          const current = todaySummary[macro];
+          const percent = Math.min((current / item.goal) * 100, 100);
 
           return (
-            <Card key={i} style={styles.workoutCard}>
-              <View style={styles.workoutDate}>
-                <Text style={styles.workoutDay}>{new Date(w.endTime).getDate()}</Text>
-                <Text style={styles.workoutMonth}>
-                  {['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'][new Date(w.endTime).getMonth()]}
-                </Text>
+            <View key={macro} style={styles.macroRow}>
+              <View style={styles.macroInfo}>
+                <Text style={styles.macroLabel}>{item.label}</Text>
+                <Text style={styles.macroValue}>{Math.round(current)}<Text style={styles.macroGoal}>/{item.goal}g</Text></Text>
               </View>
-              <View style={styles.workoutInfo}>
-                <Text style={styles.workoutName}>{w.name}</Text>
-                <Text style={styles.workoutMeta}>{exerciseCount} Übungen • {w.duration || 0} min</Text>
+              <View style={styles.progressBarBg}>
+                <View style={[styles.progressBarFill, { width: `${percent}%`, backgroundColor: item.color }]} />
               </View>
-              <View style={styles.workoutVolume}>
-                <Text style={styles.workoutVolumeValue}>{Math.round(totalVolume / 1000)}k</Text>
-                <Text style={styles.workoutVolumeLabel}>Vol.</Text>
-              </View>
-            </Card>
+            </View>
           );
-        })
+        })}
+      </View>
+
+      {/* Smart Suggestions */}
+      {suggestion.food && (
+        <TouchableOpacity
+          style={styles.aiCard}
+          onPress={() => dispatch({ type: 'ADD_FOOD', payload: suggestion.food })}
+        >
+          <View style={[styles.aiIcon, { backgroundColor: `${suggestion.color}20` }]}>
+            <MaterialCommunityIcons name="robot" size={24} color={suggestion.color} />
+          </View>
+          <View style={styles.aiContent}>
+            <Text style={styles.aiTitle}>Smart Coach Empfehlung</Text>
+            <Text style={styles.aiText}>{suggestion.text}</Text>
+          </View>
+          <Feather name="plus-circle" size={24} color={COLORS.textSec} />
+        </TouchableOpacity>
       )}
+
+      {/* Quick Actions */}
+      <Text style={styles.sectionTitle}>Quick Actions</Text>
+      <View style={styles.actionGrid}>
+        <QuickAction icon="plus" label="Loggen" color={COLORS.primary} onPress={() => setView('nutrition')} />
+        <QuickAction icon="dumbbell" label="Starten" color={COLORS.secondary} onPress={() => setView('planner')} />
+        <QuickAction icon="chart-bar" label="Analyse" color={COLORS.accent} onPress={() => setView('stats')} />
+        <QuickAction icon="calendar" label="Planen" color={COLORS.success} onPress={() => setView('planner')} />
+      </View>
+
+      {/* Recent Workouts */}
+      <Text style={styles.sectionTitle}>Letzte Aktivität</Text>
+      {state.history.length === 0 ? (
+        <View style={styles.emptyState}>
+          <MaterialCommunityIcons name="timer-sand-empty" size={32} color={COLORS.textSec} />
+          <Text style={styles.emptyStateText}>Noch keine Historie.</Text>
+        </View>
+      ) : (
+        state.history.slice(-3).reverse().map((w, i) => (
+          <View key={i} style={styles.historyItem}>
+            <View style={styles.historyIcon}>
+              <MaterialCommunityIcons name="check" size={16} color={COLORS.bg} />
+            </View>
+            <View style={{ flex: 1 }}>
+              <Text style={styles.historyTitle}>{w.name}</Text>
+              <Text style={styles.historySubtitle}>{new Date(w.endTime).toLocaleDateString()} • {w.duration || 45} min</Text>
+            </View>
+            <Text style={styles.historyVolume}>{Object.keys(w.logs || {}).length} Übungen</Text>
+          </View>
+        ))
+      )}
+
     </ScrollView>
   );
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: COLORS.bg, padding: 20 },
-  header: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 24 },
-  headerRight: { flexDirection: 'row', alignItems: 'center', gap: 12 },
-  greeting: { color: COLORS.textSec, fontSize: 14 },
-  username: { color: COLORS.text, fontSize: 26, fontWeight: 'bold' },
+  container: {
+    flex: 1,
+    backgroundColor: COLORS.bg,
+    padding: SPACING.m,
+  },
+  header: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: SPACING.l,
+    marginTop: SPACING.s,
+  },
+  greeting: {
+    color: COLORS.textSec,
+    fontSize: 14,
+    fontFamily: 'System',
+  },
+  username: {
+    color: COLORS.text,
+    fontSize: 24,
+    fontWeight: '700',
+    letterSpacing: -0.5,
+  },
+  headerRight: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: SPACING.m,
+  },
   profileBtn: {
-    width: 42,
-    height: 42,
-    borderRadius: 21,
-    backgroundColor: COLORS.surface,
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    backgroundColor: COLORS.surfaceLight,
     alignItems: 'center',
     justifyContent: 'center',
     borderWidth: 1,
-    borderColor: COLORS.surfaceLight
+    borderColor: COLORS.border,
   },
   streakBadge: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: 'rgba(255,107,53,0.15)',
-    paddingHorizontal: 10,
-    paddingVertical: 6,
-    borderRadius: 20,
+    backgroundColor: COLORS.surfaceLight,
+    paddingHorizontal: 8,
+    paddingVertical: 4,
+    borderRadius: RADIUS.pill,
+    gap: 4,
   },
-  streakText: { color: '#FF6B35', fontWeight: '600', fontSize: 12, marginLeft: 4 },
+  streakText: {
+    color: COLORS.text,
+    fontWeight: 'bold',
+    fontSize: 12,
+  },
 
-  // Quick Stats
-  quickStatsRow: { flexDirection: 'row', gap: 12, marginBottom: 8 },
-  quickStatCard: { flex: 1, alignItems: 'center', paddingVertical: 16 },
-  quickStatHeader: { flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: 8 },
-  quickStatLabel: { color: COLORS.textSec, fontSize: 12, textTransform: 'uppercase' },
-  quickStatValue: { color: COLORS.text, fontSize: 22, fontWeight: 'bold', marginTop: 8 },
-  quickStatUnit: { color: COLORS.textSec, fontSize: 11 },
-  bigStatValue: { color: COLORS.success, fontSize: 36, fontWeight: 'bold', marginTop: 4 },
-  workoutCount: { flexDirection: 'row', alignItems: 'center', marginTop: 8, gap: 4 },
-  workoutCountValue: { color: COLORS.text, fontWeight: 'bold' },
-  workoutCountLabel: { color: COLORS.textSec, fontSize: 12 },
+  // Hero Section
+  heroRow: {
+    flexDirection: 'row',
+    gap: SPACING.m,
+    height: 180,
+    marginBottom: SPACING.l,
+  },
+  heroCard: {
+    backgroundColor: COLORS.surface,
+    borderRadius: RADIUS.l,
+    padding: SPACING.m,
+    ...SHADOWS.small,
+  },
+  caloriesCard: {
+    flex: 1.2,
+    justifyContent: 'space-between',
+  },
+  rightColumn: {
+    flex: 0.8,
+    gap: SPACING.m,
+  },
+  miniCard: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'flex-start',
+  },
 
-  // Macros
-  macroHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 },
-  macroRow: { gap: 12 },
-  macroItem: { flexDirection: 'row', alignItems: 'center' },
-  macroDot: { width: 10, height: 10, borderRadius: 5, marginRight: 10 },
-  macroInfo: { width: 80 },
-  macroName: { color: COLORS.textSec, fontSize: 12 },
-  macroValue: { color: COLORS.text, fontWeight: 'bold' },
-  macroBar: { flex: 1, height: 8, backgroundColor: COLORS.surfaceLight, borderRadius: 4, marginLeft: 12, overflow: 'hidden' },
-  macroBarFill: { height: '100%', borderRadius: 4 },
+  heroHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    width: '100%',
+  },
+  heroTitle: {
+    color: COLORS.textSec,
+    fontSize: 12,
+    fontWeight: '600',
+    textTransform: 'uppercase',
+  },
+  ringContainer: {
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginVertical: 4,
+    position: 'relative',
+  },
+  ringInner: {
+    position: 'absolute',
+    alignItems: 'center',
+  },
+  ringValue: {
+    color: COLORS.text,
+    fontSize: 18,
+    fontWeight: 'bold',
+  },
+  ringLabel: {
+    color: COLORS.textSec,
+    fontSize: 10,
+  },
+  heroFooter: {
+    alignItems: 'center',
+  },
+  heroFooterText: {
+    color: COLORS.textSec,
+    fontSize: 11,
+  },
 
-  // Section
-  sectionTitle: { color: COLORS.text, fontSize: 18, fontWeight: 'bold', marginBottom: 12, marginTop: 16 },
-  sectionLink: { color: COLORS.secondary, fontSize: 13, fontWeight: '500' },
-
-  // Warning
-  warningCard: { borderLeftWidth: 4, borderLeftColor: COLORS.warning },
-  warningContent: { flexDirection: 'row', alignItems: 'center' },
-  warningText: { flex: 1, marginLeft: 12 },
-  warningTitle: { color: COLORS.text, fontWeight: 'bold' },
-  warningSubtitle: { color: COLORS.textSec, fontSize: 12, marginTop: 2 },
-
-  // Suggestion
-  suggestionCard: { flexDirection: 'row', alignItems: 'center', borderLeftWidth: 4 },
-  suggestionText: { flex: 1, marginLeft: 14 },
-  suggestionTitle: { color: COLORS.text, fontSize: 15, fontWeight: 'bold' },
-  suggestionSubtitle: { color: COLORS.textSec, fontSize: 13, marginTop: 2 },
-  suggestionAction: {
-    width: 36,
-    height: 36,
-    borderRadius: 18,
+  miniCardIcon: {
+    width: 32,
+    height: 32,
+    borderRadius: 16,
     backgroundColor: COLORS.surfaceLight,
     alignItems: 'center',
-    justifyContent: 'center'
+    justifyContent: 'center',
+    marginBottom: 8,
+  },
+  miniCardValue: {
+    color: COLORS.text,
+    fontSize: 20,
+    fontWeight: 'bold',
+  },
+  miniCardLabel: {
+    color: COLORS.textSec,
+    fontSize: 11,
+  },
+
+  // Macros
+  sectionHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: SPACING.m,
+  },
+  sectionTitle: {
+    color: COLORS.text,
+    fontSize: 18,
+    fontWeight: '700',
+    marginTop: SPACING.s,
+  },
+  sectionLink: {
+    color: COLORS.primary,
+    fontSize: 12,
+    fontWeight: '600',
+  },
+  macroContainer: {
+    backgroundColor: COLORS.surface,
+    padding: SPACING.m,
+    borderRadius: RADIUS.l,
+    gap: SPACING.m,
+    marginBottom: SPACING.l,
+  },
+  macroRow: {
+    gap: 6,
+  },
+  macroInfo: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+  },
+  macroLabel: {
+    color: COLORS.textSec,
+    fontSize: 12,
+  },
+  macroValue: {
+    color: COLORS.text,
+    fontWeight: '600',
+    fontSize: 12,
+  },
+  macroGoal: {
+    color: COLORS.textSec,
+    fontWeight: '400',
+  },
+  progressBarBg: {
+    height: 6,
+    backgroundColor: COLORS.surfaceLight,
+    borderRadius: RADIUS.pill,
+    overflow: 'hidden',
+  },
+  progressBarFill: {
+    height: '100%',
+    borderRadius: RADIUS.pill,
+  },
+
+  // AI Card
+  aiCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: COLORS.surface,
+    padding: SPACING.m,
+    borderRadius: RADIUS.l,
+    borderWidth: 1,
+    borderColor: 'rgba(212, 255, 0, 0.1)', // Primary transparent
+    marginBottom: SPACING.l,
+    gap: SPACING.m,
+  },
+  aiIcon: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  aiContent: {
+    flex: 1,
+  },
+  aiTitle: {
+    color: COLORS.primary, // Using primary color for AI title
+    fontSize: 12,
+    fontWeight: '700',
+    marginBottom: 2,
+  },
+  aiText: {
+    color: COLORS.text,
+    fontSize: 13,
+    lineHeight: 18,
   },
 
   // Quick Actions
-  quickActionsRow: { flexDirection: 'row', justifyContent: 'space-between' },
-  quickAction: { alignItems: 'center', width: (SCREEN_WIDTH - 70) / 4 },
+  actionGrid: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    marginVertical: SPACING.m,
+  },
+  quickAction: {
+    alignItems: 'center',
+    gap: 8,
+    width: (SCREEN_WIDTH - SPACING.m * 2) / 4,
+  },
   quickActionIcon: {
-    width: 52,
-    height: 52,
-    borderRadius: 16,
+    width: 48,
+    height: 48,
+    borderRadius: 18,
     alignItems: 'center',
     justifyContent: 'center',
-    marginBottom: 6
   },
-  quickActionLabel: { color: COLORS.textSec, fontSize: 11, fontWeight: '500' },
-
-  // Intensity Legend
-  intensityLegend: { flexDirection: 'row', justifyContent: 'center', gap: 20, marginTop: 8 },
-  intensityLegendItem: { flexDirection: 'row', alignItems: 'center' },
-  intensityDot: { width: 12, height: 12, borderRadius: 6, marginRight: 6 },
-  intensityLabel: { color: COLORS.textSec, fontSize: 12 },
-
-  // Empty State
-  emptyCard: { alignItems: 'center', paddingVertical: 30 },
-  emptyText: { color: COLORS.textSec, marginTop: 12 },
-  emptyButton: {
-    marginTop: 16,
-    backgroundColor: COLORS.primary,
-    paddingHorizontal: 20,
-    paddingVertical: 10,
-    borderRadius: 10
+  quickActionLabel: {
+    color: COLORS.textSec,
+    fontSize: 11,
+    fontWeight: '500',
   },
-  emptyButtonText: { color: COLORS.bg, fontWeight: 'bold' },
 
-  // Workout Card
-  workoutCard: { flexDirection: 'row', alignItems: 'center', marginBottom: 8 },
-  workoutDate: {
-    width: 50,
-    height: 50,
-    backgroundColor: COLORS.surfaceLight,
-    borderRadius: 12,
+  // History
+  historyItem: {
+    flexDirection: 'row',
     alignItems: 'center',
-    justifyContent: 'center'
+    paddingVertical: SPACING.m,
+    borderBottomWidth: 1,
+    borderBottomColor: COLORS.surfaceLight,
+    gap: SPACING.m,
   },
-  workoutDay: { color: COLORS.text, fontSize: 18, fontWeight: 'bold' },
-  workoutMonth: { color: COLORS.textSec, fontSize: 10, textTransform: 'uppercase' },
-  workoutInfo: { flex: 1, marginHorizontal: 12 },
-  workoutName: { color: COLORS.text, fontSize: 15, fontWeight: '600' },
-  workoutMeta: { color: COLORS.textSec, fontSize: 12, marginTop: 2 },
-  workoutVolume: { alignItems: 'center' },
-  workoutVolumeValue: { color: COLORS.primary, fontSize: 18, fontWeight: 'bold' },
-  workoutVolumeLabel: { color: COLORS.textSec, fontSize: 10 },
+  historyIcon: {
+    width: 32,
+    height: 32,
+    borderRadius: 16,
+    backgroundColor: COLORS.success,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  historyTitle: {
+    color: COLORS.text,
+    fontWeight: '600',
+    fontSize: 14,
+  },
+  historySubtitle: {
+    color: COLORS.textSec,
+    fontSize: 12,
+    marginTop: 2,
+  },
+  historyVolume: {
+    color: COLORS.textSec,
+    fontSize: 12,
+  },
+  emptyState: {
+    alignItems: 'center',
+    padding: SPACING.xl,
+    gap: SPACING.s,
+  },
+  emptyStateText: {
+    color: COLORS.textSec,
+  }
 });
 
 export default HomeView;

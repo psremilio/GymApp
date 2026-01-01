@@ -14,9 +14,13 @@ import { Feather, MaterialCommunityIcons } from '@expo/vector-icons';
 import { COLORS } from '../logic/theme';
 import { EXERCISE_DB, WORKOUT_TEMPLATES, MUSCLE_GROUPS } from '../logic/database';
 import { getAlternatives } from '../logic/helpers';
+import { DETAILED_MUSCLES, EXERCISE_MUSCLE_WEIGHTS, calculateMuscleHeatmap } from '../logic/muscleData';
 import Card from '../components/Card';
 import Button from '../components/Button';
 import BodyModel, { InteractiveBodyModel } from '../components/BodyModel';
+import { DetailedMuscleSelector } from '../components/DetailedMuscleSelector';
+import { MuscleHeatmap } from '../components/AdvancedCharts';
+
 
 // Übungsvorschlag-Komponente
 const ExerciseSuggestions = ({ selectedMuscles, exercises, onStartExercise, onStartWorkout, prs }) => {
@@ -270,8 +274,9 @@ const AlternativesModal = ({ visible, onClose, exercise, alternatives, onSelect 
 };
 
 // Hauptkomponente
-const PlannerView = ({ state, onStart }) => {
-  const [selectedMuscles, setSelectedMuscles] = useState([]);
+const PlannerView = ({ state, dispatch, onStart }) => {
+  const [selectedMuscleMap, setSelectedMuscleMap] = useState({});
+  const selectedMuscles = useMemo(() => Object.keys(selectedMuscleMap), [selectedMuscleMap]);
   const [searchQuery, setSearchQuery] = useState('');
   const [viewMode, setViewMode] = useState('body'); // 'body', 'templates', 'search'
   const [planModalOpen, setPlanModalOpen] = useState(false);
@@ -317,7 +322,9 @@ const PlannerView = ({ state, onStart }) => {
 
   const handleSetTrainingPlan = (day, workoutId) => {
     // Dispatch action to update training plan
-    // For now, we'll just close the modal
+    if (dispatch) {
+      dispatch({ type: 'SET_TRAINING_PLAN', payload: { day, workoutId } });
+    }
   };
 
   // Heutiger Workout-Vorschlag
@@ -467,12 +474,11 @@ const PlannerView = ({ state, onStart }) => {
             {/* Interaktives Body Model */}
             <Card>
               <Text style={styles.cardTitle}>Wähle Muskelgruppen</Text>
-              <Text style={styles.cardSubtitle}>Tippe auf die Körperteile, die du trainieren möchtest</Text>
-              <InteractiveBodyModel
-                selectedMuscles={selectedMuscles}
-                onSelectMuscle={setSelectedMuscles}
+              <Text style={styles.cardSubtitle}>Wähle detaillierte Bereiche aus</Text>
+              <DetailedMuscleSelector
+                selectedMuscles={selectedMuscleMap}
+                onSelectionChange={setSelectedMuscleMap}
                 muscleIntensity={state.muscleIntensity}
-                multiSelect={true}
               />
             </Card>
 

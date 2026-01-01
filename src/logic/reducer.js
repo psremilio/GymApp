@@ -47,6 +47,7 @@ export const initialState = {
   activeWorkout: null,
   foodDB: FOOD_DB_EXTENDED,
   muscleIntensity: {},
+  customExercises: [],
   // Trainingsplan
   trainingPlan: {
     monday: null,
@@ -312,6 +313,29 @@ export function appReducer(state, action) {
   const today = getDateKey();
 
   switch (action.type) {
+    // NEUE ACTION: Gespeicherte Daten laden
+    case 'LOAD_SAVED_DATA': {
+      const { user, nutritionHistory, foodLog, history, prs, trainingPlan, muscleIntensity } = action.payload;
+      return {
+        ...state,
+        user: user ? { ...state.user, ...user } : state.user,
+        nutritionHistory: nutritionHistory || state.nutritionHistory,
+        foodLog: foodLog || state.foodLog,
+        history: history || state.history,
+        prs: prs || state.prs,
+        trainingPlan: trainingPlan || state.trainingPlan,
+        muscleIntensity: muscleIntensity || state.muscleIntensity,
+      };
+    }
+
+    // NEUE ACTION: Alle Daten zurücksetzen
+    case 'RESET_ALL_DATA': {
+      return {
+        ...initialState,
+        foodDB: state.foodDB, // Behalte Standard-Lebensmittel
+      };
+    }
+
     case 'ADD_FOOD': {
       const foodWithTimestamp = { ...action.payload, timestamp: Date.now() };
       const updatedNutritionHistory = {
@@ -487,6 +511,12 @@ export function appReducer(state, action) {
         muscleIntensity: newMuscleIntensity,
       };
     }
+
+    case 'ADD_CUSTOM_EXERCISE':
+      return {
+        ...state,
+        customExercises: [...(state.customExercises || []), { ...action.payload, id: 'custom_' + Date.now() }],
+      };
 
     case 'CANCEL_WORKOUT':
       return { ...state, activeWorkout: null };

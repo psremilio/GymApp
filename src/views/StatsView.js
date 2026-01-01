@@ -5,8 +5,11 @@ import Svg, { Path, Circle, G, Rect } from 'react-native-svg';
 import { COLORS } from '../logic/theme';
 import { calculateWorkoutStats } from '../logic/reducer';
 import { EXERCISE_DB } from '../logic/database';
+import { aggregateHeatmaps } from '../logic/muscleData';
 import Card from '../components/Card';
 import { ProgressRing, TrendLineChart } from '../components/WeeklySummaryChart';
+import VisualHeatmapBody from '../components/VisualHeatmapBody';
+
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
@@ -175,6 +178,7 @@ const WorkoutHistory = ({ history }) => {
 const StatsView = ({ prs, history = [], muscleIntensity = {} }) => {
   const [selectedTab, setSelectedTab] = useState('overview');
   const [expandedPR, setExpandedPR] = useState(null);
+  const [showHeatmapBack, setShowHeatmapBack] = useState(false);
 
   // Statistiken berechnen
   const stats = useMemo(() => calculateWorkoutStats(history), [history]);
@@ -301,6 +305,22 @@ const StatsView = ({ prs, history = [], muscleIntensity = {} }) => {
               <Text style={styles.sectionTitle}>Trainierte Muskelgruppen</Text>
               <Text style={styles.sectionSubtitle}>Nach Volumen</Text>
               <MuscleDistributionChart distribution={stats.muscleDistribution} />
+            </Card>
+
+            {/* Muskel-Heatmap */}
+            <Card>
+              <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10 }}>
+                <Text style={styles.sectionTitle}>Muskel-Aktivität (Letzte 5 Workouts)</Text>
+                <TouchableOpacity onPress={() => setShowHeatmapBack(!showHeatmapBack)} style={{ padding: 6, backgroundColor: COLORS.surfaceLight, borderRadius: 8 }}>
+                  <Text style={{ color: COLORS.primary, fontSize: 12, fontWeight: 'bold' }}>
+                    {showHeatmapBack ? 'Vorne zeigen' : 'Hinten zeigen'}
+                  </Text>
+                </TouchableOpacity>
+              </View>
+              <VisualHeatmapBody
+                intensityData={aggregateHeatmaps(history, 5)}
+                showBack={showHeatmapBack}
+              />
             </Card>
 
             {/* Top PRs */}

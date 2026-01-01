@@ -1,4 +1,4 @@
-import React, { useState, useReducer, useEffect } from 'react';
+import React, { useState, useReducer, useEffect, useCallback } from 'react';
 import {
   StyleSheet,
   View,
@@ -6,6 +6,7 @@ import {
   Platform,
   StatusBar as RNStatusBar,
   Text,
+  ActivityIndicator,
 } from 'react-native';
 import { StatusBar as ExpoStatusBar } from 'expo-status-bar';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
@@ -21,11 +22,66 @@ import NutritionView from './src/views/NutritionView';
 import PlannerView from './src/views/PlannerView';
 import StatsView from './src/views/StatsView';
 import ActiveSession from './src/views/ActiveSession';
+import SettingsView from './src/views/SettingsView';
 
+
+import { Database } from './src/services/Database';
+import Storage from './src/services/Storage';
 
 export default function App() {
   const [state, dispatch] = useReducer(appReducer, initialState);
   const [view, setView] = useState('home');
+  const [dbReady, setDbReady] = useState(false);
+  const [loading, setLoading] = useState(true);
+
+  // Initiale Daten laden
+  useEffect(() => {
+    async function prepare() {
+      try {
+        await Database.init();
+
+        // Lade gespeicherte Daten
+        const savedData = await Storage.loadAllData();
+
+        if (savedData) {
+          // Dispatch action zum Laden der gespeicherten Daten
+          dispatch({ type: 'LOAD_SAVED_DATA', payload: savedData });
+        }
+
+        setDbReady(true);
+      } catch (e) {
+        console.warn('Initialization error:', e);
+        setDbReady(true); // Trotzdem fortfahren
+      } finally {
+        setLoading(false);
+      }
+    }
+    prepare();
+  }, []);
+
+  // Speichere Daten wenn sich der State ändert
+  useEffect(() => {
+    if (!dbReady) return;
+
+    // Debounce um nicht bei jeder kleinen Änderung zu speichern
+    const saveTimeout = setTimeout(async () => {
+      try {
+        await Promise.all([
+          Storage.saveUser(state.user),
+          Storage.saveNutritionHistory(state.nutritionHistory),
+          Storage.saveFoodLog(state.foodLog),
+          Storage.saveWorkoutHistory(state.history),
+          Storage.savePRs(state.prs),
+          Storage.saveTrainingPlan(state.trainingPlan),
+          Storage.saveMuscleIntensity(state.muscleIntensity),
+        ]);
+      } catch (e) {
+        console.warn('Save error:', e);
+      }
+    }, 1000);
+
+    return () => clearTimeout(saveTimeout);
+  }, [dbReady, state.user, state.nutritionHistory, state.foodLog, state.history, state.prs, state.trainingPlan, state.muscleIntensity]);
 
   // Tab Items mit Labels
   const tabs = [
@@ -33,20 +89,38 @@ export default function App() {
     { key: 'planner', icon: 'calendar', label: 'Planer' },
     { key: 'nutrition', icon: 'food-apple-outline', label: 'Food', isMaterial: true },
     { key: 'stats', icon: 'bar-chart-2', label: 'Stats' },
+    { key: 'settings', icon: 'settings', label: 'Settings' },
   ];
+
+  if (loading) {
+    return (
+      <SafeAreaProvider>
+        <View style={styles.loadingContainer}>
+          <ActivityIndicator size="large" color={COLORS.primary} />
+          <Text style={styles.loadingText}>Lade Daten...</Text>
+        </View>
+      </SafeAreaProvider>
+    );
+  }
 
   return (
     <SafeAreaProvider>
       <ExpoStatusBar style="light" backgroundColor={COLORS.bg} />
       {state.activeWorkout ? (
-        <ActiveSession workout={state.activeWorkout} dispatch={dispatch} history={state.history} />
+        <ActiveSession
+          workout={state.activeWorkout}
+          dispatch={dispatch}
+          history={state.history}
+          state={state}
+        />
       ) : (
         <SafeAreaView style={styles.safeArea}>
           <View style={styles.content}>
             {view === 'home' && <HomeView state={state} dispatch={dispatch} setView={setView} />}
             {view === 'nutrition' && <NutritionView state={state} dispatch={dispatch} />}
-            {view === 'planner' && <PlannerView state={state} onStart={(t) => dispatch({ type: 'START_WORKOUT', payload: t })} />}
+            {view === 'planner' && <PlannerView state={state} dispatch={dispatch} onStart={(t) => dispatch({ type: 'START_WORKOUT', payload: t })} />}
             {view === 'stats' && <StatsView prs={state.prs} history={state.history} muscleIntensity={state.muscleIntensity} />}
+            {view === 'settings' && <SettingsView state={state} dispatch={dispatch} />}
           </View>
 
           {/* Modern Tab Bar */}
@@ -59,19 +133,20 @@ export default function App() {
                 <TouchableOpacity
                   key={tab.key}
                   onPress={() => setView(tab.key)}
-                  style={[styles.tabItem, isActive && styles.tabItemActive]}
+                  style={[styles.tabItem]}
                   activeOpacity={0.7}
                 >
-                  <View style={[styles.tabIconContainer, isActive && styles.tabIconContainerActive]}>
+                  <View style={[
+                    styles.tabIconContainer,
+                    isActive && { backgroundColor: COLORS.surfaceLight }
+                  ]}>
                     <IconComponent
                       name={tab.icon}
-                      size={tab.isMaterial ? 26 : 22}
-                      color={isActive ? COLORS.bg : COLORS.textSec}
+                      size={22}
+                      color={isActive ? COLORS.primary : COLORS.textSec}
                     />
                   </View>
-                  <Text style={[styles.tabLabel, isActive && styles.tabLabelActive]}>
-                    {tab.label}
-                  </Text>
+                  {isActive && <View style={styles.activeDot} />}
                 </TouchableOpacity>
               );
             })}
@@ -89,43 +164,50 @@ const styles = StyleSheet.create({
     paddingTop: Platform.OS === 'android' ? RNStatusBar.currentHeight : 0
   },
   content: { flex: 1 },
+  loadingContainer: {
+    flex: 1,
+    backgroundColor: COLORS.bg,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  loadingText: {
+    color: COLORS.textSec,
+    marginTop: 16,
+    fontSize: 14,
+  },
   tabBar: {
     flexDirection: 'row',
     backgroundColor: COLORS.surface,
-    height: 80,
-    borderTopWidth: 1,
-    borderTopColor: COLORS.surfaceLight,
+    height: 70,
     alignItems: 'center',
     justifyContent: 'space-around',
     paddingHorizontal: 10,
-    paddingBottom: Platform.OS === 'ios' ? 20 : 10,
-    paddingTop: 8,
+    paddingBottom: Platform.OS === 'ios' ? 20 : 0,
+    borderTopWidth: 0,
+    elevation: 20,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: -5 },
+    shadowOpacity: 0.1,
+    shadowRadius: 10,
   },
   tabItem: {
     alignItems: 'center',
     justifyContent: 'center',
-    padding: 8,
-    minWidth: 60,
+    height: 60,
+    width: 56,
   },
-  tabItemActive: {},
   tabIconContainer: {
     width: 42,
     height: 42,
     borderRadius: 21,
     alignItems: 'center',
     justifyContent: 'center',
-    marginBottom: 2,
   },
-  tabIconContainerActive: {
+  activeDot: {
+    width: 4,
+    height: 4,
+    borderRadius: 2,
     backgroundColor: COLORS.primary,
-  },
-  tabLabel: {
-    color: COLORS.textSec,
-    fontSize: 11,
-    fontWeight: '500',
-  },
-  tabLabelActive: {
-    color: COLORS.primary,
-    fontWeight: '600',
-  },
+    marginTop: 4,
+  }
 });
