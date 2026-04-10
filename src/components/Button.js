@@ -11,18 +11,42 @@ const Button = ({ label, onPress, variant = 'primary', icon, style, disabled }) 
       style={[styles.button, isPrimary ? styles.btnPrimary : styles.btnSecondary, { opacity }, style]}
       onPress={onPress}
       disabled={disabled}
+      activeOpacity={0.85}
     >
-      {icon && <Feather name={icon} size={20} color={isPrimary ? COLORS.bg : COLORS.text} style={{marginRight: 8}} />}
+      {icon && <Feather name={icon} size={18} color={isPrimary ? COLORS.bg : COLORS.text} style={styles.icon} />}
       <Text style={[styles.btnText, { color: isPrimary ? COLORS.bg : COLORS.text }]}>{label}</Text>
     </TouchableOpacity>
   );
 };
 
 const styles = StyleSheet.create({
-  button: { paddingVertical: 14, paddingHorizontal: 20, borderRadius: 12, alignItems: 'center', flexDirection: 'row', justifyContent: 'center' },
-  btnPrimary: { backgroundColor: COLORS.primary },
-  btnSecondary: { backgroundColor: COLORS.surfaceLight, borderWidth: 1, borderColor: COLORS.textSec },
-  btnText: { fontWeight: 'bold', fontSize: 15 },
+  button: {
+    minHeight: 54,
+    paddingVertical: 14,
+    paddingHorizontal: 20,
+    borderRadius: 16,
+    alignItems: 'center',
+    flexDirection: 'row',
+    justifyContent: 'center',
+  },
+  btnPrimary: {
+    backgroundColor: COLORS.primary,
+    borderWidth: 1,
+    borderColor: '#E7FF85',
+  },
+  btnSecondary: {
+    backgroundColor: COLORS.surfaceRaised,
+    borderWidth: 1,
+    borderColor: COLORS.borderStrong,
+  },
+  icon: {
+    marginRight: 8,
+  },
+  btnText: {
+    fontWeight: '800',
+    fontSize: 15,
+    letterSpacing: 0.2,
+  },
 });
 
 export default Button;

@@ -1,159 +1,588 @@
-// Erweiterte Übungsdatenbank mit detaillierten Informationen
+// Equipment categories for filtering
+export const EQUIPMENT_TYPES = [
+  { id: 'bodyweight', label: 'Koerpergewicht', icon: 'body-outline' },
+  { id: 'dumbbell', label: 'Kurzhantel', icon: 'dumbbell' },
+  { id: 'barbell', label: 'Langhantel', icon: 'weight-lifter' },
+  { id: 'cable', label: 'Kabelzug', icon: 'resistor' },
+  { id: 'machine', label: 'Maschine', icon: 'cog-outline' },
+  { id: 'band', label: 'Band', icon: 'bandage' },
+];
+
 export const EXERCISE_DB = [
-  // Brust
-  { id: 'ex1', name: 'Bankdrücken (LH)', muscle: 'Brust', secondaryMuscles: ['Trizeps', 'Schulter'], type: 'compound', difficulty: 'mittel', equipment: 'Langhantel', description: 'Klassische Übung für die gesamte Brustmuskulatur' },
-  { id: 'ex2', name: 'Schrägbank (KH)', muscle: 'Brust', secondaryMuscles: ['Schulter'], type: 'compound', difficulty: 'mittel', equipment: 'Kurzhanteln', description: 'Fokus auf obere Brustmuskulatur' },
-  { id: 'ex3', name: 'Cable Flys', muscle: 'Brust', secondaryMuscles: [], type: 'isolation', difficulty: 'leicht', equipment: 'Kabelzug', description: 'Isolation für Brustdehnung' },
-  { id: 'ex11', name: 'Dips', muscle: 'Brust', secondaryMuscles: ['Trizeps', 'Schulter'], type: 'compound', difficulty: 'schwer', equipment: 'Dip-Stange', description: 'Schwere Körpergewichtsübung' },
-  { id: 'ex15', name: 'Liegestütze', muscle: 'Brust', secondaryMuscles: ['Trizeps', 'Core'], type: 'compound', difficulty: 'leicht', equipment: 'Körpergewicht', description: 'Grundübung ohne Geräte' },
-  { id: 'ex16', name: 'Butterfly Maschine', muscle: 'Brust', secondaryMuscles: [], type: 'isolation', difficulty: 'leicht', equipment: 'Maschine', description: 'Geführte Isolationsübung' },
+  // ─── Brust ───────────────────────────────────────────────
+  {
+    id: 'chest-bench', name: 'Bankdruecken (LH)', muscle: 'Brust', subMuscleId: 'chest-middle',
+    type: 'compound', equipment: 'barbell', isBodyweight: false,
+    description: 'Klassische Grunduebung fuer die gesamte Brust. Auf der Flachbank liegend die Langhantel kontrolliert zur Brust senken und explosiv hochdruecken.',
+    tips: 'Schulterblatter zusammenziehen und fest in die Bank druecken. Ellbogen ca. 45° zum Koerper halten.',
+  },
+  {
+    id: 'chest-incline-dumbbell', name: 'Schraegbank (KH)', muscle: 'Brust', subMuscleId: 'chest-upper',
+    type: 'compound', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Kurzhantel-Druecken auf der Schraegbank (30-45°) zum gezielten Training der oberen Brust.',
+    tips: 'Bank auf 30-45° einstellen. Hanteln kontrolliert absenken, Ellbogen nicht zu tief.',
+  },
+  {
+    id: 'chest-cable-fly', name: 'Cable Flys', muscle: 'Brust', subMuscleId: 'chest-middle',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Kabelzug-Flys fuer konstante Spannung auf der mittleren Brust. Arme in weitem Bogen zusammenfuehren.',
+    tips: 'Leichte Beuge in den Ellbogen halten. Langsam und kontrolliert arbeiten.',
+  },
+  {
+    id: 'chest-dips', name: 'Dips', muscle: 'Brust', subMuscleId: 'chest-lower',
+    type: 'compound', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Koerpergewichtsuebung am Barren. Oberkoerper leicht nach vorne lehnen um die untere Brust staerker zu aktivieren.',
+    tips: 'Koerper leicht nach vorne neigen. Mindestens 90° Beuge in den Ellbogen.',
+  },
+  {
+    id: 'chest-machine-press', name: 'Maschinen-Bankdruecken', muscle: 'Brust', subMuscleId: 'chest-middle',
+    type: 'compound', equipment: 'machine', isBodyweight: false,
+    description: 'Gefuehrte Brustpresse in der Maschine. Ideal fuer Anfaenger oder zum sicheren Ausbelastungs-Training.',
+    tips: 'Sitz so einstellen, dass die Griffe auf Brusthoehe sind. Schultern tief halten.',
+  },
+  {
+    id: 'chest-incline-press', name: 'Incline Chest Press', muscle: 'Brust', subMuscleId: 'chest-upper',
+    type: 'compound', equipment: 'machine', isBodyweight: false,
+    description: 'Maschinen-Druecken auf einer geneigten Bahn fuer die obere Brust.',
+    tips: 'Ruecken an die Lehne druecken, kontrolliert druecken und ablassen.',
+  },
+  {
+    id: 'chest-decline-press', name: 'Decline Press', muscle: 'Brust', subMuscleId: 'chest-lower',
+    type: 'compound', equipment: 'barbell', isBodyweight: false,
+    description: 'Bankdruecken auf der Negativbank (-15° bis -30°) fuer die untere Brust.',
+    tips: 'Fuesse sicher fixieren. Stange zur unteren Brust fuehren.',
+  },
+  {
+    id: 'chest-pec-deck', name: 'Pec Deck', muscle: 'Brust', subMuscleId: 'chest-middle',
+    type: 'isolation', equipment: 'machine', isBodyweight: false,
+    description: 'Butterfly-Maschine fuer isolierte Brustkontraktion mit gefuehrter Bewegung.',
+    tips: 'Ellbogen leicht gebeugt lassen. In der Endposition kurz zusammendruecken.',
+  },
+  {
+    id: 'chest-low-cable-fly', name: 'Low Cable Fly', muscle: 'Brust', subMuscleId: 'chest-upper',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Kabelzug-Flys von unten nach oben fuer die obere Brust.',
+    tips: 'Kabel auf unterste Stufe stellen. Arme in Bogen nach oben zusammenfuehren.',
+  },
+  {
+    id: 'chest-pushups', name: 'Liegestuetze', muscle: 'Brust', subMuscleId: 'chest-middle',
+    type: 'compound', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Grundlegende Koerpergewichtsuebung fuer Brust, Schultern und Trizeps.',
+    tips: 'Koerper gerade halten. Haende schulterbreit. Brust fast zum Boden.',
+  },
 
-  // Schulter
-  { id: 'ex4', name: 'Military Press', muscle: 'Schulter', secondaryMuscles: ['Trizeps'], type: 'compound', difficulty: 'schwer', equipment: 'Langhantel', description: 'Hauptübung für vordere Schulter' },
-  { id: 'ex5', name: 'Seitheben', muscle: 'Schulter', secondaryMuscles: [], type: 'isolation', difficulty: 'leicht', equipment: 'Kurzhanteln', description: 'Isolation für seitliche Schulter' },
-  { id: 'ex13', name: 'Face Pulls', muscle: 'Schulter', secondaryMuscles: ['Rücken'], type: 'isolation', difficulty: 'leicht', equipment: 'Kabelzug', description: 'Hintere Schulter und Haltung' },
-  { id: 'ex17', name: 'Arnold Press', muscle: 'Schulter', secondaryMuscles: ['Trizeps'], type: 'compound', difficulty: 'mittel', equipment: 'Kurzhanteln', description: 'Rotation für volle Schulteraktivierung' },
-  { id: 'ex18', name: 'Frontheben', muscle: 'Schulter', secondaryMuscles: [], type: 'isolation', difficulty: 'leicht', equipment: 'Kurzhanteln', description: 'Vordere Schulter isoliert' },
+  // ─── Ruecken ─────────────────────────────────────────────
+  {
+    id: 'back-deadlift', name: 'Kreuzheben', muscle: 'Ruecken', subMuscleId: 'lower-back',
+    type: 'compound', equipment: 'barbell', isBodyweight: false,
+    description: 'Die Koenigsdisziplin. Ganzer Ruecken, Beine und Core werden stark beansprucht.',
+    tips: 'Ruecken gerade halten! Huefte und Knie gleichzeitig strecken. Stange nah am Koerper fuehren.',
+  },
+  {
+    id: 'back-lat-pulldown', name: 'Latzug', muscle: 'Ruecken', subMuscleId: 'lats',
+    type: 'compound', equipment: 'cable', isBodyweight: false,
+    description: 'Kabelzug-Uebung zum Training des Latissimus. Stange zur oberen Brust ziehen.',
+    tips: 'Oberkoerper leicht zuruecklehnen. Ellbogen nach unten und hinten ziehen.',
+  },
+  {
+    id: 'back-row-barbell', name: 'Langhantel-Rudern', muscle: 'Ruecken', subMuscleId: 'upper-back',
+    type: 'compound', equipment: 'barbell', isBodyweight: false,
+    description: 'Vorgebeugtes Rudern fuer den oberen Ruecken und Lats.',
+    tips: 'Oberkoerper ca. 45° vorbeugen. Stange zum Bauchnabel ziehen.',
+  },
+  {
+    id: 'back-row-seated', name: 'Sitzendes Kabelrudern', muscle: 'Ruecken', subMuscleId: 'upper-back',
+    type: 'compound', equipment: 'cable', isBodyweight: false,
+    description: 'Rudern am Kabelzug in sitzender Position fuer den mittleren Ruecken.',
+    tips: 'Brust raus, Schulterblatter zusammenziehen. Griff zum Bauch ziehen.',
+  },
+  {
+    id: 'back-straight-arm', name: 'Straight-Arm Pulldown', muscle: 'Ruecken', subMuscleId: 'lats',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Isolationsuebung fuer den Latissimus mit gestreckten Armen am Kabelzug.',
+    tips: 'Arme gestreckt lassen. Bewegung nur aus der Schulter und dem Lat.',
+  },
+  {
+    id: 'back-shrugs', name: 'Shrugs', muscle: 'Ruecken', subMuscleId: 'traps',
+    type: 'isolation', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Schulterzucken fuer den Trapezmuskel. Schultern hoch zu den Ohren ziehen.',
+    tips: 'Nicht kreisen! Gerade hoch und runter. Oben kurz halten.',
+  },
+  {
+    id: 'back-rack-pull', name: 'Rack Pull', muscle: 'Ruecken', subMuscleId: 'lower-back',
+    type: 'compound', equipment: 'barbell', isBodyweight: false,
+    description: 'Teilbewegung des Kreuzhebnens ab Kniehoehe fuer oberen Ruecken und Trapez.',
+    tips: 'Stange auf Kniehoehe im Rack starten. Komplett durchstrecken oben.',
+  },
+  {
+    id: 'back-pullups', name: 'Pull-Ups', muscle: 'Ruecken', subMuscleId: 'lats',
+    type: 'compound', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Klimmzuege an der Stange. Koenigsklasse des Rueckentrainings mit Koerpergewicht.',
+    tips: 'Schulterbreit oder breiter greifen. Kinn ueber die Stange bringen.',
+  },
+  {
+    id: 'back-chest-supported-row', name: 'Chest Supported Row', muscle: 'Ruecken', subMuscleId: 'upper-back',
+    type: 'compound', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Rudern mit Brustauflage. Eliminiert Schwung und isoliert den oberen Ruecken besser.',
+    tips: 'Brust fest auf die Bank druecken. Kein Schwung mit dem Koerper.',
+  },
 
-  // Beine
-  { id: 'ex6', name: 'Kniebeugen', muscle: 'Beine', secondaryMuscles: ['Core', 'Rücken'], type: 'compound', difficulty: 'schwer', equipment: 'Langhantel', description: 'König aller Übungen' },
-  { id: 'ex12', name: 'Beinpresse', muscle: 'Beine', secondaryMuscles: [], type: 'compound', difficulty: 'mittel', equipment: 'Maschine', description: 'Sichere Alternative zur Kniebeuge' },
-  { id: 'ex19', name: 'Romanian Deadlift', muscle: 'Beine', secondaryMuscles: ['Rücken'], type: 'compound', difficulty: 'mittel', equipment: 'Langhantel', description: 'Fokus auf hintere Oberschenkel' },
-  { id: 'ex20', name: 'Beinstrecker', muscle: 'Beine', secondaryMuscles: [], type: 'isolation', difficulty: 'leicht', equipment: 'Maschine', description: 'Quadrizeps Isolation' },
-  { id: 'ex21', name: 'Beinbeuger', muscle: 'Beine', secondaryMuscles: [], type: 'isolation', difficulty: 'leicht', equipment: 'Maschine', description: 'Beinbizeps Isolation' },
-  { id: 'ex22', name: 'Wadenheben', muscle: 'Beine', secondaryMuscles: [], type: 'isolation', difficulty: 'leicht', equipment: 'Maschine', description: 'Wadenmuskulatur' },
-  { id: 'ex23', name: 'Ausfallschritte', muscle: 'Beine', secondaryMuscles: ['Core'], type: 'compound', difficulty: 'mittel', equipment: 'Kurzhanteln', description: 'Unilaterale Beinübung' },
+  // ─── Schulter ────────────────────────────────────────────
+  {
+    id: 'shoulder-military-press', name: 'Military Press', muscle: 'Schulter', subMuscleId: 'delts-front',
+    type: 'compound', equipment: 'barbell', isBodyweight: false,
+    description: 'Ueberkopfdruecken mit der Langhantel fuer vordere und seitliche Schulter.',
+    tips: 'Core anspannen. Stange von Schluesselbein senkrecht nach oben druecken.',
+  },
+  {
+    id: 'shoulder-lateral-raise', name: 'Seitheben', muscle: 'Schulter', subMuscleId: 'delts-side',
+    type: 'isolation', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Seitliches Armheben fuer die seitliche Schulter (Deltamuskel).',
+    tips: 'Ellbogen leicht gebeugt. Arme bis Schulterhoehe heben, nicht hoeher.',
+  },
+  {
+    id: 'shoulder-face-pull', name: 'Face Pulls', muscle: 'Schulter', subMuscleId: 'delts-rear',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Kabelzug zum Gesicht ziehen fuer hintere Schulter und oberen Ruecken.',
+    tips: 'Seil mit Ueberhandgriff fassen. Ellbogen hoch und nach hinten ziehen.',
+  },
+  {
+    id: 'shoulder-arnold-press', name: 'Arnold Press', muscle: 'Schulter', subMuscleId: 'delts-front',
+    type: 'compound', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Drehende Schulterpresse benannt nach Arnold Schwarzenegger. Trainiert alle drei Schulterkoepfe.',
+    tips: 'Start mit Handflaechen zum Gesicht, beim Druecken nach aussen drehen.',
+  },
+  {
+    id: 'shoulder-reverse-fly', name: 'Reverse Flys', muscle: 'Schulter', subMuscleId: 'delts-rear',
+    type: 'isolation', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Vorgebeugtes Seitheben fuer die hintere Schulter.',
+    tips: 'Oberkoerper weit vorbeugen. Arme seitlich anheben.',
+  },
+  {
+    id: 'shoulder-upright-row', name: 'Upright Row', muscle: 'Schulter', subMuscleId: 'delts-side',
+    type: 'compound', equipment: 'barbell', isBodyweight: false,
+    description: 'Aufrechtes Rudern fuer seitliche Schulter und Trapez.',
+    tips: 'Ellbogen ueber die Haende heben. Nicht zu eng greifen (Schulterbreite).',
+  },
+  {
+    id: 'shoulder-front-raise', name: 'Frontheben', muscle: 'Schulter', subMuscleId: 'delts-front',
+    type: 'isolation', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Frontales Armheben fuer die vordere Schulter.',
+    tips: 'Arme gestreckt bis Schulterhoehe heben. Langsam ablassen.',
+  },
+  {
+    id: 'shoulder-handstand-pushup', name: 'Handstand Push-Up', muscle: 'Schulter', subMuscleId: 'delts-front',
+    type: 'compound', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Schulterdruecken im Handstand gegen die Wand. Fortgeschrittene Koerpergewichtsuebung.',
+    tips: 'An der Wand stuetzen. Kopf kontrolliert zum Boden senken.',
+  },
 
-  // Rücken
-  { id: 'ex7', name: 'Kreuzheben', muscle: 'Rücken', secondaryMuscles: ['Beine', 'Core'], type: 'compound', difficulty: 'schwer', equipment: 'Langhantel', description: 'Volle Körperkraft' },
-  { id: 'ex8', name: 'Latzug', muscle: 'Rücken', secondaryMuscles: ['Bizeps'], type: 'compound', difficulty: 'mittel', equipment: 'Kabelzug', description: 'V-Form Rücken' },
-  { id: 'ex24', name: 'Klimmzüge', muscle: 'Rücken', secondaryMuscles: ['Bizeps'], type: 'compound', difficulty: 'schwer', equipment: 'Klimmzugstange', description: 'Schwere Körpergewichtsübung' },
-  { id: 'ex25', name: 'Rudern (LH)', muscle: 'Rücken', secondaryMuscles: ['Bizeps'], type: 'compound', difficulty: 'mittel', equipment: 'Langhantel', description: 'Rückendicke aufbauen' },
-  { id: 'ex26', name: 'Kabelrudern', muscle: 'Rücken', secondaryMuscles: ['Bizeps'], type: 'compound', difficulty: 'leicht', equipment: 'Kabelzug', description: 'Geführtes Rudern' },
-  { id: 'ex27', name: 'T-Bar Row', muscle: 'Rücken', secondaryMuscles: ['Bizeps'], type: 'compound', difficulty: 'mittel', equipment: 'T-Bar', description: 'Schwere Reihenbewegung' },
+  // ─── Arme ────────────────────────────────────────────────
+  {
+    id: 'arms-pushdown', name: 'Trizepsdruecken', muscle: 'Arme', subMuscleId: 'triceps-lateral',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Trizeps-Isolation am Kabelzug. Seil oder Stange nach unten druecken.',
+    tips: 'Oberarme fest am Koerper. Nur Unterarme bewegen.',
+  },
+  {
+    id: 'arms-hammer-curl', name: 'Hammer Curls', muscle: 'Arme', subMuscleId: 'brachialis',
+    type: 'isolation', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Bizeps-Curls mit neutralem Griff (Daumen zeigt hoch) fuer Brachialis und Unterarme.',
+    tips: 'Handflaechen zeigen zueinander. Ellbogen nicht vorschieben.',
+  },
+  {
+    id: 'arms-barbell-curl', name: 'Langhantel Curls', muscle: 'Arme', subMuscleId: 'biceps-short',
+    type: 'isolation', equipment: 'barbell', isBodyweight: false,
+    description: 'Klassischer Bizeps-Curl mit der Langhantel.',
+    tips: 'Koerper stabil halten, nicht schwingen. Volle Streckung unten.',
+  },
+  {
+    id: 'arms-close-grip-bench', name: 'Enges Bankdruecken', muscle: 'Arme', subMuscleId: 'triceps-lateral',
+    type: 'compound', equipment: 'barbell', isBodyweight: false,
+    description: 'Bankdruecken mit engem Griff fuer starken Trizeps-Fokus.',
+    tips: 'Haende schulterbreit oder enger. Ellbogen nah am Koerper halten.',
+  },
+  {
+    id: 'arms-skull-crusher', name: 'Skull Crusher', muscle: 'Arme', subMuscleId: 'triceps-long',
+    type: 'isolation', equipment: 'barbell', isBodyweight: false,
+    description: 'Trizeps-Extension auf der Flachbank. Gewicht wird hinter dem Kopf abgesenkt.',
+    tips: 'Oberarme senkrecht halten. Gewicht kontrolliert zur Stirn senken.',
+  },
+  {
+    id: 'arms-wrist-curl', name: 'Wrist Curls', muscle: 'Arme', subMuscleId: 'forearms',
+    type: 'isolation', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Handgelenk-Curls fuer die Unterarmmuskulatur.',
+    tips: 'Unterarme auf den Oberschenkeln ablegen. Nur die Handgelenke bewegen.',
+  },
+  {
+    id: 'arms-preacher-curl', name: 'Preacher Curls', muscle: 'Arme', subMuscleId: 'biceps-short',
+    type: 'isolation', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Bizeps-Curls am Preacher-Polster fuer maximale kurze-Kopf-Isolation.',
+    tips: 'Oberarme komplett auf dem Polster. Volle ROM nutzen.',
+  },
+  {
+    id: 'arms-overhead-triceps', name: 'Overhead Triceps Extension', muscle: 'Arme', subMuscleId: 'triceps-long',
+    type: 'isolation', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Trizeps-Extension ueber Kopf. Besonders effektiv fuer den langen Trizepskopf.',
+    tips: 'Ellbogen zeigen nach vorne. Hantel hinter dem Kopf absenken.',
+  },
+  {
+    id: 'arms-reverse-curl', name: 'Reverse Curls', muscle: 'Arme', subMuscleId: 'forearms',
+    type: 'isolation', equipment: 'barbell', isBodyweight: false,
+    description: 'Curls mit Obergriff fuer Brachialis und Unterarm-Extensoren.',
+    tips: 'Ueberhandgriff (Handruecken zeigt zur Decke). Langsam und kontrolliert.',
+  },
+  {
+    id: 'arms-incline-curl', name: 'Incline Dumbbell Curl', muscle: 'Arme', subMuscleId: 'biceps-long',
+    type: 'isolation', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Bizeps-Curls auf der Schraegbank fuer maximale Dehnung des langen Bizepskopfes.',
+    tips: 'Bank auf 45° einstellen. Arme haengen senkrecht nach unten.',
+  },
+  {
+    id: 'arms-reverse-grip-pushdown', name: 'Reverse Grip Pushdown', muscle: 'Arme', subMuscleId: 'triceps-medial',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Kabelzug-Trizepsdruecken mit Untergriff fuer den medialen Kopf.',
+    tips: 'Untergriff verwenden. Ellbogen fixiert am Koerper lassen.',
+  },
+  {
+    id: 'arms-diamond-pushup', name: 'Diamant-Liegestuetze', muscle: 'Arme', subMuscleId: 'triceps-lateral',
+    type: 'compound', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Liegestuetze mit engen Haenden (Diamant-Form) fuer intensives Trizeps-Training.',
+    tips: 'Haende unter der Brust, Daumen und Zeigefinger bilden Diamant-Form.',
+  },
+  {
+    id: 'arms-chin-up', name: 'Chin-Ups (Untergriff)', muscle: 'Arme', subMuscleId: 'biceps-long',
+    type: 'compound', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Klimmzuege im Untergriff mit starkem Bizeps-Fokus.',
+    tips: 'Schulterbreiter Untergriff. Kinn ueber die Stange bringen.',
+  },
 
-  // Arme - Bizeps
-  { id: 'ex10', name: 'Hammer Curls', muscle: 'Bizeps', secondaryMuscles: ['Unterarm'], type: 'isolation', difficulty: 'leicht', equipment: 'Kurzhanteln', description: 'Neutraler Griff Curls' },
-  { id: 'ex14', name: 'Langhantel Curls', muscle: 'Bizeps', secondaryMuscles: [], type: 'isolation', difficulty: 'leicht', equipment: 'Langhantel', description: 'Klassische Bizeps-Übung' },
-  { id: 'ex28', name: 'Preacher Curls', muscle: 'Bizeps', secondaryMuscles: [], type: 'isolation', difficulty: 'mittel', equipment: 'Scott-Bank', description: 'Strenge Isolation' },
-  { id: 'ex29', name: 'Kabel-Curls', muscle: 'Bizeps', secondaryMuscles: [], type: 'isolation', difficulty: 'leicht', equipment: 'Kabelzug', description: 'Konstante Spannung' },
+  // ─── Beine ───────────────────────────────────────────────
+  {
+    id: 'legs-squat', name: 'Kniebeugen', muscle: 'Beine', subMuscleId: 'quadriceps',
+    type: 'compound', equipment: 'barbell', isBodyweight: false,
+    description: 'Die wichtigste Beinuebung. Tiefe Kniebeugen mit der Langhantel auf dem Ruecken.',
+    tips: 'Knie in Zehenrichtung. Mindestens parallel gehen. Core fest anspannen.',
+  },
+  {
+    id: 'legs-press', name: 'Beinpresse', muscle: 'Beine', subMuscleId: 'quadriceps',
+    type: 'compound', equipment: 'machine', isBodyweight: false,
+    description: 'Maschinengesteuerte Beinuebung fuer Quadrizeps, Gluteus und Beinbeuger.',
+    tips: 'Fuesse schulterbreit auf die Platte. Knie nicht ueberstrecken.',
+  },
+  {
+    id: 'legs-lunge', name: 'Ausfallschritte', muscle: 'Beine', subMuscleId: 'quadriceps',
+    type: 'compound', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Ausfallschritte fuer Quadrizeps, Gluteus und Stabilitaet.',
+    tips: 'Grosser Schritt nach vorne. Hinteres Knie fast zum Boden.',
+  },
+  {
+    id: 'legs-curl', name: 'Beinbeuger', muscle: 'Beine', subMuscleId: 'hamstrings',
+    type: 'isolation', equipment: 'machine', isBodyweight: false,
+    description: 'Beinbeugemuschel an der Maschine fuer isoliertes Hamstring-Training.',
+    tips: 'Hueftpolster hoch einstellen. Volle Beugung und kontrollierte Streckung.',
+  },
+  {
+    id: 'legs-calf-raise', name: 'Wadenheben', muscle: 'Beine', subMuscleId: 'calves',
+    type: 'isolation', equipment: 'machine', isBodyweight: false,
+    description: 'Wadenheben an der Maschine fuer staerkere Waden.',
+    tips: 'Voller Bewegungsumfang. Oben kurz halten, unten dehnen.',
+  },
+  {
+    id: 'legs-hip-thrust', name: 'Hip Thrust', muscle: 'Beine', subMuscleId: 'glutes',
+    type: 'compound', equipment: 'barbell', isBodyweight: false,
+    description: 'Hueftstreckung mit der Langhantel fuer maximale Gluteus-Aktivierung.',
+    tips: 'Ruecken an eine Bank lehnen. Huefte komplett durchstrecken oben.',
+  },
+  {
+    id: 'legs-adductor-machine', name: 'Adduktoren-Maschine', muscle: 'Beine', subMuscleId: 'adductors',
+    type: 'isolation', equipment: 'machine', isBodyweight: false,
+    description: 'Maschine fuer die Oberschenkel-Innenseite (Adduktoren).',
+    tips: 'Beine kontrolliert zusammenfuehren. Langsam oeffnen.',
+  },
+  {
+    id: 'legs-bulgarian-split-squat', name: 'Bulgarian Split Squat', muscle: 'Beine', subMuscleId: 'quadriceps',
+    type: 'compound', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Einbeinige Kniebeuge mit erhoehtem hinteren Fuss. Exzellent fuer Beinstaerke und Balance.',
+    tips: 'Hinterer Fuss auf Bank. Vorderes Knie in Zehenrichtung beugen.',
+  },
+  {
+    id: 'legs-rdl', name: 'Romanian Deadlift', muscle: 'Beine', subMuscleId: 'hamstrings',
+    type: 'compound', equipment: 'barbell', isBodyweight: false,
+    description: 'Rumaenisches Kreuzheben fuer Hamstrings und Gluteus mit leichter Kniebeuge.',
+    tips: 'Beine minimal gebeugt. Stange nah an den Beinen fuehren. Ruecken gerade.',
+  },
+  {
+    id: 'legs-tibialis-raise', name: 'Tibialis Raise', muscle: 'Beine', subMuscleId: 'tibialis',
+    type: 'isolation', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Fussheben fuer den Schienbeinmuskel. Wichtig fuer Kniestabilitaet.',
+    tips: 'Mit dem Ruecken an eine Wand lehnen. Zehen so hoch wie moeglich ziehen.',
+  },
+  {
+    id: 'legs-glute-bridge', name: 'Glute Bridge', muscle: 'Beine', subMuscleId: 'glutes',
+    type: 'compound', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Hueftstreckung am Boden liegend fuer die Gluteus-Aktivierung.',
+    tips: 'Fuesse hueftbreit auf dem Boden. Huefte komplett nach oben druecken.',
+  },
+  {
+    id: 'legs-pistol-squat', name: 'Pistol Squats', muscle: 'Beine', subMuscleId: 'quadriceps',
+    type: 'compound', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Einbeinige freie Kniebeuge. Fortgeschrittene Koerpergewichtsuebung fuer maximale Beinstaerke.',
+    tips: 'Ein Bein nach vorne strecken. Langsam auf einem Bein absenken und hochdruecken.',
+  },
+  {
+    id: 'legs-bodyweight-squat', name: 'Koerpergewicht-Kniebeuge', muscle: 'Beine', subMuscleId: 'quadriceps',
+    type: 'compound', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Klassische Kniebeuge ohne Gewicht. Perfekt fuer Aufwaermung oder Training ohne Equipment.',
+    tips: 'Fuesse schulterbreit. Knie in Zehenrichtung. Tief gehen.',
+  },
 
-  // Arme - Trizeps
-  { id: 'ex9', name: 'Trizepsdrücken', muscle: 'Trizeps', secondaryMuscles: [], type: 'isolation', difficulty: 'leicht', equipment: 'Kabelzug', description: 'Trizeps am Kabel' },
-  { id: 'ex30', name: 'French Press', muscle: 'Trizeps', secondaryMuscles: [], type: 'isolation', difficulty: 'mittel', equipment: 'Langhantel', description: 'Überkopf Trizeps' },
-  { id: 'ex31', name: 'Enge Liegestütze', muscle: 'Trizeps', secondaryMuscles: ['Brust'], type: 'compound', difficulty: 'mittel', equipment: 'Körpergewicht', description: 'Körpergewicht Trizeps' },
-  { id: 'ex32', name: 'Kickbacks', muscle: 'Trizeps', secondaryMuscles: [], type: 'isolation', difficulty: 'leicht', equipment: 'Kurzhanteln', description: 'Rückwärts Trizeps Extension' },
+  // ─── Core ────────────────────────────────────────────────
+  {
+    id: 'core-cable-crunch', name: 'Cable Crunch', muscle: 'Core', subMuscleId: 'abs',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Kabelzug-Crunch fuer die geraden Bauchmuskeln mit einstellbarem Widerstand.',
+    tips: 'Auf den Knien vor dem Kabelzug. Wirbelsaeule einrollen, nicht mit der Huefte beugen.',
+  },
+  {
+    id: 'core-leg-raise', name: 'Hanging Leg Raises', muscle: 'Core', subMuscleId: 'abs',
+    type: 'isolation', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Beinheben an der Stange fuer intensive untere Bauchmuskelarbeit.',
+    tips: 'Nicht schwingen. Beine kontrolliert heben. Becken nach oben kippen.',
+  },
+  {
+    id: 'core-machine-crunch', name: 'Crunch Maschine', muscle: 'Core', subMuscleId: 'abs',
+    type: 'isolation', equipment: 'machine', isBodyweight: false,
+    description: 'Gefuehrte Crunch-Maschine fuer isoliertes Bauchmuskeltraining.',
+    tips: 'Oberkörper einrollen, nicht mit der Huefte beugen.',
+  },
+  {
+    id: 'core-russian-twist', name: 'Russian Twists', muscle: 'Core', subMuscleId: 'obliques',
+    type: 'isolation', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Drehbewegung im Sitzen fuer die seitlichen Bauchmuskeln. Optional mit Gewicht.',
+    tips: 'Fuesse vom Boden abheben fuer mehr Intensitaet. Kontrolliert drehen.',
+  },
+  {
+    id: 'core-side-plank', name: 'Side Plank', muscle: 'Core', subMuscleId: 'obliques',
+    type: 'isolation', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Seitliche Planke fuer Obliques und Core-Stabilitaet. Halteposition.',
+    tips: 'Koerper bildet eine gerade Linie. Huefte nicht absinken lassen.',
+  },
+  {
+    id: 'core-wood-chop', name: 'Cable Wood Chop', muscle: 'Core', subMuscleId: 'obliques',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Rotationsbewegung am Kabelzug fuer die seitlichen Bauchmuskeln.',
+    tips: 'Arme gestreckt. Die Kraft kommt aus der Rotation des Rumpfes.',
+  },
+  {
+    id: 'core-plank', name: 'Plank', muscle: 'Core', subMuscleId: 'abs',
+    type: 'isolation', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Unterarmstuetz fuer die gesamte Core-Stabilisierung. Statische Halteposition.',
+    tips: 'Koerper bildet eine gerade Linie von Kopf bis Ferse. Bauch anspannen.',
+  },
+  {
+    id: 'core-mountain-climbers', name: 'Mountain Climbers', muscle: 'Core', subMuscleId: 'abs',
+    type: 'isolation', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Dynamische Planke mit abwechselndem Knieheben. Cardio und Core kombiniert.',
+    tips: 'Huefte tief halten. Knie abwechselnd zur Brust ziehen.',
+  },
+  {
+    id: 'core-bicycle-crunch', name: 'Bicycle Crunches', muscle: 'Core', subMuscleId: 'obliques',
+    type: 'isolation', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Fahrrad-Crunches fuer gerade und seitliche Bauchmuskeln gleichzeitig.',
+    tips: 'Ellbogen zum gegenueberliegenden Knie fuehren. Kontrolliert arbeiten.',
+  },
 
-  // Core
-  { id: 'ex33', name: 'Plank', muscle: 'Core', secondaryMuscles: ['Schulter'], type: 'isolation', difficulty: 'mittel', equipment: 'Körpergewicht', description: 'Statische Rumpfstabilität' },
-  { id: 'ex34', name: 'Crunches', muscle: 'Core', secondaryMuscles: [], type: 'isolation', difficulty: 'leicht', equipment: 'Körpergewicht', description: 'Obere Bauchmuskeln' },
-  { id: 'ex35', name: 'Beinheben', muscle: 'Core', secondaryMuscles: [], type: 'isolation', difficulty: 'mittel', equipment: 'Klimmzugstange', description: 'Untere Bauchmuskeln' },
-  { id: 'ex36', name: 'Russian Twist', muscle: 'Core', secondaryMuscles: [], type: 'isolation', difficulty: 'mittel', equipment: 'Gewicht', description: 'Seitliche Bauchmuskulatur' },
-  { id: 'ex37', name: 'Ab Wheel Rollout', muscle: 'Core', secondaryMuscles: ['Schulter'], type: 'compound', difficulty: 'schwer', equipment: 'Ab Wheel', description: 'Fortgeschrittene Core-Übung' },
+  // ─── Nacken ──────────────────────────────────────────────
+  {
+    id: 'neck-flexion', name: 'Neck Flexion (Band)', muscle: 'Nacken', subMuscleId: 'neck',
+    type: 'isolation', equipment: 'band', isBodyweight: false,
+    description: 'Nackenbeugung nach vorne mit Widerstandsband fuer den vorderen Nacken.',
+    tips: 'Band um den Hinterkopf legen. Kinn langsam zur Brust fuehren.',
+  },
+  {
+    id: 'neck-extension', name: 'Neck Extension (Band)', muscle: 'Nacken', subMuscleId: 'neck',
+    type: 'isolation', equipment: 'band', isBodyweight: false,
+    description: 'Nackenstreckung nach hinten mit Widerstandsband fuer den hinteren Nacken.',
+    tips: 'Band um die Stirn legen. Kopf langsam nach hinten druecken.',
+  },
+  {
+    id: 'chest-incline-barbell', name: 'Incline Bench Press', muscle: 'Brust', subMuscleId: 'chest-upper',
+    type: 'compound', equipment: 'barbell', isBodyweight: false,
+    description: 'Schraegbankdruecken mit der Langhantel fuer mehr Fokus auf die obere Brust.',
+    tips: 'Bank moderat geneigt einstellen. Stange kontrolliert zur oberen Brust fuehren.',
+  },
+  {
+    id: 'chest-decline-pushup', name: 'Decline Push-Up', muscle: 'Brust', subMuscleId: 'chest-lower',
+    type: 'compound', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Liegestuetz mit erhoehten Fuessen fuer einen staerkeren Fokus auf die untere Brust und vordere Schulter.',
+    tips: 'Fuesse auf eine Bank oder Box stellen. Koerper durchgehend stabil halten.',
+  },
+  {
+    id: 'back-single-arm-lat-pulldown', name: 'Single-Arm Lat Pulldown', muscle: 'Ruecken', subMuscleId: 'lats',
+    type: 'compound', equipment: 'cable', isBodyweight: false,
+    description: 'Einarmiger Latzug fuer einen sauberen Lat-Fokus und bessere Seitenkontrolle.',
+    tips: 'Schulter unten halten. Ellbogen eng zur Huefte ziehen.',
+  },
+  {
+    id: 'back-back-extension', name: 'Back Extension', muscle: 'Ruecken', subMuscleId: 'lower-back',
+    type: 'compound', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Rueckenstrecker-Training an der Hyperextension-Bank oder vom Boden fuer unteren Ruecken und Gluteus.',
+    tips: 'Nicht ueberstrecken. Aus der Huefte arbeiten und den Rumpf fest halten.',
+  },
+  {
+    id: 'back-barbell-shrug', name: 'Barbell Shrug', muscle: 'Ruecken', subMuscleId: 'traps',
+    type: 'isolation', equipment: 'barbell', isBodyweight: false,
+    description: 'Shrugs mit der Langhantel fuer den oberen Trapez.',
+    tips: 'Schultern senkrecht nach oben ziehen. Kein Kreisen und kein Schwung.',
+  },
+  {
+    id: 'back-tbar-row', name: 'T-Bar Row', muscle: 'Ruecken', subMuscleId: 'upper-back',
+    type: 'compound', equipment: 'barbell', isBodyweight: false,
+    description: 'Rudervariante mit engem Zugwinkel fuer oberen Ruecken, Rhomboiden und Lats.',
+    tips: 'Brust stabil halten. Griff zur unteren Brust oder zum oberen Bauch ziehen.',
+  },
+  {
+    id: 'shoulder-cable-lateral-raise', name: 'Cable Lateral Raise', muscle: 'Schulter', subMuscleId: 'delts-side',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Seitheben am Kabelzug fuer konstante Spannung auf der seitlichen Schulter.',
+    tips: 'Kabel tief einstellen. Arm seitlich bis knapp ueber Schulterhoehe anheben.',
+  },
+  {
+    id: 'shoulder-machine-rear-delt', name: 'Rear Delt Fly Machine', muscle: 'Schulter', subMuscleId: 'delts-rear',
+    type: 'isolation', equipment: 'machine', isBodyweight: false,
+    description: 'Gefuehrte Reverse-Fly-Maschine fuer die hintere Schulter.',
+    tips: 'Brust an das Pad lehnen. Arme kontrolliert nach hinten oeffnen.',
+  },
+  {
+    id: 'shoulder-machine-lateral-raise', name: 'Lateral Raise Machine', muscle: 'Schulter', subMuscleId: 'delts-side',
+    type: 'isolation', equipment: 'machine', isBodyweight: false,
+    description: 'Maschinen-Seitheben fuer eine stabile und saubere Belastung der seitlichen Schulter.',
+    tips: 'Sitzhoehe so einstellen, dass Ellbogen auf Schulterhoehe starten.',
+  },
+  {
+    id: 'arms-bayesian-curl', name: 'Bayesian Cable Curl', muscle: 'Arme', subMuscleId: 'biceps-long',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Rueckwaerts zum Kabelzug stehender Curl fuer starke Dehnung des langen Bizepskopfes.',
+    tips: 'Leicht nach vorne versetzt stehen. Oberarm hinter dem Koerper halten.',
+  },
+  {
+    id: 'arms-concentration-curl', name: 'Concentration Curl', muscle: 'Arme', subMuscleId: 'biceps-short',
+    type: 'isolation', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Einarmiger Curl mit dem Ellbogen am Oberschenkel fuer einen sauberen Bizeps-Fokus.',
+    tips: 'Keine Schulterbewegung. Volle Streckung unten und oben bewusst anspannen.',
+  },
+  {
+    id: 'arms-cross-body-hammer', name: 'Cross Body Hammer Curl', muscle: 'Arme', subMuscleId: 'brachialis',
+    type: 'isolation', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Hammer-Curl diagonal zum Koerper fuer Brachialis und Unterarm.',
+    tips: 'Neutralgriff beibehalten. Hantel Richtung gegnueberliegende Schulter fuehren.',
+  },
+  {
+    id: 'arms-rope-hammer-curl', name: 'Rope Hammer Curl', muscle: 'Arme', subMuscleId: 'brachialis',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Hammer-Curl mit dem Seil am Kabelzug fuer Brachialis und Unterarm.',
+    tips: 'Ellbogen fixiert halten. Seil in neutralem Griff nach oben ziehen.',
+  },
+  {
+    id: 'arms-cable-overhead-triceps', name: 'Cable Overhead Triceps Extension', muscle: 'Arme', subMuscleId: 'triceps-long',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Trizeps-Extension ueber Kopf am Kabelzug fuer den langen Trizepskopf.',
+    tips: 'Ellbogen eng halten. Nur die Unterarme bewegen.',
+  },
+  {
+    id: 'arms-single-arm-reverse-pushdown', name: 'Single-Arm Reverse Pushdown', muscle: 'Arme', subMuscleId: 'triceps-medial',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Einarmiges Pushdown mit Untergriff fuer einen gezielteren Reiz auf den medialen Trizepskopf.',
+    tips: 'Untergriff verwenden und Ellbogen nah am Koerper fixieren.',
+  },
+  {
+    id: 'legs-seated-calf-raise', name: 'Seated Calf Raise', muscle: 'Beine', subMuscleId: 'calves',
+    type: 'isolation', equipment: 'machine', isBodyweight: false,
+    description: 'Sitzendes Wadenheben fuer die tieferen Wadenanteile und saubere Dehnung.',
+    tips: 'Fersen tief absenken und oben kurz maximal anspannen.',
+  },
+  {
+    id: 'legs-standing-calf-raise', name: 'Standing Calf Raise', muscle: 'Beine', subMuscleId: 'calves',
+    type: 'isolation', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Stehendes Wadenheben ohne Zusatzgewicht. Ideal fuer Volumen oder als Fallback ohne Geraete.',
+    tips: 'Auf einer Kante arbeiten falls moeglich. Langsam ablassen und sauber hochdruecken.',
+  },
+  {
+    id: 'legs-nordic-curl', name: 'Nordic Curl', muscle: 'Beine', subMuscleId: 'hamstrings',
+    type: 'compound', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Koerpergewichtsuebung fuer die Hamstrings mit sehr hohem Reiz in der exzentrischen Phase.',
+    tips: 'Knie weich polstern. Langsam nach vorne ablassen und mit den Haenden abfangen falls noetig.',
+  },
+  {
+    id: 'legs-cable-kickback', name: 'Cable Kickback', muscle: 'Beine', subMuscleId: 'glutes',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Kickback am Kabelzug fuer isolierte Gluteus-Arbeit.',
+    tips: 'Oberkoerper stabil halten. Ferse nach hinten oben druecken.',
+  },
+  {
+    id: 'legs-cossack-squat', name: 'Cossack Squat', muscle: 'Beine', subMuscleId: 'adductors',
+    type: 'compound', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Seitliche tiefe Kniebeuge mit viel Arbeit fuer Adduktoren, Mobilitaet und Beinachse.',
+    tips: 'Ein Bein lang lassen. Tief in die Seite sinken und den Oberkoerper aufrecht halten.',
+  },
+  {
+    id: 'legs-cable-adduction', name: 'Cable Adduction', muscle: 'Beine', subMuscleId: 'adductors',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Adduktionsbewegung am Kabelzug fuer die Innenseite des Oberschenkels.',
+    tips: 'Langsam nach innen ziehen. Becken ruhig halten und nicht ausweichen.',
+  },
+  {
+    id: 'legs-banded-tibialis-raise', name: 'Banded Tibialis Raise', muscle: 'Beine', subMuscleId: 'tibialis',
+    type: 'isolation', equipment: 'band', isBodyweight: false,
+    description: 'Tibialis-Training mit Band fuer Schienbein und Sprunggelenkskontrolle.',
+    tips: 'Band um den Fuss legen. Zehen aktiv Richtung Schienbein ziehen.',
+  },
+  {
+    id: 'core-ab-wheel', name: 'Ab Wheel Rollout', muscle: 'Core', subMuscleId: 'abs',
+    type: 'compound', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Rollout mit dem Ab-Wheel fuer sehr hohe Spannung auf Bauch und Core.',
+    tips: 'Rumpf komplett fest halten. Nur so weit nach vorne rollen wie die Position sauber bleibt.',
+  },
+  {
+    id: 'core-pallof-press', name: 'Pallof Press', muscle: 'Core', subMuscleId: 'obliques',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Anti-Rotationsuebung am Kabelzug fuer seitliche Bauchmuskeln und Core-Stabilitaet.',
+    tips: 'Griff vor der Brust halten und nach vorne ausstrecken ohne dich verdrehen zu lassen.',
+  },
+  {
+    id: 'neck-lateral-flexion', name: 'Neck Lateral Flexion (Band)', muscle: 'Nacken', subMuscleId: 'neck',
+    type: 'isolation', equipment: 'band', isBodyweight: false,
+    description: 'Seitliche Nackenbeugung mit Band fuer eine rundere Nackenbelastung.',
+    tips: 'Band seitlich am Kopf ansetzen. Ohr kontrolliert Richtung Schulter ziehen.',
+  },
+  {
+    id: 'arms-farmers-carry', name: 'Farmer Carry', muscle: 'Arme', subMuscleId: 'forearms',
+    type: 'compound', equipment: 'dumbbell', isBodyweight: false,
+    description: 'Gehen mit schweren Kurzhanteln fuer Griffkraft, Unterarme und allgemeine Stabilitaet.',
+    tips: 'Brust stolz halten. Schultern tief lassen und die Hanteln fest greifen.',
+  },
+  {
+    id: 'arms-bench-dips', name: 'Bench Dips', muscle: 'Arme', subMuscleId: 'triceps-medial',
+    type: 'compound', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Trizeps-Dips an der Bank mit Koerpergewicht als einfacher Fallback fuer den Trizeps.',
+    tips: 'Haende nah am Koerper platzieren. Ellbogen nach hinten fuehren und nicht nach aussen spreizen.',
+  },
+  {
+    id: 'back-cable-shrug', name: 'Cable Shrug', muscle: 'Ruecken', subMuscleId: 'traps',
+    type: 'isolation', equipment: 'cable', isBodyweight: false,
+    description: 'Shrugs am Kabelzug fuer konstanten Zug auf den oberen Trapez.',
+    tips: 'Schultern gerade nach oben ziehen und die Spannung oben kurz halten.',
+  },
+  {
+    id: 'legs-toe-raise-walk', name: 'Toe Raise Walk', muscle: 'Beine', subMuscleId: 'tibialis',
+    type: 'isolation', equipment: 'bodyweight', isBodyweight: true,
+    description: 'Gehen auf den Fersen mit angehobenen Zehen fuer Tibialis und Sprunggelenkskontrolle.',
+    tips: 'Zehen aktiv hochziehen und kleine kontrollierte Schritte machen.',
+  },
 ];
 
-// Mapping von alten "Arme" zu Bizeps/Trizeps für Kompatibilität
-export const MUSCLE_GROUPS = {
-  'Brust': { color: '#FF6B6B', label: 'Brust' },
-  'Rücken': { color: '#4ECDC4', label: 'Rücken' },
-  'Schulter': { color: '#45B7D1', label: 'Schulter' },
-  'Bizeps': { color: '#96CEB4', label: 'Bizeps' },
-  'Trizeps': { color: '#FFEAA7', label: 'Trizeps' },
-  'Beine': { color: '#DDA0DD', label: 'Beine' },
-  'Core': { color: '#98D8C8', label: 'Core/Bauch' },
-};
-
-// Erweiterte Lebensmittel-Datenbank mit mehr Mikronährstoffen
-export const FOOD_DB_EXTENDED = [
-  { id: 'f1', name: 'Hähnchen (100g)', kcal: 165, p: 31, c: 0, f: 3.6, micros: { zn: 1, mg: 25, fe: 1, vitB12: 0.3 }, tags: ['protein', 'dinner'] },
-  { id: 'f2', name: 'Reis (200g)', kcal: 260, p: 5, c: 56, f: 0.5, micros: { mg: 30, fe: 0.4 }, tags: ['carbs', 'lunch'] },
-  { id: 'f3', name: 'Ei (Stk)', kcal: 70, p: 6, c: 0.6, f: 5, micros: { zn: 0.6, vitD: 1, vitB12: 0.6 }, tags: ['fat', 'breakfast'] },
-  { id: 'f4', name: 'Whey Shake', kcal: 110, p: 24, c: 2, f: 1, micros: { ca: 100, vitB12: 0.5 }, tags: ['protein', 'snack'] },
-  { id: 'f5', name: 'Haferflocken (50g)', kcal: 180, p: 7, c: 30, f: 3.5, micros: { mg: 60, zn: 1.5, fe: 2 }, tags: ['carbs', 'breakfast'] },
-  { id: 'f6', name: 'Magerquark (250g)', kcal: 170, p: 30, c: 10, f: 1, micros: { ca: 250, vitB12: 0.8 }, tags: ['protein', 'dinner'] },
-  { id: 'f7', name: 'Lachs (150g)', kcal: 280, p: 30, c: 0, f: 18, micros: { omega3: 3.5, vitD: 12, vitB12: 4 }, tags: ['protein', 'fat', 'dinner'] },
-  { id: 'f8', name: 'Banane', kcal: 95, p: 1.2, c: 22, f: 0.3, micros: { mg: 32, vitC: 10 }, tags: ['carbs', 'snack'] },
-  { id: 'f9', name: 'Spinat (100g)', kcal: 23, p: 2.9, c: 1.4, f: 0.4, micros: { fe: 2.7, mg: 79, ca: 99, vitC: 28 }, tags: ['vegetable'] },
-  { id: 'f10', name: 'Mandeln (30g)', kcal: 180, p: 6, c: 2, f: 16, micros: { mg: 80, vitE: 7.3, ca: 75 }, tags: ['fat', 'snack'] },
-  { id: 'f11', name: 'Avocado (1/2)', kcal: 160, p: 2, c: 8, f: 15, micros: { mg: 30, vitC: 10, vitE: 2 }, tags: ['fat', 'snack'] },
-  { id: 'f12', name: 'Brokkoli (150g)', kcal: 51, p: 4.2, c: 6.5, f: 0.5, micros: { vitC: 135, ca: 72, fe: 1.1 }, tags: ['vegetable'] },
-  { id: 'f13', name: 'Süßkartoffel (200g)', kcal: 180, p: 3.5, c: 41, f: 0.1, micros: { mg: 50, vitC: 5, vitA: 960 }, tags: ['carbs'] },
-  { id: 'f14', name: 'Griechischer Joghurt (200g)', kcal: 130, p: 20, c: 8, f: 0.7, micros: { ca: 200, vitB12: 1.2 }, tags: ['protein', 'snack'] },
-  { id: 'f15', name: 'Thunfisch Dose (150g)', kcal: 165, p: 36, c: 0, f: 1, micros: { omega3: 0.5, vitD: 3, vitB12: 4 }, tags: ['protein'] },
-  { id: 'f16', name: 'Kidneybohnen (150g)', kcal: 200, p: 13, c: 30, f: 1, micros: { fe: 4, mg: 60, zn: 1.5 }, tags: ['protein', 'carbs'] },
-  { id: 'f17', name: 'Vollkornbrot (2 Scheiben)', kcal: 160, p: 8, c: 28, f: 2, micros: { fe: 2, mg: 40, zn: 1 }, tags: ['carbs', 'breakfast'] },
-  { id: 'f18', name: 'Käse (30g)', kcal: 120, p: 7.5, c: 0.5, f: 10, micros: { ca: 200, vitB12: 0.5, zn: 1 }, tags: ['fat', 'protein'] },
-  { id: 'f19', name: 'Orange', kcal: 60, p: 1.2, c: 12, f: 0.2, micros: { vitC: 70, ca: 50 }, tags: ['carbs', 'snack'] },
-  { id: 'f20', name: 'Rindfleisch (150g)', kcal: 250, p: 38, c: 0, f: 10, micros: { fe: 4, zn: 6, vitB12: 4 }, tags: ['protein', 'dinner'] },
-];
-
-// Mikronährstoff-Referenzwerte (empfohlene Tagesdosis)
-export const MICRO_RDA = {
-  zn: { name: 'Zink', unit: 'mg', rda: 15, description: 'Wichtig für Immunsystem und Wundheilung' },
-  mg: { name: 'Magnesium', unit: 'mg', rda: 400, description: 'Wichtig für Muskelfunktion und Energie' },
-  ca: { name: 'Calcium', unit: 'mg', rda: 1000, description: 'Wichtig für Knochen und Zähne' },
-  fe: { name: 'Eisen', unit: 'mg', rda: 15, description: 'Wichtig für Sauerstofftransport' },
-  vitD: { name: 'Vitamin D', unit: 'µg', rda: 20, description: 'Wichtig für Knochen und Immunsystem' },
-  vitC: { name: 'Vitamin C', unit: 'mg', rda: 100, description: 'Antioxidans, wichtig für Immunsystem' },
-  vitB12: { name: 'Vitamin B12', unit: 'µg', rda: 4, description: 'Wichtig für Nerven und Blutbildung' },
-  omega3: { name: 'Omega-3', unit: 'g', rda: 2, description: 'Wichtig für Herz und Gehirn' },
-};
-
-// Barcode Datenbank
 export const BARCODE_DB = {
-  '40000001': { id: 'f1', name: 'Hähnchen (100g)', kcal: 165, p: 31, c: 0, f: 3.6, micros: { zn: 1, mg: 25 }, tags: ['protein', 'dinner'] },
+  '40000001': { id: 'f1', name: 'Haehnchen (100g)', kcal: 165, p: 31, c: 0, f: 3.6, micros: { zn: 1, mg: 25 }, tags: ['protein', 'dinner'] },
   '40000002': { id: 'f4', name: 'Whey Shake', kcal: 110, p: 24, c: 2, f: 1, micros: { ca: 100 }, tags: ['protein', 'snack'] },
-  '40000003': { id: 'f7', name: 'Lachs (150g)', kcal: 280, p: 30, c: 0, f: 18, micros: { omega3: 3.5, vitD: 12, vitB12: 4 }, tags: ['protein', 'fat', 'dinner'] },
 };
-
-// Vordefinierte Workout-Vorlagen
-export const WORKOUT_TEMPLATES = [
-  {
-    id: 'w1',
-    name: 'Push Day',
-    description: 'Brust, Schulter, Trizeps',
-    exercises: ['ex1', 'ex2', 'ex4', 'ex5', 'ex9', 'ex30'],
-    estimatedTime: 60,
-    difficulty: 'mittel',
-  },
-  {
-    id: 'w2',
-    name: 'Pull Day',
-    description: 'Rücken, Bizeps',
-    exercises: ['ex7', 'ex8', 'ex25', 'ex10', 'ex14'],
-    estimatedTime: 55,
-    difficulty: 'mittel',
-  },
-  {
-    id: 'w3',
-    name: 'Leg Day',
-    description: 'Komplettes Beintraining',
-    exercises: ['ex6', 'ex12', 'ex19', 'ex20', 'ex21', 'ex22'],
-    estimatedTime: 65,
-    difficulty: 'schwer',
-  },
-  {
-    id: 'w4',
-    name: 'Upper Body',
-    description: 'Kompletter Oberkörper',
-    exercises: ['ex1', 'ex4', 'ex8', 'ex10', 'ex9'],
-    estimatedTime: 50,
-    difficulty: 'mittel',
-  },
-  {
-    id: 'w5',
-    name: 'Full Body',
-    description: 'Ganzkörpertraining',
-    exercises: ['ex6', 'ex1', 'ex8', 'ex4', 'ex33'],
-    estimatedTime: 70,
-    difficulty: 'schwer',
-  },
-  {
-    id: 'w6',
-    name: 'Core Blast',
-    description: 'Intensives Bauchtraining',
-    exercises: ['ex33', 'ex34', 'ex35', 'ex36', 'ex37'],
-    estimatedTime: 30,
-    difficulty: 'mittel',
-  },
-];
