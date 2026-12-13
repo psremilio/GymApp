@@ -1,0 +1,241 @@
+{
+  "reviewDate": "2026-07-03",
+  "statusMeaning": {
+    "approved": "Visuell und fachlich fuer die aktuelle App-Fassung brauchbar.",
+    "usable-needs-replacement": "Besser als kein Bild und im Flow nutzbar, aber Detail/Griff/Setup soll spaeter ersetzt werden.",
+    "rejected": "Nicht referenzieren; Kandidat ist in rejected.json blockiert."
+  },
+  "reviewedContactSheets": [
+    "output/gymapp-image-qa/arms.png",
+    "output/gymapp-image-qa/legs.png",
+    "output/gymapp-image-qa/core_neck.png",
+    "output/gymapp-image-qa/chest_back_shoulder.png",
+    "output/playwright/exercise-new-final-candidates-contact.png",
+    "output/playwright/exercise-batch2-final-candidates-contact.png",
+    "output/playwright/exercise-batch3-final-candidates-contact.png",
+    "output/playwright/exercise-batch4-final-v2-candidates-contact.png",
+    "output/playwright/exercise-batch5-final-v2-candidates-contact.png",
+    "output/exercise-image-candidates/wave-2026-06-29-10/wave-10-contact.png",
+    "output/exercise-image-candidates/wave-2026-06-29-10/wave-10-accepted-contact.png",
+    "output/exercise-image-candidates/wave-2026-06-29-11/wave-11-accepted-contact.png",
+    "output/exercise-image-candidates/wave-2026-06-29-12/wave-12-accepted-contact.png",
+    "output/exercise-image-candidates/wave-2026-06-29-13/wave-13-accepted-contact.png",
+    "output/exercise-image-candidates/wave-2026-06-29-14/wave-14-accepted-contact.png",
+    {
+      "file": "output/exercise-image-candidates/wave-2026-06-30-15/wave-15-contact.png",
+      "reviewedAt": "2026-06-30",
+      "status": "accepted",
+      "notes": "Wave 15 accepted 12 additional strips after candidate contact-sheet review and focused original-size review for Dumbbell PJR Pullover, Dumbbell Seal Row, and Single-Arm Machine Fly."
+    },
+    "output/exercise-image-candidates/wave-2026-06-30-16/wave-16-contact.png",
+    {
+      "file": "output/exercise-image-candidates/wave-2026-06-30-17/wave-17-contact.png",
+      "reviewedAt": "2026-06-30",
+      "status": "accepted",
+      "notes": "Wave 17 accepted 12 additional strips after candidate contact-sheet review and focused original-size review for JM Press, Dumbbell Suitcase Deadlift, Pseudo Planche Push-Up, and Landmine Floor Press."
+    },
+    {
+      "file": "output/exercise-image-candidates/wave-2026-06-30-18/wave-18-contact.png",
+      "reviewedAt": "2026-06-30",
+      "status": "accepted-with-replacement",
+      "notes": "Wave 18 accepted 12 additional strips after contact-sheet review. Sternum Pull-Up v1 was rejected as too close to a normal pull-up; v2 was accepted after original-size review. Lying Cable Pullover, Cable Drag Curl, Reverse-Grip Bench Press, and Cable Scarecrow were also reviewed at original size."
+    },
+    {
+      "file": "output/exercise-image-candidates/wave-2026-06-30-19/wave-19-contact.png",
+      "reviewedAt": "2026-06-30",
+      "status": "accepted",
+      "notes": "Wave 19 accepted 12 additional strips after direct main-thread generation, contact-sheet review, and original-size review for Commando Pull-Up and Cable Pallof Rotation. No web or ExerciseDB media/text was imported."
+    },
+    {
+      "file": "output/exercise-image-candidates/wave-2026-06-30-20/wave-20-contact.png",
+      "reviewedAt": "2026-06-30",
+      "status": "accepted-with-replacement",
+      "notes": "Wave 20 accepted 12 additional strips after direct main-thread generation and contact-sheet review. Kneeling Straight-Arm Pulldown v1 was rejected for excessive elbow bend; v2 was accepted. EZ-Bar Preacher Curl, Wide-Grip Pull-Up, Reverse Plank, and Prone Neck Extension were checked at larger size. No web or ExerciseDB media/text was imported."
+    },
+    {
+      "file": "output/exercise-image-candidates/wave-2026-06-30-21/wave-21-contact.png",
+      "reviewedAt": "2026-06-30",
+      "status": "accepted-with-replacement",
+      "notes": "Wave 21 accepted 12 additional strips after direct main-thread generation, contact-sheet review, original-size review for Chest Incline Cable Press, Dumbbell Cross-Body Triceps Extension, and Side-Lying Neck Lateral Flexion, plus replacement passes for Band Pullover, Cross-Body Triceps Extension, and a swapped neck candidate. No web or ExerciseDB media/text was imported."
+    },
+    {
+      "file": "output/exercise-image-candidates/wave-2026-06-30-22/wave-22-contact.png",
+      "reviewedAt": "2026-06-30",
+      "status": "accepted-with-replacement",
+      "notes": "Wave 22 accepted 12 new exercise strips after direct main-thread generation, contact-sheet review, and original-size review for Incline/Decline Machine Press, Plank Dumbbell Drag, and Prone T-Raise image quality. Seated Overhead Dumbbell Triceps Extension v1 was rejected for rounded panel-card styling; Dumbbell High Pull was rejected as too close to existing Dumbbell Upright Row; Prone T-Raise and Frog Pump generated candidates were recognized as existing IDs and not counted as new exercises. No web or ExerciseDB media/text was imported."
+    },
+    {
+      "file": "output/exercise-image-candidates/wave-2026-06-30-23/wave23-accepted-contact.png",
+      "reviewedAt": "2026-06-30",
+      "status": "accepted-with-replacement",
+      "notes": "Wave 23 accepted 12 additional strips after direct main-thread generation and contact-sheet review. Close-Grip Dumbbell Press was rejected as too close to Dumbbell Squeeze Press; 90/90 Dumbbell External Rotation was rejected as too close to existing Cuban/Scarecrow/90-90 rotation mechanics; Alternating Dumbbell Curl v1/v2 were rejected because the alternating side switch was not clear; Behind-Back Barbell Wrist Curl was rejected as too subtle for mobile and replaced with Chest-Supported Cable Row. No web or ExerciseDB media/text was imported."
+    },
+    {
+      "file": "output/exercise-image-candidates/wave-2026-07-02-24/wave24-accepted-contact.png",
+      "reviewedAt": "2026-07-02",
+      "status": "accepted-with-replacement",
+      "notes": "Wave 24 accepted 12 additional strips after direct main-thread generation and contact-sheet review, using the saved ExerciseDB source only as comparison context for candidate discovery and movement plausibility. Plate Pinch Hold was rejected because the grip did not read as a clear pinch hold, and Band Wrist Curl was rejected because the motion read too much like a biceps curl. No web or ExerciseDB media/text was imported."
+    },
+    {
+      "file": "output/exercise-image-candidates/wave-2026-07-02-25/wave25-candidates-contact.png",
+      "reviewedAt": "2026-07-02",
+      "status": "accepted-with-rejection",
+      "notes": "Wave 25 accepted 12 additional strips after direct main-thread generation, contact-sheet review, and original-size review for Barbell Hack Squat, Cable-Resisted Dead Bug, Barbell Push Jerk, and Barbell Clean Pull. Jefferson Squat was rejected because bar path and grip were too unclear for mobile. No web or ExerciseDB media/text was imported."
+    },
+    {
+      "file": "output/exercise-image-candidates/wave-2026-07-02-26/wave26-accepted-contact.png",
+      "reviewedAt": "2026-07-02",
+      "status": "accepted-with-replacement",
+      "notes": "Wave 26 accepted 12 additional strips after parallel subagent generation, contact-sheet review, and original-size review for Bear Plank Kick-Through, Dumbbell Shrug, Single-Leg Hamstring Curl Machine, and Bradford Press. Bear Plank Kick-Through v1 was rejected as too close to a mountain-climber/knee-drive; v2 was accepted. No web or ExerciseDB media/text was imported."
+    },
+    {
+      "file": "output/exercise-image-candidates/wave-2026-07-02-27/wave27-accepted-contact.png",
+      "reviewedAt": "2026-07-02",
+      "status": "accepted-with-replacements",
+      "notes": "Wave 27 accepted 12 additional strips after full contact-sheet review and focused original-size review. Front Plank with Twist v1 was rejected for unclear twist/perspective; Band Reverse Fly v1 was rejected as too close to Band Pull-Apart and replaced by bent-over v2."
+    },
+    {
+      "file": "output/exercise-image-candidates/wave-2026-07-02-28/wave28-accepted-contact.png",
+      "reviewedAt": "2026-07-02",
+      "status": "accepted-with-replacements",
+      "notes": "Wave 28 accepted 12 additional strips after parallel subagent generation, cache recovery, full contact-sheet review, and v2 replacement for Band Shrug, Band Bent-Over Hip Extension, Band Bicycle Crunch, Cable Twist Up-Down, and Cable Palm Rotational Row. ExerciseDB/Vault source was used only for names/taxonomy comparison; no source media or text was imported."
+    },
+    {
+      "file": "output/exercise-image-candidates/wave-2026-07-02-29/wave29-accepted-contact.png",
+      "reviewedAt": "2026-07-02",
+      "status": "accepted-with-replacements",
+      "notes": "Wave 29 accepted 12 additional strips after ExerciseDB/Vault gap comparison, parallel subagent generation, full contact-sheet review, and original-size review for Cable Twisting Pull, Lunge With Twist, Contralateral Forward Lunge v2, Band-Assisted Wheel Rollout v2, and Band Alternating V-Up. Contralateral Forward Lunge v1 showed shoulder pressing instead of a lunge; Band-Assisted Wheel Rollout v1 cropped the wheel in the end frame. No source media or text was imported."
+    },
+    {
+      "file": "output/exercise-image-candidates/wave-2026-07-02-30/wave30-final-accepted-contact.png",
+      "reviewedAt": "2026-07-03",
+      "status": "accepted-with-rejections",
+      "notes": "Wave 30 accepted 12 additional strips after visual contact-sheet review and original-size checks for subtle rotation/cable/band cases. Core Prone Twist On Stability Ball v1/v2 was rejected because the rotation was not mobile-readable; Core Twisted Leg Raise was integrated instead. No source media or text was imported."
+    }
+  ],
+  "currentConclusion": "Aktuell sind 540 Uebungen mit 540 lokalen Frame-Sets abgedeckt. Wave 30 wurde am 2026-07-03 mit 12 akzeptierten Strips abgeschlossen; Core Prone Twist On Stability Ball v1/v2 blieb wegen unklarer Rotation gesperrt und wurde nicht integriert. Es gibt keine integrierten Uebergangs- oder Platzhalterbilder.",
+  "qualityReplacements": [
+    {
+      "exerciseId": "arms-diamond-pushup",
+      "oldFile": "generated/arms-diamond-pushup-strip-v1.png",
+      "newFile": "generated/arms-diamond-pushup-strip-v2.png",
+      "reason": "Diamant-Handposition ist in v2 klar sichtbar."
+    },
+    {
+      "exerciseId": "arms-reverse-grip-pushdown",
+      "oldFile": "generated/arms-reverse-grip-pushdown-strip-v1.png",
+      "newFile": "generated/arms-reverse-grip-pushdown-strip-v2.png",
+      "reason": "Untergriff und Ellbogenfixierung sind in v2 klarer."
+    },
+    {
+      "exerciseId": "arms-single-arm-reverse-pushdown",
+      "oldFile": "generated/arms-single-arm-reverse-pushdown-strip-v1.png",
+      "newFile": "generated/arms-single-arm-reverse-pushdown-strip-v2.png",
+      "reason": "Einarmiger Untergriff ist in v2 besser lesbar."
+    },
+    {
+      "exerciseId": "neck-flexion",
+      "oldFile": "generated/neck-flexion-strip-v1.png",
+      "newFile": "generated/neck-flexion-strip-v2.png",
+      "reason": "Kopfband/Gesicht sind in v2 sauberer und besser lesbar."
+    },
+    {
+      "exerciseId": "neck-extension",
+      "oldFile": "generated/neck-extension-strip-v1.png",
+      "newFile": "generated/neck-extension-strip-v2.png",
+      "reason": "Bandfuehrung ist in v2 hinter dem Kopf klarer."
+    },
+    {
+      "exerciseId": "neck-lateral-flexion",
+      "oldFile": "generated/neck-lateral-flexion-strip-v1.png",
+      "newFile": "generated/neck-lateral-flexion-strip-v2.png",
+      "reason": "Seitliche Kopfbewegung und Bandrichtung sind in v2 klarer."
+    },
+    {
+      "exerciseId": "legs-nordic-curl",
+      "oldFile": "generated/legs-nordic-curl-strip-v1.png",
+      "newFile": "generated/legs-nordic-curl-strip-v2.png",
+      "reason": "Endposition bleibt in v2 als Nordic Curl lesbar und wirkt nicht wie Unterarmstuetz."
+    },
+    {
+      "exerciseId": "core-mountain-climbers",
+      "oldFile": "generated/core-mountain-climbers-strip-v1.png",
+      "newFile": "generated/core-mountain-climbers-strip-v2.png",
+      "reason": "Ganzer Koerper und beide Fuesse sind in v2 klarer sichtbar."
+    },
+    {
+      "exerciseId": "legs-adductor-machine",
+      "oldFile": "generated/legs-adductor-machine-strip-v1.png",
+      "newFile": "generated/legs-adductor-machine-strip-v2.png",
+      "reason": "Offene und geschlossene Maschinenposition sind in v2 klarer."
+    },
+    {
+      "exerciseId": "core-cable-crunch-twist",
+      "oldFile": "core-cable-crunch-twist-strip-v1.png",
+      "newFile": "generated/core-cable-crunch-twist-strip-v2.png",
+      "reason": "v1 wirkte zu sehr wie ein normaler Cable Crunch; v2 zeigt die diagonale Crunch-Rotation klarer."
+    },
+    {
+      "exerciseId": "chest-barbell-floor-press",
+      "oldFile": "chest-barbell-floor-press-strip-v1.png",
+      "newFile": "generated/chest-barbell-floor-press-strip-v2.png",
+      "reason": "v1 hatte sichtbare Scheibenpraegungen/Zahlen; v2 zeigt glatte unmarkierte Scheiben."
+    },
+    {
+      "exerciseId": "shoulder-90-90-cable-internal-rotation",
+      "oldFile": "shoulder-90-90-cable-internal-rotation-strip-v1.png",
+      "newFile": "generated/shoulder-90-90-cable-internal-rotation-strip-v2.png",
+      "reason": "v1 zeigte die 90/90-Innenrotation am Ende zu schwach; v2 macht die Schulterrotation klarer."
+    },
+    {
+      "exerciseId": "shoulder-band-reverse-fly",
+      "oldFile": "shoulder-band-reverse-fly-strip-v1.png",
+      "newFile": "generated/shoulder-band-reverse-fly-strip-v2.png",
+      "reason": "v1 las sich zu nah am vorhandenen Band Pull-Apart; v2 zeigt die vorgebeugte Reverse-Fly-Mechanik mit Band unter den Fuessen klarer."
+    },
+    {
+      "exerciseId": "back-band-shrug",
+      "oldFile": "back-band-shrug-strip-v1.png",
+      "newFile": "generated/back-band-shrug-strip-v2.png",
+      "reason": "v1 zeigte kaum sichtbare Schulterhebung; v2 zeigt vertikale Shrug-Bewegung mit Band unter den Fuessen klarer."
+    },
+    {
+      "exerciseId": "legs-band-bent-over-hip-extension",
+      "oldFile": "legs-band-bent-over-hip-extension-strip-v1.png",
+      "newFile": "generated/legs-band-bent-over-hip-extension-strip-v2.png",
+      "reason": "v1 hatte einen Crop-/Fussklarheitsfehler; v2 zeigt Standfuss, Bandspannung und Hueftstreckung sauber."
+    },
+    {
+      "exerciseId": "core-band-bicycle-crunch",
+      "oldFile": "core-band-bicycle-crunch-strip-v1.png",
+      "newFile": "generated/core-band-bicycle-crunch-strip-v2.png",
+      "reason": "v2 macht Bandanker und diagonale Spannung beim Bicycle Crunch klarer."
+    },
+    {
+      "exerciseId": "core-cable-twist-up-down",
+      "oldFile": "core-cable-twist-up-down-strip-v1.png",
+      "newFile": "generated/core-cable-twist-up-down-strip-v2.png",
+      "reason": "v2 zeigt die diagonale Hoch-zu-Tief-Kabelrotation klarer."
+    },
+    {
+      "exerciseId": "back-cable-palm-rotational-row",
+      "oldFile": "back-cable-palm-rotational-row-strip-v1.png",
+      "newFile": "generated/back-cable-palm-rotational-row-strip-v2.png",
+      "reason": "v2 zeigt die einarmige Rotations-Rudermechanik besser als v1."
+    },
+    {
+      "exerciseId": "legs-dumbbell-contralateral-forward-lunge",
+      "oldFile": "legs-dumbbell-contralateral-forward-lunge-strip-v1.png",
+      "newFile": "generated/legs-dumbbell-contralateral-forward-lunge-strip-v2.png",
+      "reason": "v1 zeigte Schulterdruecken; v2 zeigt den einarmigen contralateral Forward Lunge klar."
+    },
+    {
+      "exerciseId": "core-band-assisted-wheel-rollout",
+      "oldFile": "core-band-assisted-wheel-rollout-strip-v1.png",
+      "newFile": "generated/core-band-assisted-wheel-rollout-strip-v2.png",
+      "reason": "v1 schnitt das Ab-Wheel im Endframe an; v2 zeigt Bandanker, Wheel und Endposition vollstaendig."
+    }
+  ],
+  "usableNeedsReplacement": [],
+  "nextReplacementPriority": []
+}

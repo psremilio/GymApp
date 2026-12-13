@@ -1,0 +1,356 @@
+{
+  "notes": [
+    "Diese Dateien duerfen nicht in Manifest oder Code-Mapping referenziert werden.",
+    "Grund: Sie zeigen keine fachlich passende Uebungserklaerung fuer die Zieluebung."
+  ],
+  "rejected": [
+    {
+      "file": "ig_096035150b56e49d016a04ad36532c8191bf477a76f2215609.png",
+      "targetExerciseId": "core-machine-crunch",
+      "reason": "Falsche Infografik/kein Uebungsbild",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_096035150b56e49d016a04adc3ea788191b358b1a46f8ce6c6.png",
+      "targetExerciseId": "core-machine-crunch",
+      "reason": "Falsche Infografik/kein Uebungsbild",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_096035150b56e49d016a04ae5c93dc81918618997091be70f5.png",
+      "targetExerciseId": "core-cable-crunch-test",
+      "reason": "Falsche Infografik/kein Uebungsbild",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_096035150b56e49d016a04b54d3cbc81918950e4fe324670f7.png",
+      "targetExerciseId": "legs-adductor-machine",
+      "reason": "Falsche Infografik/kein Uebungsbild",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_096035150b56e49d016a04bce004548191839d5b8d8190d585.png",
+      "targetExerciseId": "legs-bulgarian-split-squat",
+      "reason": "Falsche Natural-Resources-Infografik/kein Uebungsbild",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_0ca4a7800a2dca9a016a04ce85830881918d27b3c0cff3f32f.png",
+      "targetExerciseId": "core-wood-chop",
+      "reason": "Stilbruch: weisser Hintergrund, keine GymApp-Muskelmarkierung; bessere blaue Variante verwendet",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_0ca4a7800a2dca9a016a04cef997208191a5d6f9d73929f1e7.png",
+      "targetExerciseId": "core-mountain-climbers",
+      "reason": "Stilbruch: weisser Hintergrund und keine Muskelmarkierung; nicht ins Projekt uebernommen",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_0ca4a7800a2dca9a016a04cf1dd1b88191a9990de1f95f1476.png",
+      "targetExerciseId": "core-bicycle-crunch",
+      "reason": "Stilbruch: weisser Hintergrund und keine Muskelmarkierung; nicht ins Projekt uebernommen",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_0e07e89c6c1ee2e4016a04d7a847f48191b2f07b9a6410a989.png",
+      "targetExerciseId": "legs-nordic-curl",
+      "reason": "Muskelmarkierung nicht eindeutig genug fuer Hamstrings; bessere Variante verwendet",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_092e1dfd4b564b16016a04d71a66ac8191acbe0913e40b4b2d.png",
+      "targetExerciseId": "arms-wrist-curl",
+      "reason": "Bewegung wirkt zu stark wie normaler Bizepscurl; Handgelenkbeugung nicht eindeutig genug",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_092e1dfd4b564b16016a04d78871008191b947cc17d70af1c4.png",
+      "targetExerciseId": "arms-cable-overhead-triceps",
+      "reason": "Rope-Setup und Endposition weniger klar als verwendete Variante",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_092e1dfd4b564b16016a04d83f13508191a5776bbbe2ea2ba5.png",
+      "targetExerciseId": "arms-chin-up",
+      "reason": "Untergriff und Bewegung aus Rueckenperspektive nicht eindeutig genug",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "arms-diamond-pushup-strip-v1.png",
+      "targetExerciseId": "arms-diamond-pushup",
+      "reason": "Uebergangsversion ersetzt: Diamant-Handposition zu klein/unklar",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "arms-reverse-grip-pushdown-strip-v1.png",
+      "targetExerciseId": "arms-reverse-grip-pushdown",
+      "reason": "Uebergangsversion ersetzt: Reverse-Grip zu wenig lesbar",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "arms-single-arm-reverse-pushdown-strip-v1.png",
+      "targetExerciseId": "arms-single-arm-reverse-pushdown",
+      "reason": "Uebergangsversion ersetzt: einarmiger Reverse-Grip zu subtil",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "neck-flexion-strip-v1.png",
+      "targetExerciseId": "neck-flexion",
+      "reason": "Uebergangsversion ersetzt: Bandfuehrung am Kopf nicht sauber genug",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "neck-extension-strip-v1.png",
+      "targetExerciseId": "neck-extension",
+      "reason": "Uebergangsversion ersetzt: Band ueber Stirn/Gesicht nicht ideal",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "neck-lateral-flexion-strip-v1.png",
+      "targetExerciseId": "neck-lateral-flexion",
+      "reason": "Uebergangsversion ersetzt: Detailansicht zu eng/unsauber",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "legs-nordic-curl-strip-v1.png",
+      "targetExerciseId": "legs-nordic-curl",
+      "reason": "Uebergangsversion ersetzt: Endposition zu nah am Unterarmstuetz",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "core-mountain-climbers-strip-v1.png",
+      "targetExerciseId": "core-mountain-climbers",
+      "reason": "Uebergangsversion ersetzt: Fuss-/Beinposition durch engen Ausschnitt nicht perfekt",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "legs-adductor-machine-strip-v1.png",
+      "targetExerciseId": "legs-adductor-machine",
+      "reason": "Uebergangsversion ersetzt: Bewegungsspielraum nicht deutlich genug",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_0cc00175ff909caa016a04e75cba9081918692600466615ca8.png",
+      "targetExerciseId": "arms-diamond-pushup",
+      "reason": "Startframe zeigt Diamant-Handform nicht klar genug",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_0cc00175ff909caa016a04e84876948191af606d07ea288363.png",
+      "targetExerciseId": "arms-single-arm-reverse-pushdown",
+      "reason": "Endframe-Griff wirkt zu neutral, Supination nicht eindeutig",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_0ba3525330f01fd7016a04e807024481918455c517d1bbaca9.png",
+      "targetExerciseId": "core-mountain-climbers",
+      "reason": "Links/rechts aus Seitenansicht weniger eindeutig",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_0ba3525330f01fd7016a04e83491c48191b3b46e019eb9644d.png",
+      "targetExerciseId": "legs-adductor-machine",
+      "reason": "Moegliche logoartige Kleidungsmarkierung",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "ig_0ba3525330f01fd7016a04e95dcaa481919392b66697f51fa7.png",
+      "targetExerciseId": "legs-adductor-machine",
+      "reason": "Kleine helle Kleidungsmarkierung weiterhin sichtbar",
+      "date": "2026-05-13"
+    },
+    {
+      "file": "shoulder-dumbbell-halo-strip-v1.png",
+      "targetExerciseId": "shoulder-dumbbell-halo",
+      "reason": "Wave-12-Erstkandidat zu eng/oberkoerperlastig und stilistisch abweichend; v2 ist voller lesbarer Ganzkoerper-Strip.",
+      "date": "2026-06-29"
+    },
+    {
+      "file": "core-cable-crunch-twist-strip-v1.png",
+      "targetExerciseId": "core-cable-crunch-twist",
+      "reason": "Wave-13-Erstkandidat war fachlich zu nah am normalen Cable Crunch; diagonale Rotation war nicht klar genug lesbar. v2 ist als rotierender Oblique-Crunch akzeptiert.",
+      "date": "2026-06-29"
+    },
+    {
+      "file": "chest-barbell-floor-press-strip-v1.png",
+      "targetExerciseId": "chest-barbell-floor-press",
+      "reason": "Wave-14-Erstkandidat hatte sichtbare Scheibenpraegungen/Zahlen; v2 nutzt glatte unmarkierte Scheiben.",
+      "date": "2026-06-30"
+    },
+    {
+      "file": "shoulder-90-90-cable-internal-rotation-strip-v1.png",
+      "targetExerciseId": "shoulder-90-90-cable-internal-rotation",
+      "reason": "Wave-14-Erstkandidat zeigte die terminale Innenrotation nicht klar genug; v2 zeigt Start- und Innenrotationswinkel deutlicher.",
+      "date": "2026-06-30"
+    },
+    {
+      "file": "back-kneeling-straight-arm-pulldown-strip-v1-rejected-elbow-bend.png",
+      "targetExerciseId": "back-kneeling-straight-arm-pulldown",
+      "reason": "Wave-20-Erstkandidat beugte die Ellbogen zu stark und las sich dadurch eher als normaler Pulldown/Trizeps-Pushdown; v2 zeigt die Straight-Arm-Mechanik klarer.",
+      "date": "2026-06-30"
+    },
+    {
+      "file": "back-band-pullover-strip-v1-rejected-crunch.png",
+      "targetExerciseId": "back-band-pullover",
+      "reason": "Wave-21-Erstkandidat hob den Oberkoerper wie bei einem Crunch; v2 zeigt den Band-Pullover flach auf der Bank.",
+      "date": "2026-06-30"
+    },
+    {
+      "file": "arms-dumbbell-cross-body-triceps-extension-strip-v1-rejected-too-skullcrusher.png",
+      "targetExerciseId": "arms-dumbbell-cross-body-triceps-extension",
+      "reason": "Wave-21-Erstkandidat las sich zu stark als normale einarmige Skull-Crusher-Variante; v3 zeigt den diagonalen Cross-Body-Pfad klarer.",
+      "date": "2026-06-30"
+    },
+    {
+      "file": "arms-dumbbell-cross-body-triceps-extension-strip-v2-rejected-too-skullcrusher.png",
+      "targetExerciseId": "arms-dumbbell-cross-body-triceps-extension",
+      "reason": "Wave-21-v2 blieb trotz Schraegansicht zu nah an einer geraden Skull-Crusher-Linie; v3 wurde aus Top-Down-Perspektive akzeptiert.",
+      "date": "2026-06-30"
+    },
+    {
+      "file": "neck-supine-neck-flexion-strip-v1-rejected-crunch.png",
+      "targetExerciseId": "neck-supine-neck-flexion",
+      "reason": "Wave-21-Erstkandidat fuer Supine Neck Flexion hob Schultern/Oberkoerper und wirkte wie ein Crunch; die Uebung wurde nicht integriert.",
+      "date": "2026-06-30"
+    },
+    {
+      "file": "neck-supine-neck-flexion-strip-v2-rejected-shoulder-lift.png",
+      "targetExerciseId": "neck-supine-neck-flexion",
+      "reason": "Wave-21-v2 fuer Supine Neck Flexion hob weiterhin den oberen Ruecken; statt unsauberer Integration wurde Side-Lying Neck Lateral Flexion gewaehlt.",
+      "date": "2026-06-30"
+    },
+    {
+      "file": "arms-seated-overhead-dumbbell-triceps-extension-strip-v1-rejected-rounded-panels.png",
+      "targetExerciseId": "arms-seated-overhead-dumbbell-triceps-extension",
+      "reason": "Stilbruch: gerundete Panel-Karten statt normalem rechteckigem GymApp-Strip; v2 wurde akzeptiert.",
+      "date": "2026-06-30"
+    },
+    {
+      "file": "shoulder-dumbbell-high-pull-strip-v1-rejected-too-close-upright-row.png",
+      "targetExerciseId": "shoulder-dumbbell-high-pull",
+      "reason": "Bewegung liest im Strip zu nah an vorhandener Dumbbell Upright Row; nicht als neue Uebung integriert.",
+      "date": "2026-06-30"
+    },
+    {
+      "file": "chest-close-grip-dumbbell-press-strip-v1-rejected-too-close-squeeze-press.png",
+      "targetExerciseId": "chest-close-grip-dumbbell-press",
+      "reason": "Wave-23-Kandidat las sich zu nah an vorhandener Dumbbell Squeeze Press; nicht als neue Uebung integriert.",
+      "date": "2026-06-30"
+    },
+    {
+      "file": "shoulder-dumbbell-90-90-external-rotation-strip-v1-rejected-too-close-cuban-press.png",
+      "targetExerciseId": "shoulder-dumbbell-90-90-external-rotation",
+      "reason": "Wave-23-Kandidat war zu nah an vorhandener Cuban-Press-/Scarecrow-/90-90-External-Rotation-Mechanik und als eigener Bewegungsablauf nicht klar genug.",
+      "date": "2026-06-30"
+    },
+    {
+      "file": "arms-alternating-dumbbell-curl-strip-v1-rejected-no-side-switch.png",
+      "targetExerciseId": "arms-alternating-dumbbell-curl",
+      "reason": "Wave-23-Erstkandidat zeigte keine klare abwechselnde Seitenlogik; die Bewegung las sich wie ein normaler Curl.",
+      "date": "2026-06-30"
+    },
+    {
+      "file": "arms-alternating-dumbbell-curl-strip-v2-rejected-no-side-switch.png",
+      "targetExerciseId": "arms-alternating-dumbbell-curl",
+      "reason": "Wave-23-v2 zeigte weiterhin keine klare Links-Rechts-Wechselbewegung; nicht integriert.",
+      "date": "2026-06-30"
+    },
+    {
+      "file": "arms-behind-back-barbell-wrist-curl-strip-v1-rejected-too-subtle-mobile.png",
+      "targetExerciseId": "arms-behind-back-barbell-wrist-curl",
+      "reason": "Wave-23-Kandidat blieb als reine Handgelenksbewegung auf Mobile-Groesse zu subtil und wurde durch Chest-Supported Cable Row ersetzt.",
+      "date": "2026-06-30"
+    },
+    {
+      "file": "arms-plate-pinch-hold-strip-v1-rejected-grip-not-clear.png",
+      "targetExerciseId": "arms-plate-pinch-hold",
+      "reason": "Wave-24-Kandidat zeigte eher einen Griff durch die Scheibenoeffnung als einen klaren Pinch-Grip und war als statischer Griffhalt auf Mobile-Groesse zu unklar.",
+      "date": "2026-07-02"
+    },
+    {
+      "file": "arms-band-wrist-curl-strip-v1-rejected-too-much-biceps-curl.png",
+      "targetExerciseId": "arms-band-wrist-curl",
+      "reason": "Wave-24-Ersatzkandidat las sich trotz Bandanker zu stark als Bizepscurl; die isolierte Handgelenksbeugung war nicht klar genug.",
+      "date": "2026-07-02"
+    },
+    {
+      "file": "legs-jefferson-squat-strip-v1-rejected-bar-path-unclear.png",
+      "targetExerciseId": "legs-jefferson-squat",
+      "reason": "Wave-25-Kandidat zeigte keinen klaren Jefferson-Squat-Langhantelpfad zwischen den Beinen; Griff und Stangenposition waren fuer Mobile-QA zu missverstaendlich.",
+      "date": "2026-07-02"
+    },
+    {
+      "file": "core-bear-plank-kick-through-strip-v1-rejected-too-much-mountain-climber.png",
+      "targetExerciseId": "core-bear-plank-kick-through",
+      "reason": "Wave-26-Erstkandidat zeigte eher Bear-Plank-Kniezug/Mountain-Climber als klaren Kick-Through mit gestrecktem Bein; v2 wurde akzeptiert.",
+      "date": "2026-07-02"
+    },
+    {
+      "file": "core-front-plank-with-twist-strip-v1.png",
+      "targetExerciseId": "core-front-plank-with-twist",
+      "reason": "Wave-27-Kandidat zeigte keine klar lesbare Twist-Bewegung und wechselte die Perspektive; nicht integriert.",
+      "date": "2026-07-02"
+    },
+    {
+      "file": "shoulder-band-reverse-fly-strip-v1.png",
+      "targetExerciseId": "shoulder-band-reverse-fly",
+      "reason": "Wave-27-Erstkandidat las sich zu nah am vorhandenen Band Pull-Apart; v2 mit vorgebeugter Reverse-Fly-Mechanik wurde akzeptiert.",
+      "date": "2026-07-02"
+    },
+    {
+      "file": "back-band-shrug-strip-v1.png",
+      "targetExerciseId": "back-band-shrug",
+      "reason": "Wave-28-Erstkandidat zeigte die vertikale Schulterhebung zu schwach; v2 macht Shrug-Bewegung und Bandanker klarer.",
+      "date": "2026-07-02"
+    },
+    {
+      "file": "legs-band-bent-over-hip-extension-strip-v1.png",
+      "targetExerciseId": "legs-band-bent-over-hip-extension",
+      "reason": "Wave-28-Erstkandidat hatte einen Crop-/Fussklarheitsfehler; v2 zeigt Standfuss, Bandspannung und Hueftstreckung klarer.",
+      "date": "2026-07-02"
+    },
+    {
+      "file": "core-band-bicycle-crunch-strip-v1.png",
+      "targetExerciseId": "core-band-bicycle-crunch",
+      "reason": "Wave-28-Erstkandidat war brauchbar, aber v2 zeigt Bandanker und diagonale Bandspannung beim Bicycle Crunch klarer.",
+      "date": "2026-07-02"
+    },
+    {
+      "file": "core-cable-twist-up-down-strip-v1.png",
+      "targetExerciseId": "core-cable-twist-up-down",
+      "reason": "Wave-28-Erstkandidat zeigte die diagonale Hoch-zu-Tief-Rotation weniger eindeutig; v2 wurde akzeptiert.",
+      "date": "2026-07-02"
+    },
+    {
+      "file": "back-cable-palm-rotational-row-strip-v1.png",
+      "targetExerciseId": "back-cable-palm-rotational-row",
+      "reason": "Wave-28-Erstkandidat zeigte die Rotations-Rudermechanik weniger klar; v2 wurde akzeptiert.",
+      "date": "2026-07-02"
+    },
+    {
+      "file": "legs-dumbbell-contralateral-forward-lunge-strip-v1.png",
+      "targetExerciseId": "legs-dumbbell-contralateral-forward-lunge",
+      "reason": "Wave-29-Erstkandidat zeigte Schulterdruecken statt contralateral Forward Lunge; v2 wurde akzeptiert.",
+      "date": "2026-07-02"
+    },
+    {
+      "file": "core-band-assisted-wheel-rollout-strip-v1.png",
+      "targetExerciseId": "core-band-assisted-wheel-rollout",
+      "reason": "Wave-29-Erstkandidat zeigte eine brauchbare Rollout-Mechanik, aber das Ab-Wheel war im Endframe am rechten Rand angeschnitten; v2 wurde akzeptiert.",
+      "date": "2026-07-02"
+    },
+    {
+      "file": "core-prone-twist-on-stability-ball-strip-v1.png",
+      "targetExerciseId": "core-prone-twist-on-stability-ball",
+      "reason": "Wave-30-Erstkandidat zeigte im Kontaktbogen und in Originalgroesse eher einen statischen Prone Plank auf dem Ball; die Rotation war fuer die App-Erklaerung nicht klar genug.",
+      "date": "2026-07-03"
+    },
+    {
+      "file": "core-prone-twist-on-stability-ball-strip-v2.png",
+      "targetExerciseId": "core-prone-twist-on-stability-ball",
+      "reason": "Wave-30-Zweitkandidat verbesserte die Ballposition, zeigte die Drehbewegung aber weiterhin zu subtil; nicht integriert.",
+      "date": "2026-07-03"
+    }
+  ]
+}

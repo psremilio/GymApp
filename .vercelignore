@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.cache/
+.expo/
+.codex/
+.git/
+*.log
+expo-*.log
+expo-*.err.log
+web-build/
+ios/
+android/
+docs/
+exercise-image-candidates/

@@ -1,8 +1,7 @@
 import { registerRootComponent } from 'expo';
 
-import App from './App';
+import ThemeBootstrap from './src/ThemeBootstrap';
 
-// registerRootComponent calls AppRegistry.registerComponent('main', () => App);
-// It also ensures that whether you load the app in Expo Go or in a native build,
-// the environment is set up appropriately
-registerRootComponent(App);
+// ThemeBootstrap laedt zuerst die gespeicherte Darstellung (Hell/Dunkel/System) und danach App.js,
+// damit alle StyleSheets mit den richtigen Farben entstehen.
+registerRootComponent(ThemeBootstrap);

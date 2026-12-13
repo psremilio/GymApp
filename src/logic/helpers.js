@@ -1,29 +1,21 @@
+import { buildExerciseSwapOptions } from './exerciseLibrary';
+
+export { calculateBMR, calculateTDEE } from './userProfile';
+
 export const getAlternatives = (exercise, db) => {
-  const sameSubMuscle = db.filter(
-    (entry) =>
-      entry.id !== exercise.id &&
-      entry.muscle === exercise.muscle &&
-      exercise.subMuscleId &&
-      entry.subMuscleId === exercise.subMuscleId
-  );
-
-  if (sameSubMuscle.length > 0) {
-    return sameSubMuscle;
-  }
-
-  return db.filter((entry) => entry.muscle === exercise.muscle && entry.id !== exercise.id && entry.type !== exercise.type);
+  return buildExerciseSwapOptions(exercise, db, { limit: 8 });
 };
 
 export const getLastLog = (exerciseName, history) => {
-  if (!history) return { weight: '', reps: '' };
+  if (!history) return { weight: '', reps: '', rir: '' };
   for (let i = history.length - 1; i >= 0; i--) {
     const pastWorkout = history[i];
     if (pastWorkout.logs && pastWorkout.logs[exerciseName] && pastWorkout.logs[exerciseName].length > 0) {
       for (let j = pastWorkout.logs[exerciseName].length - 1; j >= 0; j--) {
         const set = pastWorkout.logs[exerciseName][j];
-        if (set.weight || set.reps) return { weight: set.weight || '', reps: set.reps || '' };
+        if (set.weight || set.reps) return { weight: set.weight || '', reps: set.reps || '', rir: set.rir || '' };
       }
     }
   }
-  return { weight: '', reps: '' };
+  return { weight: '', reps: '', rir: '' };
 };

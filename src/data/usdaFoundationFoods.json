@@ -1,0 +1,7407 @@
+{
+  "generatedAt": "2026-05-02T20:48:18.121Z",
+  "source": "FoodData_Central_foundation_food_json_2026-04-30.zip",
+  "sourceUrl": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_json_2026-04-30.zip",
+  "foods": [
+    {
+      "id": "usda-2262074",
+      "fdcId": 2262074,
+      "name": "Almond butter, creamy",
+      "kcal": 645,
+      "p": 20.8,
+      "c": 21.2,
+      "f": 53,
+      "micros": {
+        "mg": 268,
+        "zn": 3.18
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "almond butter creamy nut and seed products"
+    },
+    {
+      "id": "usda-2257045",
+      "fdcId": 2257045,
+      "name": "Almond milk, unsweetened, plain, refrigerated",
+      "kcal": 19.3,
+      "p": 0.7,
+      "c": 0.7,
+      "f": 1.6,
+      "micros": {
+        "mg": 8.25,
+        "zn": 0.08
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beverages",
+      "searchText": "almond milk unsweetened plain refrigerated beverages"
+    },
+    {
+      "id": "usda-1999631",
+      "fdcId": 1999631,
+      "name": "Almond milk, unsweetened, plain, shelf stable",
+      "kcal": 14.6,
+      "p": 0.6,
+      "c": 0.3,
+      "f": 1.2,
+      "micros": {
+        "mg": 6.78,
+        "zn": 0.17
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beverages",
+      "searchText": "almond milk unsweetened plain shelf stable beverages"
+    },
+    {
+      "id": "usda-2747652",
+      "fdcId": 2747652,
+      "name": "Anchovies, canned in olive oil, with salt, drained",
+      "kcal": 206,
+      "p": 26.9,
+      "c": 2.4,
+      "f": 9.8,
+      "micros": {
+        "mg": 228,
+        "zn": 2.54
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "anchovies canned in olive oil with salt drained finfish and shellfish products"
+    },
+    {
+      "id": "usda-2003590",
+      "fdcId": 2003590,
+      "name": "Apple juice, with added vitamin C, from concentrate, shelf stable",
+      "kcal": 48.4,
+      "p": 0.1,
+      "c": 11.4,
+      "f": 0.3,
+      "micros": {
+        "mg": 4.86,
+        "zn": 0
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "apple juice with added vitamin c from concentrate shelf stable fruits and fruit juices"
+    },
+    {
+      "id": "usda-1750340",
+      "fdcId": 1750340,
+      "name": "Apples, fuji, with skin, raw",
+      "kcal": 64.7,
+      "p": 0.1,
+      "c": 15.7,
+      "f": 0.2,
+      "micros": {
+        "mg": 4.67,
+        "zn": 0.02
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "apples fuji with skin raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-1750341",
+      "fdcId": 1750341,
+      "name": "Apples, gala, with skin, raw",
+      "kcal": 61,
+      "p": 0.1,
+      "c": 14.8,
+      "f": 0.1,
+      "micros": {
+        "mg": 4.95,
+        "zn": 0.02
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "apples gala with skin raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-1750342",
+      "fdcId": 1750342,
+      "name": "Apples, granny smith, with skin, raw",
+      "kcal": 58.9,
+      "p": 0.3,
+      "c": 14.1,
+      "f": 0.1,
+      "micros": {
+        "mg": 5.06,
+        "zn": 0.02
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "apples granny smith with skin raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-1750343",
+      "fdcId": 1750343,
+      "name": "Apples, honeycrisp, with skin, raw",
+      "kcal": 60,
+      "p": 0.1,
+      "c": 14.7,
+      "f": 0.1,
+      "micros": {
+        "mg": 4.15,
+        "zn": 0.02
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "apples honeycrisp with skin raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-1750339",
+      "fdcId": 1750339,
+      "name": "Apples, red delicious, with skin, raw",
+      "kcal": 61.8,
+      "p": 0.2,
+      "c": 14.8,
+      "f": 0.2,
+      "micros": {
+        "mg": 4.7,
+        "zn": 0.02
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "apples red delicious with skin raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2346414",
+      "fdcId": 2346414,
+      "name": "Applesauce, unsweetened, with added vitamin C",
+      "kcal": 51.6,
+      "p": 0.3,
+      "c": 12.3,
+      "f": 0.2,
+      "micros": {
+        "mg": 3.94,
+        "zn": 0
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "applesauce unsweetened with added vitamin c fruits and fruit juices"
+    },
+    {
+      "id": "usda-2710815",
+      "fdcId": 2710815,
+      "name": "Apricot, with skin, raw",
+      "kcal": 48.4,
+      "p": 1,
+      "c": 10.2,
+      "f": 0.4,
+      "micros": {
+        "mg": 8.88,
+        "zn": 0.15
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "apricot with skin raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2710822",
+      "fdcId": 2710822,
+      "name": "Arugula, baby, raw",
+      "kcal": 31,
+      "p": 1.6,
+      "c": 5.4,
+      "f": 0.3,
+      "micros": {
+        "mg": 42.6,
+        "zn": 0.35
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "arugula baby raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2710823",
+      "fdcId": 2710823,
+      "name": "Asparagus, green, raw",
+      "kcal": 28.1,
+      "p": 1.4,
+      "c": 5.1,
+      "f": 0.2,
+      "micros": {
+        "mg": 13.8,
+        "zn": 0.6
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "asparagus green raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2710824",
+      "fdcId": 2710824,
+      "name": "Avocado, Hass, peeled, raw",
+      "kcal": 223,
+      "p": 1.8,
+      "c": 8.3,
+      "f": 20.3,
+      "micros": {
+        "mg": 32.8,
+        "zn": 0.46
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "avocado hass peeled raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-1105073",
+      "fdcId": 1105073,
+      "name": "Bananas, overripe, raw",
+      "kcal": 85,
+      "p": 0.7,
+      "c": 20.1,
+      "f": 0.2,
+      "micros": {},
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "bananas overripe raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-1105314",
+      "fdcId": 1105314,
+      "name": "Bananas, ripe and slightly ripe, raw",
+      "kcal": 97,
+      "p": 0.7,
+      "c": 23,
+      "f": 0.3,
+      "micros": {
+        "mg": 28,
+        "zn": 0.16
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "bananas ripe and slightly ripe raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2644285",
+      "fdcId": 2644285,
+      "name": "Beans, black, canned, sodium added, drained and rinsed",
+      "kcal": 115,
+      "p": 6.9,
+      "c": 19.8,
+      "f": 1.3,
+      "micros": {
+        "mg": 32.5,
+        "zn": 0.74
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans black canned sodium added drained and rinsed legumes and legume products"
+    },
+    {
+      "id": "usda-2644287",
+      "fdcId": 2644287,
+      "name": "Beans, cannellini, canned, sodium added, drained and rinsed",
+      "kcal": 115,
+      "p": 7.4,
+      "c": 18.8,
+      "f": 1.2,
+      "micros": {
+        "mg": 29.3,
+        "zn": 0.52
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans cannellini canned sodium added drained and rinsed legumes and legume products"
+    },
+    {
+      "id": "usda-2644281",
+      "fdcId": 2644281,
+      "name": "Beans, cannellini, dry",
+      "kcal": 345,
+      "p": 21.6,
+      "c": 59.8,
+      "f": 2.2,
+      "micros": {
+        "mg": 154,
+        "zn": 2.72
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans cannellini dry legumes and legume products"
+    },
+    {
+      "id": "usda-747444",
+      "fdcId": 747444,
+      "name": "Beans, Dry, Black (0% moisture)",
+      "kcal": 110,
+      "p": 24.4,
+      "c": 0,
+      "f": 1.4,
+      "micros": {
+        "mg": 180,
+        "zn": 3.37
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry black 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747433",
+      "fdcId": 747433,
+      "name": "Beans, Dry, Brown (0% moisture)",
+      "kcal": 112,
+      "p": 25.6,
+      "c": 0,
+      "f": 1.1,
+      "micros": {
+        "mg": 158,
+        "zn": 3.71
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry brown 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747436",
+      "fdcId": 747436,
+      "name": "Beans, Dry, Carioca (0% moisture)",
+      "kcal": 113,
+      "p": 25.2,
+      "c": 0,
+      "f": 1.4,
+      "micros": {
+        "mg": 179,
+        "zn": 3.36
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry carioca 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747437",
+      "fdcId": 747437,
+      "name": "Beans, Dry, Cranberry (0% moisture)",
+      "kcal": 108,
+      "p": 24.4,
+      "c": 0,
+      "f": 1.2,
+      "micros": {
+        "mg": 166,
+        "zn": 3.03
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry cranberry 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747440",
+      "fdcId": 747440,
+      "name": "Beans, Dry, Dark Red Kidney (0% moisture)",
+      "kcal": 115,
+      "p": 25.9,
+      "c": 0,
+      "f": 1.3,
+      "micros": {
+        "mg": 164,
+        "zn": 3.29
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry dark red kidney 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747432",
+      "fdcId": 747432,
+      "name": "Beans, Dry, Flor de Mayo (0% moisture)",
+      "kcal": 101,
+      "p": 23.3,
+      "c": 0,
+      "f": 0.9,
+      "micros": {
+        "mg": 182,
+        "zn": 3.42
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry flor de mayo 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747446",
+      "fdcId": 747446,
+      "name": "Beans, Dry, Great Northern (0% moisture)",
+      "kcal": 110,
+      "p": 24.7,
+      "c": 0,
+      "f": 1.2,
+      "micros": {
+        "mg": 176,
+        "zn": 3.45
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry great northern 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747438",
+      "fdcId": 747438,
+      "name": "Beans, Dry, Light Red Kidney (0% moisture)",
+      "kcal": 109,
+      "p": 25,
+      "c": 0,
+      "f": 1,
+      "micros": {
+        "mg": 158,
+        "zn": 3.5
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry light red kidney 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747435",
+      "fdcId": 747435,
+      "name": "Beans, Dry, Light Tan (0% moisture)",
+      "kcal": 110,
+      "p": 24.6,
+      "c": 0,
+      "f": 1.3,
+      "micros": {
+        "mg": 178,
+        "zn": 3.23
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry light tan 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747430",
+      "fdcId": 747430,
+      "name": "Beans, Dry, Medium Red (0% moisture)",
+      "kcal": 111,
+      "p": 25.5,
+      "c": 0,
+      "f": 1,
+      "micros": {
+        "mg": 178,
+        "zn": 3.82
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry medium red 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747441",
+      "fdcId": 747441,
+      "name": "Beans, Dry, Navy (0% moisture)",
+      "kcal": 110,
+      "p": 24.1,
+      "c": 0,
+      "f": 1.5,
+      "micros": {
+        "mg": 180,
+        "zn": 3.31
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry navy 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747439",
+      "fdcId": 747439,
+      "name": "Beans, Dry, Pink (0% moisture)",
+      "kcal": 104,
+      "p": 23.4,
+      "c": 0,
+      "f": 1.2,
+      "micros": {
+        "mg": 164,
+        "zn": 3.26
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry pink 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747445",
+      "fdcId": 747445,
+      "name": "Beans, Dry, Pinto (0% moisture)",
+      "kcal": 106,
+      "p": 23.7,
+      "c": 0,
+      "f": 1.2,
+      "micros": {
+        "mg": 170,
+        "zn": 3.43
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry pinto 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747431",
+      "fdcId": 747431,
+      "name": "Beans, Dry, Red (0% moisture)",
+      "kcal": 96,
+      "p": 21.3,
+      "c": 0,
+      "f": 1.2,
+      "micros": {
+        "mg": 152,
+        "zn": 2.84
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry red 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747443",
+      "fdcId": 747443,
+      "name": "Beans, Dry, Small Red (0% moisture)",
+      "kcal": 106,
+      "p": 23.5,
+      "c": 0,
+      "f": 1.3,
+      "micros": {
+        "mg": 167,
+        "zn": 3.23
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry small red 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747442",
+      "fdcId": 747442,
+      "name": "Beans, Dry, Small White (0% moisture)",
+      "kcal": 110,
+      "p": 24.5,
+      "c": 0,
+      "f": 1.3,
+      "micros": {
+        "mg": 182,
+        "zn": 3.54
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry small white 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-747434",
+      "fdcId": 747434,
+      "name": "Beans, Dry, Tan (0% moisture)",
+      "kcal": 117,
+      "p": 26.8,
+      "c": 0,
+      "f": 1.1,
+      "micros": {
+        "mg": 198,
+        "zn": 3.5
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans dry tan 0 moisture legumes and legume products"
+    },
+    {
+      "id": "usda-2644294",
+      "fdcId": 2644294,
+      "name": "Beans, great northern, canned, sodium added, drained and rinsed",
+      "kcal": 117,
+      "p": 7,
+      "c": 19.3,
+      "f": 1.3,
+      "micros": {
+        "mg": 29.3,
+        "zn": 0.64
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans great northern canned sodium added drained and rinsed legumes and legume products"
+    },
+    {
+      "id": "usda-2644289",
+      "fdcId": 2644289,
+      "name": "Beans, kidney, dark red, canned, sodium added, sugar added, drained and rinsed",
+      "kcal": 127,
+      "p": 7.8,
+      "c": 21,
+      "f": 1.3,
+      "micros": {
+        "mg": 29.3,
+        "zn": 0.56
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans kidney dark red canned sodium added sugar added drained and rinsed legumes and legume products"
+    },
+    {
+      "id": "usda-2644290",
+      "fdcId": 2644290,
+      "name": "Beans, kidney, light red, canned, sodium added, sugar added, drained and rinsed",
+      "kcal": 127,
+      "p": 7.3,
+      "c": 21.4,
+      "f": 1.3,
+      "micros": {
+        "mg": 25.5,
+        "zn": 0.53
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans kidney light red canned sodium added sugar added drained and rinsed legumes and legume products"
+    },
+    {
+      "id": "usda-2644286",
+      "fdcId": 2644286,
+      "name": "Beans, navy, canned, sodium added, drained and rinsed",
+      "kcal": 119,
+      "p": 6.6,
+      "c": 20,
+      "f": 1.4,
+      "micros": {
+        "mg": 29.6,
+        "zn": 0.63
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans navy canned sodium added drained and rinsed legumes and legume products"
+    },
+    {
+      "id": "usda-2644292",
+      "fdcId": 2644292,
+      "name": "Beans, pinto, canned, sodium added, drained and rinsed",
+      "kcal": 117,
+      "p": 6.7,
+      "c": 19.6,
+      "f": 1.3,
+      "micros": {
+        "mg": 27.5,
+        "zn": 0.63
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "beans pinto canned sodium added drained and rinsed legumes and legume products"
+    },
+    {
+      "id": "usda-321611",
+      "fdcId": 321611,
+      "name": "Beans, snap, green, canned, regular pack, drained solids",
+      "kcal": 21,
+      "p": 1,
+      "c": 4.1,
+      "f": 0.4,
+      "micros": {
+        "mg": 12.7,
+        "zn": 0.19
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "beans snap green canned regular pack drained solids vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2346400",
+      "fdcId": 2346400,
+      "name": "Beans, snap, green, raw",
+      "kcal": 40,
+      "p": 2,
+      "c": 7.4,
+      "f": 0.3,
+      "micros": {
+        "mg": 28.2,
+        "zn": 0.35
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "beans snap green raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2646174",
+      "fdcId": 2646174,
+      "name": "Beef, chuck, roast, boneless, choice, raw",
+      "kcal": 232,
+      "p": 18.4,
+      "c": 0,
+      "f": 17.8,
+      "micros": {
+        "mg": 17,
+        "zn": 5.39
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beef Products",
+      "searchText": "beef chuck roast boneless choice raw beef products"
+    },
+    {
+      "id": "usda-2646175",
+      "fdcId": 2646175,
+      "name": "Beef, flank, steak, boneless, choice, raw",
+      "kcal": 164,
+      "p": 20.1,
+      "c": 0,
+      "f": 9.4,
+      "micros": {
+        "mg": 18.9,
+        "zn": 5.56
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beef Products",
+      "searchText": "beef flank steak boneless choice raw beef products"
+    },
+    {
+      "id": "usda-2514744",
+      "fdcId": 2514744,
+      "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+      "kcal": 243,
+      "p": 17.5,
+      "c": 0,
+      "f": 19.4,
+      "micros": {
+        "mg": 16.4,
+        "zn": 3.85
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beef Products",
+      "searchText": "beef ground 80 lean meat 20 fat raw beef products"
+    },
+    {
+      "id": "usda-2514743",
+      "fdcId": 2514743,
+      "name": "Beef, ground, 90% lean meat / 10% fat, raw",
+      "kcal": 185,
+      "p": 18.2,
+      "c": 0,
+      "f": 12.8,
+      "micros": {
+        "mg": 16.5,
+        "zn": 4.19
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beef Products",
+      "searchText": "beef ground 90 lean meat 10 fat raw beef products"
+    },
+    {
+      "id": "usda-746758",
+      "fdcId": 746758,
+      "name": "Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0\" fat, select, cooked, roasted",
+      "kcal": 176,
+      "p": 27.7,
+      "c": 0,
+      "f": 6.4,
+      "micros": {
+        "mg": 13.7,
+        "zn": 3.7
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beef Products",
+      "searchText": "beef loin tenderloin roast separable lean only boneless trimmed to 0 fat select cooked roasted beef products"
+    },
+    {
+      "id": "usda-746759",
+      "fdcId": 746759,
+      "name": "Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8\" fat, choice, raw",
+      "kcal": 155,
+      "p": 22.8,
+      "c": 0,
+      "f": 6.4,
+      "micros": {
+        "mg": 11.3,
+        "zn": 3.76
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beef Products",
+      "searchText": "beef loin top loin steak boneless lip on separable lean only trimmed to 1 8 fat choice raw beef products"
+    },
+    {
+      "id": "usda-2646172",
+      "fdcId": 2646172,
+      "name": "Beef, ribeye, steak, boneless, choice, raw",
+      "kcal": 254,
+      "p": 18.7,
+      "c": 0,
+      "f": 20,
+      "micros": {
+        "mg": 16.7,
+        "zn": 4.06
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beef Products",
+      "searchText": "beef ribeye steak boneless choice raw beef products"
+    },
+    {
+      "id": "usda-746760",
+      "fdcId": 746760,
+      "name": "Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0\" fat, select, raw",
+      "kcal": 122,
+      "p": 23.4,
+      "c": 0,
+      "f": 2.5,
+      "micros": {
+        "mg": 11.4,
+        "zn": 3.38
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beef Products",
+      "searchText": "beef round eye of round roast boneless separable lean only trimmed to 0 fat select raw beef products"
+    },
+    {
+      "id": "usda-746761",
+      "fdcId": 746761,
+      "name": "Beef, round, top round roast, boneless, separable lean only, trimmed to 0\" fat, select, raw",
+      "kcal": 123,
+      "p": 23.7,
+      "c": 0,
+      "f": 2.4,
+      "micros": {
+        "mg": 11.9,
+        "zn": 3.54
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beef Products",
+      "searchText": "beef round top round roast boneless separable lean only trimmed to 0 fat select raw beef products"
+    },
+    {
+      "id": "usda-2646173",
+      "fdcId": 2646173,
+      "name": "Beef, round, top round, boneless, choice, raw",
+      "kcal": 141,
+      "p": 21.5,
+      "c": 0.9,
+      "f": 5.7,
+      "micros": {
+        "mg": 22.1,
+        "zn": 3.78
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beef Products",
+      "searchText": "beef round top round boneless choice raw beef products"
+    },
+    {
+      "id": "usda-2727572",
+      "fdcId": 2727572,
+      "name": "Beef, short loin (NY strip steak), raw",
+      "kcal": 190,
+      "p": 21.3,
+      "c": 0.2,
+      "f": 11.5,
+      "micros": {
+        "mg": 19.5,
+        "zn": 3.28
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beef Products",
+      "searchText": "beef short loin ny strip steak raw beef products"
+    },
+    {
+      "id": "usda-746762",
+      "fdcId": 746762,
+      "name": "Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8\" fat, select, raw",
+      "kcal": 145,
+      "p": 22.7,
+      "c": 0,
+      "f": 5.3,
+      "micros": {
+        "mg": 10.7,
+        "zn": 3.52
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beef Products",
+      "searchText": "beef short loin porterhouse steak separable lean only trimmed to 1 8 fat select raw beef products"
+    },
+    {
+      "id": "usda-746763",
+      "fdcId": 746763,
+      "name": "Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8\" fat, choice, cooked, grilled",
+      "kcal": 219,
+      "p": 27.3,
+      "c": 0,
+      "f": 11.4,
+      "micros": {
+        "mg": 20,
+        "zn": 4.69
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beef Products",
+      "searchText": "beef short loin t bone steak bone in separable lean only trimmed to 1 8 fat choice cooked grilled beef products"
+    },
+    {
+      "id": "usda-2727573",
+      "fdcId": 2727573,
+      "name": "Beef, tenderloin steak, raw",
+      "kcal": 143,
+      "p": 21.1,
+      "c": 0.2,
+      "f": 6.5,
+      "micros": {
+        "mg": 22,
+        "zn": 3.22
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beef Products",
+      "searchText": "beef tenderloin steak raw beef products"
+    },
+    {
+      "id": "usda-2727574",
+      "fdcId": 2727574,
+      "name": "Beef, top sirloin steak, raw",
+      "kcal": 140,
+      "p": 22,
+      "c": 0.2,
+      "f": 5.7,
+      "micros": {
+        "mg": 22.1,
+        "zn": 3.45
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beef Products",
+      "searchText": "beef top sirloin steak raw beef products"
+    },
+    {
+      "id": "usda-2747653",
+      "fdcId": 2747653,
+      "name": "Beet greens, raw",
+      "kcal": 26.4,
+      "p": 1.6,
+      "c": 4.7,
+      "f": 0.1,
+      "micros": {
+        "mg": 74.4,
+        "zn": 0.32
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "beet greens raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2685576",
+      "fdcId": 2685576,
+      "name": "Beets, raw",
+      "kcal": 44.6,
+      "p": 1.7,
+      "c": 8.8,
+      "f": 0.3,
+      "micros": {
+        "mg": 21,
+        "zn": 0.31
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "beets raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2727571",
+      "fdcId": 2727571,
+      "name": "Bison, ground, raw",
+      "kcal": 159,
+      "p": 19.9,
+      "c": 0,
+      "f": 8.9,
+      "micros": {
+        "mg": 18.5,
+        "zn": 3.76
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Lamb, Veal, and Game Products",
+      "searchText": "bison ground raw lamb veal and game products"
+    },
+    {
+      "id": "usda-2727581",
+      "fdcId": 2727581,
+      "name": "Blackberries, raw",
+      "kcal": 6,
+      "p": 1.5,
+      "c": 0,
+      "f": 0,
+      "micros": {
+        "mg": 20.6,
+        "zn": 0.19
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "blackberries raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2644293",
+      "fdcId": 2644293,
+      "name": "Blackeye pea, canned, sodium added, drained and rinsed",
+      "kcal": 116,
+      "p": 6.9,
+      "c": 19.2,
+      "f": 1.3,
+      "micros": {
+        "mg": 27.3,
+        "zn": 0.66
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "blackeye pea canned sodium added drained and rinsed legumes and legume products"
+    },
+    {
+      "id": "usda-2644284",
+      "fdcId": 2644284,
+      "name": "Blackeye pea, dry",
+      "kcal": 354,
+      "p": 21.2,
+      "c": 61.8,
+      "f": 2.4,
+      "micros": {
+        "mg": 184,
+        "zn": 3.65
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "blackeye pea dry legumes and legume products"
+    },
+    {
+      "id": "usda-2346411",
+      "fdcId": 2346411,
+      "name": "Blueberries, raw",
+      "kcal": 63.9,
+      "p": 0.7,
+      "c": 14.6,
+      "f": 0.3,
+      "micros": {
+        "mg": 6.18,
+        "zn": 0.09
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "blueberries raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-747447",
+      "fdcId": 747447,
+      "name": "Broccoli, raw",
+      "kcal": 31,
+      "p": 2.6,
+      "c": 6.3,
+      "f": 0.3,
+      "micros": {
+        "mg": 21,
+        "zn": 0.42
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "broccoli raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2685575",
+      "fdcId": 2685575,
+      "name": "Brussels sprouts, raw",
+      "kcal": 59.5,
+      "p": 4,
+      "c": 9.6,
+      "f": 0.6,
+      "micros": {
+        "mg": 25,
+        "zn": 0.37
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "brussels sprouts raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2512378",
+      "fdcId": 2512378,
+      "name": "Buckwheat, whole grain",
+      "kcal": 356,
+      "p": 11.1,
+      "c": 71.1,
+      "f": 3,
+      "micros": {
+        "mg": 203,
+        "zn": 2.24
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "buckwheat whole grain cereal grains and pasta"
+    },
+    {
+      "id": "usda-2710820",
+      "fdcId": 2710820,
+      "name": "Bulgur, dry, raw",
+      "kcal": 372,
+      "p": 11.8,
+      "c": 75.9,
+      "f": 2.4,
+      "micros": {
+        "mg": 119,
+        "zn": 2.15
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "bulgur dry raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-790508",
+      "fdcId": 790508,
+      "name": "Butter, stick, salted",
+      "kcal": 740,
+      "p": 0,
+      "c": 0,
+      "f": 82.2,
+      "micros": {
+        "mg": 1.6,
+        "zn": 0.07
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "butter stick salted dairy and egg products"
+    },
+    {
+      "id": "usda-789828",
+      "fdcId": 789828,
+      "name": "Butter, stick, unsalted",
+      "kcal": 734,
+      "p": 0,
+      "c": 0,
+      "f": 81.5,
+      "micros": {
+        "mg": 1.6,
+        "zn": 0.07
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "butter stick unsalted dairy and egg products"
+    },
+    {
+      "id": "usda-2259792",
+      "fdcId": 2259792,
+      "name": "Buttermilk, low fat",
+      "kcal": 42.8,
+      "p": 3.5,
+      "c": 4.8,
+      "f": 1.1,
+      "micros": {
+        "mg": 11,
+        "zn": 0.43
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "buttermilk low fat dairy and egg products"
+    },
+    {
+      "id": "usda-2685572",
+      "fdcId": 2685572,
+      "name": "Cabbage, bok choy, raw",
+      "kcal": 20.3,
+      "p": 1,
+      "c": 3.5,
+      "f": 0.2,
+      "micros": {
+        "mg": 13.6,
+        "zn": 0.27
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "cabbage bok choy raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2346407",
+      "fdcId": 2346407,
+      "name": "Cabbage, green, raw",
+      "kcal": 31.4,
+      "p": 1,
+      "c": 6.4,
+      "f": 0.2,
+      "micros": {
+        "mg": 13.9,
+        "zn": 0.21
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "cabbage green raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2727583",
+      "fdcId": 2727583,
+      "name": "Cabbage, napa, leaf, destemmed, raw",
+      "kcal": 4,
+      "p": 1.1,
+      "c": 0,
+      "f": 0,
+      "micros": {
+        "mg": 11.3,
+        "zn": 0.25
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "cabbage napa leaf destemmed raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2346408",
+      "fdcId": 2346408,
+      "name": "Cabbage, red, raw",
+      "kcal": 34.1,
+      "p": 1.2,
+      "c": 6.8,
+      "f": 0.2,
+      "micros": {
+        "mg": 13.3,
+        "zn": 0.24
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "cabbage red raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2258587",
+      "fdcId": 2258587,
+      "name": "Carrots, baby, raw",
+      "kcal": 40.8,
+      "p": 0.8,
+      "c": 9.1,
+      "f": 0.1,
+      "micros": {
+        "mg": 11.1,
+        "zn": 0.16
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "carrots baby raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-746764",
+      "fdcId": 746764,
+      "name": "Carrots, frozen, unprepared",
+      "kcal": 37,
+      "p": 0.8,
+      "c": 7.9,
+      "f": 0.5,
+      "micros": {
+        "mg": 10.8,
+        "zn": 0.28
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "carrots frozen unprepared vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2258586",
+      "fdcId": 2258586,
+      "name": "Carrots, mature, raw",
+      "kcal": 48,
+      "p": 0.9,
+      "c": 10.3,
+      "f": 0.4,
+      "micros": {
+        "mg": 12.4,
+        "zn": 0.24
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "carrots mature raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2685573",
+      "fdcId": 2685573,
+      "name": "Cauliflower, raw",
+      "kcal": 27.6,
+      "p": 1.6,
+      "c": 4.7,
+      "f": 0.2,
+      "micros": {
+        "mg": 14.2,
+        "zn": 0.23
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "cauliflower raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2346405",
+      "fdcId": 2346405,
+      "name": "Celery, raw",
+      "kcal": 16.7,
+      "p": 0.5,
+      "c": 3.3,
+      "f": 0.2,
+      "micros": {
+        "mg": 10.9,
+        "zn": 0.09
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "celery raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-747429",
+      "fdcId": 747429,
+      "name": "Cheese, American, restaurant",
+      "kcal": 375,
+      "p": 17.5,
+      "c": 6.3,
+      "f": 31.1,
+      "micros": {
+        "mg": 25,
+        "zn": 2.45
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese american restaurant dairy and egg products"
+    },
+    {
+      "id": "usda-328637",
+      "fdcId": 328637,
+      "name": "Cheese, cheddar",
+      "kcal": 408,
+      "p": 23.3,
+      "c": 2.4,
+      "f": 34,
+      "micros": {
+        "mg": 26.8,
+        "zn": 3.67
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese cheddar dairy and egg products"
+    },
+    {
+      "id": "usda-2647443",
+      "fdcId": 2647443,
+      "name": "Cheese, cotija, solid",
+      "kcal": 351,
+      "p": 23.8,
+      "c": 2.7,
+      "f": 27.2,
+      "micros": {
+        "mg": 29.9,
+        "zn": 3.6
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese cotija solid dairy and egg products"
+    },
+    {
+      "id": "usda-328841",
+      "fdcId": 328841,
+      "name": "Cheese, cottage, lowfat, 2% milkfat",
+      "kcal": 84,
+      "p": 11,
+      "c": 4.3,
+      "f": 2.3,
+      "micros": {
+        "mg": 8.9,
+        "zn": 0.61
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese cottage lowfat 2 milkfat dairy and egg products"
+    },
+    {
+      "id": "usda-746765",
+      "fdcId": 746765,
+      "name": "Cheese, dry white, queso seco",
+      "kcal": 326,
+      "p": 24.5,
+      "c": 2.1,
+      "f": 24.3,
+      "micros": {
+        "mg": 26.7,
+        "zn": 3.28
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese dry white queso seco dairy and egg products"
+    },
+    {
+      "id": "usda-2259796",
+      "fdcId": 2259796,
+      "name": "Cheese, feta, whole milk, crumbled",
+      "kcal": 273,
+      "p": 19.7,
+      "c": 5.6,
+      "f": 19.1,
+      "micros": {
+        "mg": 17.7,
+        "zn": 2.35
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese feta whole milk crumbled dairy and egg products"
+    },
+    {
+      "id": "usda-2647438",
+      "fdcId": 2647438,
+      "name": "Cheese, monterey jack, solid",
+      "kcal": 392,
+      "p": 22.6,
+      "c": 1.9,
+      "f": 32.6,
+      "micros": {
+        "mg": 29.6,
+        "zn": 3.78
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese monterey jack solid dairy and egg products"
+    },
+    {
+      "id": "usda-329370",
+      "fdcId": 329370,
+      "name": "Cheese, mozzarella, low moisture, part-skim",
+      "kcal": 298,
+      "p": 23.7,
+      "c": 4.4,
+      "f": 20.4,
+      "micros": {
+        "mg": 27.2,
+        "zn": 3.62
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese mozzarella low moisture part skim dairy and egg products"
+    },
+    {
+      "id": "usda-2647441",
+      "fdcId": 2647441,
+      "name": "Cheese, oaxaca, solid",
+      "kcal": 297,
+      "p": 22.1,
+      "c": 2.4,
+      "f": 22.1,
+      "micros": {
+        "mg": 21.6,
+        "zn": 3.51
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese oaxaca solid dairy and egg products"
+    },
+    {
+      "id": "usda-325036",
+      "fdcId": 325036,
+      "name": "Cheese, parmesan, grated",
+      "kcal": 421,
+      "p": 29.6,
+      "c": 12.4,
+      "f": 28,
+      "micros": {
+        "mg": 34.9,
+        "zn": 4.33
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese parmesan grated dairy and egg products"
+    },
+    {
+      "id": "usda-2259795",
+      "fdcId": 2259795,
+      "name": "Cheese, parmesan, grated, refrigerated",
+      "kcal": 403,
+      "p": 30.1,
+      "c": 4.3,
+      "f": 29.5,
+      "micros": {
+        "mg": 35.4,
+        "zn": 4.62
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese parmesan grated refrigerated dairy and egg products"
+    },
+    {
+      "id": "usda-2647439",
+      "fdcId": 2647439,
+      "name": "Cheese, pasteurized process cheese food or product, American, singles",
+      "kcal": 310,
+      "p": 15.6,
+      "c": 8.2,
+      "f": 23.9,
+      "micros": {
+        "mg": 34.6,
+        "zn": 2.38
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese pasteurized process cheese food or product american singles dairy and egg products"
+    },
+    {
+      "id": "usda-325198",
+      "fdcId": 325198,
+      "name": "Cheese, pasteurized process, American, vitamin D fortified",
+      "kcal": 366,
+      "p": 18,
+      "c": 5.3,
+      "f": 30.6,
+      "micros": {
+        "mg": 25.1,
+        "zn": 2.42
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese pasteurized process american vitamin d fortified dairy and egg products"
+    },
+    {
+      "id": "usda-2647440",
+      "fdcId": 2647440,
+      "name": "Cheese, provolone, sliced",
+      "kcal": 357,
+      "p": 23.5,
+      "c": 2.5,
+      "f": 28.1,
+      "micros": {
+        "mg": 29.5,
+        "zn": 3.89
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese provolone sliced dairy and egg products"
+    },
+    {
+      "id": "usda-2647442",
+      "fdcId": 2647442,
+      "name": "Cheese, queso fresco, solid",
+      "kcal": 298,
+      "p": 18.9,
+      "c": 3,
+      "f": 23.4,
+      "micros": {
+        "mg": 27.6,
+        "zn": 2.91
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese queso fresco solid dairy and egg products"
+    },
+    {
+      "id": "usda-746766",
+      "fdcId": 746766,
+      "name": "Cheese, ricotta, whole milk",
+      "kcal": 157,
+      "p": 7.8,
+      "c": 6.9,
+      "f": 11,
+      "micros": {
+        "mg": 19.7,
+        "zn": 0.56
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese ricotta whole milk dairy and egg products"
+    },
+    {
+      "id": "usda-746767",
+      "fdcId": 746767,
+      "name": "Cheese, swiss",
+      "kcal": 393,
+      "p": 27,
+      "c": 1.4,
+      "f": 31,
+      "micros": {
+        "mg": 33.4,
+        "zn": 4.37
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cheese swiss dairy and egg products"
+    },
+    {
+      "id": "usda-2346399",
+      "fdcId": 2346399,
+      "name": "Cherries, sweet, dark red, raw",
+      "kcal": 70.5,
+      "p": 1,
+      "c": 16.2,
+      "f": 0.2,
+      "micros": {
+        "mg": 12.1,
+        "zn": 0.07
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "cherries sweet dark red raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2710819",
+      "fdcId": 2710819,
+      "name": "Chia seeds, dry, raw",
+      "kcal": 517,
+      "p": 17,
+      "c": 38.3,
+      "f": 32.9,
+      "micros": {
+        "mg": 326,
+        "zn": 5.56
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "chia seeds dry raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-2646170",
+      "fdcId": 2646170,
+      "name": "Chicken, breast, boneless, skinless, raw",
+      "kcal": 106,
+      "p": 22.5,
+      "c": 0,
+      "f": 1.9,
+      "micros": {
+        "mg": 26.2,
+        "zn": 0.65
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Poultry Products",
+      "searchText": "chicken breast boneless skinless raw poultry products"
+    },
+    {
+      "id": "usda-2727569",
+      "fdcId": 2727569,
+      "name": "Chicken, breast, meat and skin, raw",
+      "kcal": 127,
+      "p": 21.4,
+      "c": 0,
+      "f": 4.8,
+      "micros": {
+        "mg": 25.4,
+        "zn": 0.62
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Poultry Products",
+      "searchText": "chicken breast meat and skin raw poultry products"
+    },
+    {
+      "id": "usda-331960",
+      "fdcId": 331960,
+      "name": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised",
+      "kcal": 166,
+      "p": 32.1,
+      "c": 0,
+      "f": 3.2,
+      "micros": {
+        "mg": 32,
+        "zn": 0.96
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Poultry Products",
+      "searchText": "chicken broiler or fryers breast skinless boneless meat only cooked braised poultry products"
+    },
+    {
+      "id": "usda-331897",
+      "fdcId": 331897,
+      "name": "Chicken, broilers or fryers, drumstick, meat only, cooked, braised",
+      "kcal": 156,
+      "p": 23.9,
+      "c": 0,
+      "f": 6,
+      "micros": {
+        "mg": 22.4,
+        "zn": 2.54
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Poultry Products",
+      "searchText": "chicken broilers or fryers drumstick meat only cooked braised poultry products"
+    },
+    {
+      "id": "usda-2727566",
+      "fdcId": 2727566,
+      "name": "Chicken, drumstick, meat and skin, raw",
+      "kcal": 125,
+      "p": 18.4,
+      "c": 0,
+      "f": 5.9,
+      "micros": {
+        "mg": 18.6,
+        "zn": 1.7
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Poultry Products",
+      "searchText": "chicken drumstick meat and skin raw poultry products"
+    },
+    {
+      "id": "usda-2514746",
+      "fdcId": 2514746,
+      "name": "Chicken, ground, with additives, raw",
+      "kcal": 133,
+      "p": 17.9,
+      "c": 0,
+      "f": 7.2,
+      "micros": {
+        "mg": 20.5,
+        "zn": 1.18
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Poultry Products",
+      "searchText": "chicken ground with additives raw poultry products"
+    },
+    {
+      "id": "usda-2646171",
+      "fdcId": 2646171,
+      "name": "Chicken, thigh, boneless, skinless, raw",
+      "kcal": 144,
+      "p": 18.6,
+      "c": 0,
+      "f": 7.9,
+      "micros": {
+        "mg": 21.8,
+        "zn": 1.35
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Poultry Products",
+      "searchText": "chicken thigh boneless skinless raw poultry products"
+    },
+    {
+      "id": "usda-2727567",
+      "fdcId": 2727567,
+      "name": "Chicken, thigh, meat and skin, raw",
+      "kcal": 188,
+      "p": 17.1,
+      "c": 0,
+      "f": 13.4,
+      "micros": {
+        "mg": 18.5,
+        "zn": 1.2
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Poultry Products",
+      "searchText": "chicken thigh meat and skin raw poultry products"
+    },
+    {
+      "id": "usda-2727568",
+      "fdcId": 2727568,
+      "name": "Chicken, wing, meat and skin, raw",
+      "kcal": 168,
+      "p": 18.4,
+      "c": 0,
+      "f": 10.6,
+      "micros": {
+        "mg": 16.5,
+        "zn": 1.18
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Poultry Products",
+      "searchText": "chicken wing meat and skin raw poultry products"
+    },
+    {
+      "id": "usda-2644288",
+      "fdcId": 2644288,
+      "name": "Chickpeas (garbanzo beans, bengal gram), canned, sodium added, drained and rinsed",
+      "kcal": 137,
+      "p": 7,
+      "c": 20.3,
+      "f": 3.1,
+      "micros": {
+        "mg": 28.4,
+        "zn": 0.72
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "chickpeas garbanzo beans bengal gram canned sodium added drained and rinsed legumes and legume products"
+    },
+    {
+      "id": "usda-2644282",
+      "fdcId": 2644282,
+      "name": "Chickpeas, (garbanzo beans, bengal gram), dry",
+      "kcal": 383,
+      "p": 21.3,
+      "c": 60.4,
+      "f": 6.3,
+      "micros": {
+        "mg": 135,
+        "zn": 3.12
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "chickpeas garbanzo beans bengal gram dry legumes and legume products"
+    },
+    {
+      "id": "usda-2747654",
+      "fdcId": 2747654,
+      "name": "Cod, Pacific or Alaskan, frozen, wild caught",
+      "kcal": 60.8,
+      "p": 14.2,
+      "c": 0.5,
+      "f": 0.2,
+      "micros": {
+        "mg": 17.9,
+        "zn": 0.27
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "cod pacific or alaskan frozen wild caught finfish and shellfish products"
+    },
+    {
+      "id": "usda-2685574",
+      "fdcId": 2685574,
+      "name": "Collards, raw",
+      "kcal": 46.9,
+      "p": 3,
+      "c": 7,
+      "f": 0.8,
+      "micros": {
+        "mg": 49.5,
+        "zn": 0.46
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "collards raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-333008",
+      "fdcId": 333008,
+      "name": "Cookies, oatmeal, soft, with raisins",
+      "kcal": 430,
+      "p": 5.8,
+      "c": 69.6,
+      "f": 14.3,
+      "micros": {
+        "mg": 32.4,
+        "zn": 0.62
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Baked Products",
+      "searchText": "cookies oatmeal soft with raisins baked products"
+    },
+    {
+      "id": "usda-2710835",
+      "fdcId": 2710835,
+      "name": "Corn flour, masa harina, white or yellow, dry, raw",
+      "kcal": 376,
+      "p": 7.6,
+      "c": 76.7,
+      "f": 4.3,
+      "micros": {
+        "mg": 93.3,
+        "zn": 1.62
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "corn flour masa harina white or yellow dry raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-2710826",
+      "fdcId": 2710826,
+      "name": "Corn, sweet, yellow and white kernels,  fresh, raw",
+      "kcal": 84.6,
+      "p": 2.8,
+      "c": 14.7,
+      "f": 1.6,
+      "micros": {
+        "mg": 25.8,
+        "zn": 0.56
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "corn sweet yellow and white kernels fresh raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2346384",
+      "fdcId": 2346384,
+      "name": "Cottage cheese, full fat, large or small curd",
+      "kcal": 103,
+      "p": 11.6,
+      "c": 4.6,
+      "f": 4.2,
+      "micros": {
+        "mg": 9.19,
+        "zn": 0.45
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cottage cheese full fat large or small curd dairy and egg products"
+    },
+    {
+      "id": "usda-2003594",
+      "fdcId": 2003594,
+      "name": "Cranberry juice, not fortified, from concentrate, shelf stable",
+      "kcal": 32.1,
+      "p": 0,
+      "c": 7.3,
+      "f": 0.3,
+      "micros": {
+        "mg": 4.38,
+        "zn": 0.04
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "cranberry juice not fortified from concentrate shelf stable fruits and fruit juices"
+    },
+    {
+      "id": "usda-2346385",
+      "fdcId": 2346385,
+      "name": "Cream cheese, full fat, block",
+      "kcal": 343,
+      "p": 5.8,
+      "c": 4.6,
+      "f": 33.5,
+      "micros": {
+        "mg": 8.91,
+        "zn": 0.59
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cream cheese full fat block dairy and egg products"
+    },
+    {
+      "id": "usda-2346386",
+      "fdcId": 2346386,
+      "name": "Cream, heavy",
+      "kcal": 343,
+      "p": 2,
+      "c": 3.8,
+      "f": 35.6,
+      "micros": {
+        "mg": 5.97,
+        "zn": 0.22
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cream heavy dairy and egg products"
+    },
+    {
+      "id": "usda-2346387",
+      "fdcId": 2346387,
+      "name": "Cream, sour, full fat",
+      "kcal": 196,
+      "p": 3.1,
+      "c": 5.6,
+      "f": 18,
+      "micros": {
+        "mg": 10.1,
+        "zn": 0.39
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "cream sour full fat dairy and egg products"
+    },
+    {
+      "id": "usda-2684446",
+      "fdcId": 2684446,
+      "name": "Crustaceans, crab, blue swimming, lump, pasteurized, refrigerated",
+      "kcal": 81,
+      "p": 18.6,
+      "c": 0,
+      "f": 0.8,
+      "micros": {
+        "mg": 43.1,
+        "zn": 3.48
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "crustaceans crab blue swimming lump pasteurized refrigerated finfish and shellfish products"
+    },
+    {
+      "id": "usda-2684443",
+      "fdcId": 2684443,
+      "name": "Crustaceans, shrimp, farm raised, raw",
+      "kcal": 71.4,
+      "p": 15.6,
+      "c": 0.5,
+      "f": 0.8,
+      "micros": {
+        "mg": 22.5,
+        "zn": 0.94
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "crustaceans shrimp farm raised raw finfish and shellfish products"
+    },
+    {
+      "id": "usda-2346406",
+      "fdcId": 2346406,
+      "name": "Cucumber, with peel, raw",
+      "kcal": 15.9,
+      "p": 0.6,
+      "c": 3,
+      "f": 0.2,
+      "micros": {
+        "mg": 10.1,
+        "zn": 0.2
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "cucumber with peel raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-323793",
+      "fdcId": 323793,
+      "name": "Egg, white, dried",
+      "kcal": 376,
+      "p": 79.9,
+      "c": 6,
+      "f": 0.7,
+      "micros": {
+        "mg": 87.6,
+        "zn": 0.43
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "egg white dried dairy and egg products"
+    },
+    {
+      "id": "usda-323697",
+      "fdcId": 323697,
+      "name": "Egg, white, raw, frozen, pasteurized",
+      "kcal": 48,
+      "p": 10.1,
+      "c": 0.7,
+      "f": 0.2,
+      "micros": {
+        "mg": 10.6,
+        "zn": 0.02
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "egg white raw frozen pasteurized dairy and egg products"
+    },
+    {
+      "id": "usda-329490",
+      "fdcId": 329490,
+      "name": "Egg, whole, dried",
+      "kcal": 575,
+      "p": 48.1,
+      "c": 1.9,
+      "f": 39.8,
+      "micros": {
+        "mg": 44.6,
+        "zn": 5.02
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "egg whole dried dairy and egg products"
+    },
+    {
+      "id": "usda-323604",
+      "fdcId": 323604,
+      "name": "Egg, whole, raw, frozen, pasteurized",
+      "kcal": 150,
+      "p": 12.3,
+      "c": 0.9,
+      "f": 10.3,
+      "micros": {
+        "mg": 11.2,
+        "zn": 1.2
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "egg whole raw frozen pasteurized dairy and egg products"
+    },
+    {
+      "id": "usda-329716",
+      "fdcId": 329716,
+      "name": "Egg, yolk, dried",
+      "kcal": 654,
+      "p": 34.2,
+      "c": 1.1,
+      "f": 55.5,
+      "micros": {
+        "mg": 26,
+        "zn": 7.11
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "egg yolk dried dairy and egg products"
+    },
+    {
+      "id": "usda-329596",
+      "fdcId": 329596,
+      "name": "Egg, yolk, raw, frozen, pasteurized",
+      "kcal": 296,
+      "p": 15.6,
+      "c": 0.6,
+      "f": 25.1,
+      "micros": {
+        "mg": 11.2,
+        "zn": 2.93
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "egg yolk raw frozen pasteurized dairy and egg products"
+    },
+    {
+      "id": "usda-2685577",
+      "fdcId": 2685577,
+      "name": "Eggplant, raw",
+      "kcal": 26.1,
+      "p": 0.9,
+      "c": 5.4,
+      "f": 0.1,
+      "micros": {
+        "mg": 13.5,
+        "zn": 0.12
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "eggplant raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-747997",
+      "fdcId": 747997,
+      "name": "Eggs, Grade A, Large, egg white",
+      "kcal": 55,
+      "p": 10.7,
+      "c": 2.4,
+      "f": 0,
+      "micros": {},
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "eggs grade a large egg white dairy and egg products"
+    },
+    {
+      "id": "usda-748967",
+      "fdcId": 748967,
+      "name": "Eggs, Grade A, Large, egg whole",
+      "kcal": 148,
+      "p": 12.4,
+      "c": 1,
+      "f": 10,
+      "micros": {
+        "mg": 11.4,
+        "zn": 1.24
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "eggs grade a large egg whole dairy and egg products"
+    },
+    {
+      "id": "usda-748236",
+      "fdcId": 748236,
+      "name": "Eggs, Grade A, Large, egg yolk",
+      "kcal": 334,
+      "p": 16.2,
+      "c": 1,
+      "f": 28.8,
+      "micros": {},
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "eggs grade a large egg yolk dairy and egg products"
+    },
+    {
+      "id": "usda-2710827",
+      "fdcId": 2710827,
+      "name": "Einkorn, grain, dry, raw",
+      "kcal": 369,
+      "p": 15.1,
+      "c": 68.7,
+      "f": 3.8,
+      "micros": {
+        "mg": 140,
+        "zn": 5.23
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "einkorn grain dry raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-2710828",
+      "fdcId": 2710828,
+      "name": "Farro, pearled, dry, raw",
+      "kcal": 367,
+      "p": 12.6,
+      "c": 72.1,
+      "f": 3.1,
+      "micros": {
+        "mg": 119,
+        "zn": 3.97
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "farro pearled dry raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-2747655",
+      "fdcId": 2747655,
+      "name": "Fennel, bulb, raw",
+      "kcal": 26.9,
+      "p": 0.9,
+      "c": 5.5,
+      "f": 0.1,
+      "micros": {
+        "mg": 15,
+        "zn": 0.14
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "fennel bulb raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-746768",
+      "fdcId": 746768,
+      "name": "Figs, dried, uncooked",
+      "kcal": 249,
+      "p": 3.3,
+      "c": 63.9,
+      "f": 0.9,
+      "micros": {
+        "mg": 67.6,
+        "zn": 0.66
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "figs dried uncooked fruits and fruit juices"
+    },
+    {
+      "id": "usda-2684445",
+      "fdcId": 2684445,
+      "name": "Fish, catfish, farm raised, raw",
+      "kcal": 129,
+      "p": 16.5,
+      "c": 0,
+      "f": 7.3,
+      "micros": {
+        "mg": 20.6,
+        "zn": 0.47
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "fish catfish farm raised raw finfish and shellfish products"
+    },
+    {
+      "id": "usda-2684444",
+      "fdcId": 2684444,
+      "name": "Fish, cod, Atlantic, wild caught, raw",
+      "kcal": 66,
+      "p": 16.1,
+      "c": 0,
+      "f": 0.7,
+      "micros": {
+        "mg": 18,
+        "zn": 0.3
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "fish cod atlantic wild caught raw finfish and shellfish products"
+    },
+    {
+      "id": "usda-333374",
+      "fdcId": 333374,
+      "name": "Fish, haddock, raw",
+      "kcal": 74,
+      "p": 16.3,
+      "c": 0,
+      "f": 0.5,
+      "micros": {
+        "mg": 21.1,
+        "zn": 0.32
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "fish haddock raw finfish and shellfish products"
+    },
+    {
+      "id": "usda-333476",
+      "fdcId": 333476,
+      "name": "Fish, pollock, raw",
+      "kcal": 56,
+      "p": 12.3,
+      "c": 0,
+      "f": 0.4,
+      "micros": {
+        "mg": 16.1,
+        "zn": 0.31
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "fish pollock raw finfish and shellfish products"
+    },
+    {
+      "id": "usda-2684441",
+      "fdcId": 2684441,
+      "name": "Fish, salmon, Atlantic, farm raised, raw",
+      "kcal": 197,
+      "p": 20.3,
+      "c": 0,
+      "f": 13.1,
+      "micros": {
+        "mg": 25.4,
+        "zn": 0.34
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "fish salmon atlantic farm raised raw finfish and shellfish products"
+    },
+    {
+      "id": "usda-2684440",
+      "fdcId": 2684440,
+      "name": "Fish, salmon, sockeye, wild caught, raw",
+      "kcal": 130,
+      "p": 22.3,
+      "c": 0,
+      "f": 4.9,
+      "micros": {
+        "mg": 26.2,
+        "zn": 0.42
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "fish salmon sockeye wild caught raw finfish and shellfish products"
+    },
+    {
+      "id": "usda-2684442",
+      "fdcId": 2684442,
+      "name": "Fish, tilapia, farm raised, raw",
+      "kcal": 94.7,
+      "p": 19,
+      "c": 0,
+      "f": 2.5,
+      "micros": {
+        "mg": 24.3,
+        "zn": 0.3
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "fish tilapia farm raised raw finfish and shellfish products"
+    },
+    {
+      "id": "usda-334194",
+      "fdcId": 334194,
+      "name": "Fish, tuna, light, canned in water, drained solids",
+      "kcal": 90,
+      "p": 19,
+      "c": 0.1,
+      "f": 0.9,
+      "micros": {
+        "mg": 22.7,
+        "zn": 0.66
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "fish tuna light canned in water drained solids finfish and shellfish products"
+    },
+    {
+      "id": "usda-2262075",
+      "fdcId": 2262075,
+      "name": "Flaxseed, ground",
+      "kcal": 545,
+      "p": 18,
+      "c": 34.4,
+      "f": 37.3,
+      "micros": {
+        "mg": 372,
+        "zn": 4.74
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "flaxseed ground nut and seed products"
+    },
+    {
+      "id": "usda-2003586",
+      "fdcId": 2003586,
+      "name": "Flour, 00",
+      "kcal": 357,
+      "p": 11.4,
+      "c": 74.4,
+      "f": 1.5,
+      "micros": {
+        "mg": 25.8,
+        "zn": 0.79
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour 00 cereal grains and pasta"
+    },
+    {
+      "id": "usda-2261420",
+      "fdcId": 2261420,
+      "name": "Flour, almond",
+      "kcal": 622,
+      "p": 26.2,
+      "c": 16.2,
+      "f": 50.2,
+      "micros": {
+        "mg": 251,
+        "zn": 2.8
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "flour almond nut and seed products"
+    },
+    {
+      "id": "usda-2512371",
+      "fdcId": 2512371,
+      "name": "Flour, amaranth",
+      "kcal": 384,
+      "p": 13.2,
+      "c": 68.8,
+      "f": 6.2,
+      "micros": {
+        "mg": 233,
+        "zn": 3
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour amaranth cereal grains and pasta"
+    },
+    {
+      "id": "usda-2512376",
+      "fdcId": 2512376,
+      "name": "Flour, barley",
+      "kcal": 367,
+      "p": 8.7,
+      "c": 77.4,
+      "f": 2.5,
+      "micros": {
+        "mg": 88,
+        "zn": 2.14
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour barley cereal grains and pasta"
+    },
+    {
+      "id": "usda-790146",
+      "fdcId": 790146,
+      "name": "Flour, bread, white, enriched, unbleached",
+      "kcal": 363,
+      "p": 14.3,
+      "c": 72.8,
+      "f": 1.6,
+      "micros": {
+        "mg": 35.9,
+        "zn": 1.06
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour bread white enriched unbleached cereal grains and pasta"
+    },
+    {
+      "id": "usda-2512374",
+      "fdcId": 2512374,
+      "name": "Flour, buckwheat",
+      "kcal": 358,
+      "p": 8.9,
+      "c": 75,
+      "f": 2.5,
+      "micros": {
+        "mg": 167,
+        "zn": 1.76
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour buckwheat cereal grains and pasta"
+    },
+    {
+      "id": "usda-2512377",
+      "fdcId": 2512377,
+      "name": "Flour, cassava",
+      "kcal": 357,
+      "p": 0.9,
+      "c": 87.3,
+      "f": 0.5,
+      "micros": {
+        "mg": 33.6,
+        "zn": 0.41
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "flour cassava vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2515377",
+      "fdcId": 2515377,
+      "name": "Flour, chestnut",
+      "kcal": 385,
+      "p": 5.3,
+      "c": 80.5,
+      "f": 4.6,
+      "micros": {
+        "mg": 68.8,
+        "zn": 1.04
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "flour chestnut nut and seed products"
+    },
+    {
+      "id": "usda-2515382",
+      "fdcId": 2515382,
+      "name": "Flour, coconut",
+      "kcal": 438,
+      "p": 16.1,
+      "c": 58.9,
+      "f": 15.3,
+      "micros": {
+        "mg": 248,
+        "zn": 3.7
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "flour coconut nut and seed products"
+    },
+    {
+      "id": "usda-790276",
+      "fdcId": 790276,
+      "name": "Flour, corn, yellow, fine meal, enriched",
+      "kcal": 364,
+      "p": 6.2,
+      "c": 80.8,
+      "f": 1.7,
+      "micros": {
+        "mg": 30.1,
+        "zn": 0.62
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour corn yellow fine meal enriched cereal grains and pasta"
+    },
+    {
+      "id": "usda-2261421",
+      "fdcId": 2261421,
+      "name": "Flour, oat, whole grain",
+      "kcal": 389,
+      "p": 13.2,
+      "c": 69.9,
+      "f": 6.3,
+      "micros": {
+        "mg": 125,
+        "zn": 2.75
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour oat whole grain cereal grains and pasta"
+    },
+    {
+      "id": "usda-1104913",
+      "fdcId": 1104913,
+      "name": "Flour, pastry, unenriched, unbleached",
+      "kcal": 358,
+      "p": 8.8,
+      "c": 77.2,
+      "f": 1.6,
+      "micros": {
+        "mg": 22.4,
+        "zn": 0.74
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour pastry unenriched unbleached cereal grains and pasta"
+    },
+    {
+      "id": "usda-2261422",
+      "fdcId": 2261422,
+      "name": "Flour, potato",
+      "kcal": 361,
+      "p": 8.1,
+      "c": 79.9,
+      "f": 1,
+      "micros": {
+        "mg": 73.6,
+        "zn": 0.9
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "flour potato vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2512372",
+      "fdcId": 2512372,
+      "name": "Flour, quinoa",
+      "kcal": 385,
+      "p": 11.9,
+      "c": 69.5,
+      "f": 6.6,
+      "micros": {
+        "mg": 164,
+        "zn": 2.77
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour quinoa cereal grains and pasta"
+    },
+    {
+      "id": "usda-1104812",
+      "fdcId": 1104812,
+      "name": "Flour, rice, brown",
+      "kcal": 365,
+      "p": 7.2,
+      "c": 75.5,
+      "f": 3.9,
+      "micros": {
+        "mg": 124,
+        "zn": 1.91
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour rice brown cereal grains and pasta"
+    },
+    {
+      "id": "usda-1104867",
+      "fdcId": 1104867,
+      "name": "Flour, rice, glutinous",
+      "kcal": 358,
+      "p": 6.7,
+      "c": 80.1,
+      "f": 1.2,
+      "micros": {
+        "mg": 21.2,
+        "zn": 1.34
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour rice glutinous cereal grains and pasta"
+    },
+    {
+      "id": "usda-790214",
+      "fdcId": 790214,
+      "name": "Flour, rice, white, unenriched",
+      "kcal": 359,
+      "p": 6.9,
+      "c": 79.8,
+      "f": 1.3,
+      "micros": {
+        "mg": 22.9,
+        "zn": 1.19
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour rice white unenriched cereal grains and pasta"
+    },
+    {
+      "id": "usda-2512375",
+      "fdcId": 2512375,
+      "name": "Flour, rye",
+      "kcal": 359,
+      "p": 8.4,
+      "c": 77.2,
+      "f": 1.9,
+      "micros": {
+        "mg": 95.4,
+        "zn": 2.33
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour rye cereal grains and pasta"
+    },
+    {
+      "id": "usda-2003588",
+      "fdcId": 2003588,
+      "name": "Flour, semolina, coarse and semi-coarse",
+      "kcal": 357,
+      "p": 11.7,
+      "c": 73.8,
+      "f": 1.6,
+      "micros": {
+        "mg": 35.2,
+        "zn": 0.95
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour semolina coarse and semi coarse cereal grains and pasta"
+    },
+    {
+      "id": "usda-2003589",
+      "fdcId": 2003589,
+      "name": "Flour, semolina, fine",
+      "kcal": 358,
+      "p": 13.3,
+      "c": 72,
+      "f": 1.8,
+      "micros": {
+        "mg": 46.3,
+        "zn": 1.24
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour semolina fine cereal grains and pasta"
+    },
+    {
+      "id": "usda-2512373",
+      "fdcId": 2512373,
+      "name": "Flour, sorghum",
+      "kcal": 375,
+      "p": 8.3,
+      "c": 77.4,
+      "f": 3.6,
+      "micros": {
+        "mg": 116,
+        "zn": 1.66
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour sorghum cereal grains and pasta"
+    },
+    {
+      "id": "usda-1104705",
+      "fdcId": 1104705,
+      "name": "Flour, soy, defatted",
+      "kcal": 366,
+      "p": 51.1,
+      "c": 32.9,
+      "f": 3.3,
+      "micros": {
+        "mg": 313,
+        "zn": 4.44
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "flour soy defatted legumes and legume products"
+    },
+    {
+      "id": "usda-1104766",
+      "fdcId": 1104766,
+      "name": "Flour, soy, full-fat",
+      "kcal": 452,
+      "p": 38.6,
+      "c": 27.9,
+      "f": 20.7,
+      "micros": {
+        "mg": 254,
+        "zn": 3.75
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "flour soy full fat legumes and legume products"
+    },
+    {
+      "id": "usda-2003587",
+      "fdcId": 2003587,
+      "name": "Flour, spelt, whole grain",
+      "kcal": 364,
+      "p": 14.5,
+      "c": 70.7,
+      "f": 2.5,
+      "micros": {
+        "mg": 124,
+        "zn": 3.59
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour spelt whole grain cereal grains and pasta"
+    },
+    {
+      "id": "usda-789890",
+      "fdcId": 789890,
+      "name": "Flour, wheat, all-purpose, enriched, bleached",
+      "kcal": 366,
+      "p": 10.9,
+      "c": 77.3,
+      "f": 1.5,
+      "micros": {
+        "mg": 26.7,
+        "zn": 0.72
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour wheat all purpose enriched bleached cereal grains and pasta"
+    },
+    {
+      "id": "usda-789951",
+      "fdcId": 789951,
+      "name": "Flour, wheat, all-purpose, enriched, unbleached",
+      "kcal": 358,
+      "p": 13.1,
+      "c": 73.2,
+      "f": 1.5,
+      "micros": {
+        "mg": 33.3,
+        "zn": 0.9
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour wheat all purpose enriched unbleached cereal grains and pasta"
+    },
+    {
+      "id": "usda-790018",
+      "fdcId": 790018,
+      "name": "Flour, wheat, all-purpose, unenriched, unbleached",
+      "kcal": 362,
+      "p": 12,
+      "c": 74.6,
+      "f": 1.7,
+      "micros": {
+        "mg": 36.1,
+        "zn": 1.15
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour wheat all purpose unenriched unbleached cereal grains and pasta"
+    },
+    {
+      "id": "usda-790085",
+      "fdcId": 790085,
+      "name": "Flour, whole wheat, unenriched",
+      "kcal": 370,
+      "p": 15.1,
+      "c": 71.2,
+      "f": 2.7,
+      "micros": {
+        "mg": 136,
+        "zn": 3.24
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "flour whole wheat unenriched cereal grains and pasta"
+    },
+    {
+      "id": "usda-2710829",
+      "fdcId": 2710829,
+      "name": "Fonio, grain, dry, raw",
+      "kcal": 369,
+      "p": 7.2,
+      "c": 81.3,
+      "f": 1.7,
+      "micros": {
+        "mg": 39.1,
+        "zn": 1.85
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "fonio grain dry raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-323121",
+      "fdcId": 323121,
+      "name": "Frankfurter, beef, unheated",
+      "kcal": 314,
+      "p": 11.7,
+      "c": 2.9,
+      "f": 28,
+      "micros": {
+        "mg": 11.5,
+        "zn": 2.06
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Sausages and Luncheon Meats",
+      "searchText": "frankfurter beef unheated sausages and luncheon meats"
+    },
+    {
+      "id": "usda-1104647",
+      "fdcId": 1104647,
+      "name": "Garlic, raw",
+      "kcal": 143,
+      "p": 6.6,
+      "c": 28.2,
+      "f": 0.4,
+      "micros": {},
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "garlic raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2003592",
+      "fdcId": 2003592,
+      "name": "Grape juice, purple, with added vitamin C, from concentrate, shelf stable",
+      "kcal": 66.1,
+      "p": 0.3,
+      "c": 15.6,
+      "f": 0.3,
+      "micros": {
+        "mg": 7.87,
+        "zn": 0.06
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "grape juice purple with added vitamin c from concentrate shelf stable fruits and fruit juices"
+    },
+    {
+      "id": "usda-2003593",
+      "fdcId": 2003593,
+      "name": "Grape juice, white, with added vitamin C, from concentrate, shelf stable",
+      "kcal": 66.1,
+      "p": 0.1,
+      "c": 15.8,
+      "f": 0.3,
+      "micros": {
+        "mg": 4.27,
+        "zn": 0.02
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "grape juice white with added vitamin c from concentrate shelf stable fruits and fruit juices"
+    },
+    {
+      "id": "usda-2003595",
+      "fdcId": 2003595,
+      "name": "Grapefruit juice, red, not fortified, not from concentrate, refrigerated",
+      "kcal": 41.1,
+      "p": 0.6,
+      "c": 9.1,
+      "f": 0.3,
+      "micros": {
+        "mg": 7.75,
+        "zn": 0.03
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "grapefruit juice red not fortified not from concentrate refrigerated fruits and fruit juices"
+    },
+    {
+      "id": "usda-325287",
+      "fdcId": 325287,
+      "name": "Grapefruit juice, white, canned or bottled, unsweetened",
+      "kcal": 37,
+      "p": 0.6,
+      "c": 7.6,
+      "f": 0.7,
+      "micros": {
+        "mg": 9.6,
+        "zn": 0.04
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "grapefruit juice white canned or bottled unsweetened fruits and fruit juices"
+    },
+    {
+      "id": "usda-2346413",
+      "fdcId": 2346413,
+      "name": "Grapes, green, seedless, raw",
+      "kcal": 80.1,
+      "p": 0.9,
+      "c": 18.6,
+      "f": 0.2,
+      "micros": {
+        "mg": 7.12,
+        "zn": 0.03
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "grapes green seedless raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2346412",
+      "fdcId": 2346412,
+      "name": "Grapes, red, seedless, raw",
+      "kcal": 85.9,
+      "p": 0.9,
+      "c": 20.2,
+      "f": 0.2,
+      "micros": {
+        "mg": 8.56,
+        "zn": 0.04
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "grapes red seedless raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2727585",
+      "fdcId": 2727585,
+      "name": "Green onion, (scallion), bulb and greens, root removed, raw",
+      "kcal": 3,
+      "p": 0.7,
+      "c": 0,
+      "f": 0,
+      "micros": {
+        "mg": 18.9,
+        "zn": 0.25
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "green onion scallion bulb and greens root removed raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2747656",
+      "fdcId": 2747656,
+      "name": "Halibut, frozen, wild caught",
+      "kcal": 81.3,
+      "p": 19.1,
+      "c": 0,
+      "f": 0.6,
+      "micros": {
+        "mg": 23.1,
+        "zn": 0.33
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "halibut frozen wild caught finfish and shellfish products"
+    },
+    {
+      "id": "usda-332397",
+      "fdcId": 332397,
+      "name": "Ham, sliced, pre-packaged, deli meat (96%fat free, water added)",
+      "kcal": 106,
+      "p": 16.7,
+      "c": 0.3,
+      "f": 3.7,
+      "micros": {
+        "mg": 18.8,
+        "zn": 1.52
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Sausages and Luncheon Meats",
+      "searchText": "ham sliced pre packaged deli meat 96 fat free water added sausages and luncheon meats"
+    },
+    {
+      "id": "usda-746952",
+      "fdcId": 746952,
+      "name": "Ham, sliced, restaurant",
+      "kcal": 121,
+      "p": 19.6,
+      "c": 2.4,
+      "f": 3.7,
+      "micros": {
+        "mg": 20.3,
+        "zn": 1.76
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Pork Products",
+      "searchText": "ham sliced restaurant pork products"
+    },
+    {
+      "id": "usda-321358",
+      "fdcId": 321358,
+      "name": "Hummus, commercial",
+      "kcal": 229,
+      "p": 7.3,
+      "c": 14.9,
+      "f": 17.1,
+      "micros": {
+        "mg": 71.1,
+        "zn": 1.38
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "hummus commercial legumes and legume products"
+    },
+    {
+      "id": "usda-2727587",
+      "fdcId": 2727587,
+      "name": "Juice, prune, shelf-stable",
+      "kcal": 2,
+      "p": 0.4,
+      "c": 0,
+      "f": 0,
+      "micros": {
+        "mg": 15.2,
+        "zn": 0.12
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "juice prune shelf stable fruits and fruit juices"
+    },
+    {
+      "id": "usda-2727589",
+      "fdcId": 2727589,
+      "name": "Juice, tart cherry, from concentrate, shelf-stable",
+      "kcal": 0,
+      "p": 0.1,
+      "c": 0,
+      "f": 0,
+      "micros": {
+        "mg": 12.1,
+        "zn": 0.03
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "juice tart cherry from concentrate shelf stable fruits and fruit juices"
+    },
+    {
+      "id": "usda-326196",
+      "fdcId": 326196,
+      "name": "Kale, frozen, cooked, boiled, drained, without salt",
+      "kcal": 36,
+      "p": 2.9,
+      "c": 5.3,
+      "f": 1.2,
+      "micros": {
+        "mg": 25,
+        "zn": 0.27
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "kale frozen cooked boiled drained without salt vegetables and vegetable products"
+    },
+    {
+      "id": "usda-323505",
+      "fdcId": 323505,
+      "name": "Kale, raw",
+      "kcal": 35,
+      "p": 2.9,
+      "c": 4.4,
+      "f": 1.5,
+      "micros": {
+        "mg": 32.7,
+        "zn": 0.39
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "kale raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-747693",
+      "fdcId": 747693,
+      "name": "Ketchup, restaurant",
+      "kcal": 117,
+      "p": 1.1,
+      "c": 26.8,
+      "f": 0.6,
+      "micros": {
+        "mg": 13.5,
+        "zn": 0.16
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "ketchup restaurant vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2710830",
+      "fdcId": 2710830,
+      "name": "Khorasan, grain, dry, raw",
+      "kcal": 371,
+      "p": 14.8,
+      "c": 71.8,
+      "f": 2.8,
+      "micros": {
+        "mg": 130,
+        "zn": 4.46
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "khorasan grain dry raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-2710831",
+      "fdcId": 2710831,
+      "name": "Kiwifruit (kiwi), green, peeled, raw",
+      "kcal": 65.1,
+      "p": 1,
+      "c": 13.8,
+      "f": 0.6,
+      "micros": {
+        "mg": 14.8,
+        "zn": 0.46
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "kiwifruit kiwi green peeled raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-327046",
+      "fdcId": 327046,
+      "name": "Kiwifruit, green, raw",
+      "kcal": 58,
+      "p": 1.1,
+      "c": 14,
+      "f": 0.4,
+      "micros": {
+        "mg": 15.7,
+        "zn": 0.14
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "kiwifruit green raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2727570",
+      "fdcId": 2727570,
+      "name": "Lamb, ground, raw",
+      "kcal": 237,
+      "p": 17.5,
+      "c": 0,
+      "f": 18.6,
+      "micros": {
+        "mg": 17.5,
+        "zn": 3.13
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Lamb, Veal, and Game Products",
+      "searchText": "lamb ground raw lamb veal and game products"
+    },
+    {
+      "id": "usda-2727584",
+      "fdcId": 2727584,
+      "name": "Leeks, bulb and greens, root removed, raw",
+      "kcal": 6,
+      "p": 1.5,
+      "c": 0,
+      "f": 0,
+      "micros": {
+        "mg": 15.7,
+        "zn": 0.29
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "leeks bulb and greens root removed raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2644283",
+      "fdcId": 2644283,
+      "name": "Lentils, dry",
+      "kcal": 360,
+      "p": 23.6,
+      "c": 62.2,
+      "f": 1.9,
+      "micros": {
+        "mg": 107,
+        "zn": 3.86
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "lentils dry legumes and legume products"
+    },
+    {
+      "id": "usda-746769",
+      "fdcId": 746769,
+      "name": "Lettuce, cos or romaine, raw",
+      "kcal": 17,
+      "p": 1.2,
+      "c": 3.2,
+      "f": 0.3,
+      "micros": {
+        "mg": 13.7,
+        "zn": 0.25
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "lettuce cos or romaine raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2346388",
+      "fdcId": 2346388,
+      "name": "Lettuce, iceberg, raw",
+      "kcal": 17.1,
+      "p": 0.7,
+      "c": 3.4,
+      "f": 0.1,
+      "micros": {
+        "mg": 6.31,
+        "zn": 0.17
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "lettuce iceberg raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2346391",
+      "fdcId": 2346391,
+      "name": "Lettuce, leaf, green, raw",
+      "kcal": 22,
+      "p": 1.1,
+      "c": 4.1,
+      "f": 0.2,
+      "micros": {
+        "mg": 12.8,
+        "zn": 0.31
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "lettuce leaf green raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2346390",
+      "fdcId": 2346390,
+      "name": "Lettuce, leaf, red, raw",
+      "kcal": 17.5,
+      "p": 0.9,
+      "c": 3.3,
+      "f": 0.1,
+      "micros": {
+        "mg": 12.4,
+        "zn": 0.3
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "lettuce leaf red raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2346389",
+      "fdcId": 2346389,
+      "name": "Lettuce, romaine, green, raw",
+      "kcal": 20.8,
+      "p": 1,
+      "c": 4.1,
+      "f": 0.1,
+      "micros": {
+        "mg": 12,
+        "zn": 0.25
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "lettuce romaine green raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2747657",
+      "fdcId": 2747657,
+      "name": "Lobster, tail only, frozen, wild caught",
+      "kcal": 58.8,
+      "p": 13,
+      "c": 0.9,
+      "f": 0.4,
+      "micros": {
+        "mg": 39,
+        "zn": 1.54
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "lobster tail only frozen wild caught finfish and shellfish products"
+    },
+    {
+      "id": "usda-2747658",
+      "fdcId": 2747658,
+      "name": "Mahi mahi, frozen, wild caught",
+      "kcal": 83.7,
+      "p": 19.8,
+      "c": 0.3,
+      "f": 0.4,
+      "micros": {
+        "mg": 28,
+        "zn": 0.3
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "mahi mahi frozen wild caught finfish and shellfish products"
+    },
+    {
+      "id": "usda-2710832",
+      "fdcId": 2710832,
+      "name": "Mandarin, seedless, peeled, raw",
+      "kcal": 62,
+      "p": 1,
+      "c": 13.4,
+      "f": 0.5,
+      "micros": {
+        "mg": 12.6,
+        "zn": 0.07
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "mandarin seedless peeled raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2710834",
+      "fdcId": 2710834,
+      "name": "Mango, Ataulfo, peeled, raw",
+      "kcal": 78.5,
+      "p": 0.7,
+      "c": 17.4,
+      "f": 0.7,
+      "micros": {
+        "mg": 10.6,
+        "zn": 0.1
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "mango ataulfo peeled raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2710833",
+      "fdcId": 2710833,
+      "name": "Mango, Tommy Atkins, peeled, raw",
+      "kcal": 68.5,
+      "p": 0.6,
+      "c": 15.3,
+      "f": 0.6,
+      "micros": {
+        "mg": 10.3,
+        "zn": 0.07
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "mango tommy atkins peeled raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-746770",
+      "fdcId": 746770,
+      "name": "Melons, cantaloupe, raw",
+      "kcal": 34,
+      "p": 0.8,
+      "c": 8.2,
+      "f": 0.2,
+      "micros": {
+        "mg": 13,
+        "zn": 0.44
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "melons cantaloupe raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2710816",
+      "fdcId": 2710816,
+      "name": "Melons, honeydew, raw",
+      "kcal": 36.7,
+      "p": 0.5,
+      "c": 8.2,
+      "f": 0.2,
+      "micros": {
+        "mg": 9.5,
+        "zn": 0.06
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "melons honeydew raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-746772",
+      "fdcId": 746772,
+      "name": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+      "kcal": 43,
+      "p": 3.4,
+      "c": 5.2,
+      "f": 0.9,
+      "micros": {
+        "mg": 12,
+        "zn": 0.43
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "milk lowfat fluid 1 milkfat with added vitamin a and vitamin d dairy and egg products"
+    },
+    {
+      "id": "usda-746776",
+      "fdcId": 746776,
+      "name": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+      "kcal": 34,
+      "p": 3.4,
+      "c": 4.9,
+      "f": 0.1,
+      "micros": {
+        "mg": 12.5,
+        "zn": 0.45
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "milk nonfat fluid with added vitamin a and vitamin d fat free or skim dairy and egg products"
+    },
+    {
+      "id": "usda-746778",
+      "fdcId": 746778,
+      "name": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+      "kcal": 50,
+      "p": 3.4,
+      "c": 4.9,
+      "f": 1.9,
+      "micros": {
+        "mg": 12,
+        "zn": 0.43
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "milk reduced fat fluid 2 milkfat with added vitamin a and vitamin d dairy and egg products"
+    },
+    {
+      "id": "usda-746782",
+      "fdcId": 746782,
+      "name": "Milk, whole, 3.25% milkfat, with added vitamin D",
+      "kcal": 60,
+      "p": 3.3,
+      "c": 4.6,
+      "f": 3.2,
+      "micros": {
+        "mg": 11.9,
+        "zn": 0.42
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "milk whole 3 25 milkfat with added vitamin d dairy and egg products"
+    },
+    {
+      "id": "usda-2512379",
+      "fdcId": 2512379,
+      "name": "Millet, whole grain",
+      "kcal": 376,
+      "p": 10,
+      "c": 74.4,
+      "f": 4.2,
+      "micros": {
+        "mg": 106,
+        "zn": 2.26
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "millet whole grain cereal grains and pasta"
+    },
+    {
+      "id": "usda-2003603",
+      "fdcId": 2003603,
+      "name": "Mushroom, beech",
+      "kcal": 39.8,
+      "p": 2.2,
+      "c": 6.8,
+      "f": 0.4,
+      "micros": {
+        "mg": 10.5,
+        "zn": 0.5
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "mushroom beech vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2003601",
+      "fdcId": 2003601,
+      "name": "Mushroom, crimini",
+      "kcal": 30.2,
+      "p": 3.1,
+      "c": 4,
+      "f": 0.2,
+      "micros": {
+        "mg": 10.2,
+        "zn": 0.51
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "mushroom crimini vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2003600",
+      "fdcId": 2003600,
+      "name": "Mushroom, enoki",
+      "kcal": 44.4,
+      "p": 2.4,
+      "c": 8.1,
+      "f": 0.2,
+      "micros": {
+        "mg": 12.8,
+        "zn": 0.48
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "mushroom enoki vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2003599",
+      "fdcId": 2003599,
+      "name": "Mushroom, king oyster",
+      "kcal": 46.4,
+      "p": 2.4,
+      "c": 8.5,
+      "f": 0.3,
+      "micros": {
+        "mg": 13.5,
+        "zn": 0.63
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "mushroom king oyster vegetables and vegetable products"
+    },
+    {
+      "id": "usda-1999626",
+      "fdcId": 1999626,
+      "name": "Mushroom, lion's mane",
+      "kcal": 42.7,
+      "p": 2.5,
+      "c": 7.6,
+      "f": 0.3,
+      "micros": {
+        "mg": 11.7,
+        "zn": 0.74
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "mushroom lion s mane vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2003602",
+      "fdcId": 2003602,
+      "name": "Mushroom, maitake",
+      "kcal": 37.6,
+      "p": 2.2,
+      "c": 6.6,
+      "f": 0.3,
+      "micros": {
+        "mg": 11,
+        "zn": 0.76
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "mushroom maitake vegetables and vegetable products"
+    },
+    {
+      "id": "usda-1999627",
+      "fdcId": 1999627,
+      "name": "Mushroom, oyster",
+      "kcal": 41,
+      "p": 2.9,
+      "c": 6.9,
+      "f": 0.2,
+      "micros": {
+        "mg": 13.9,
+        "zn": 0.68
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "mushroom oyster vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2003604",
+      "fdcId": 2003604,
+      "name": "Mushroom, pioppini",
+      "kcal": 39.2,
+      "p": 3.5,
+      "c": 5.8,
+      "f": 0.2,
+      "micros": {
+        "mg": 16,
+        "zn": 0.86
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "mushroom pioppini vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2003598",
+      "fdcId": 2003598,
+      "name": "Mushroom, portabella",
+      "kcal": 32.4,
+      "p": 2.8,
+      "c": 4.7,
+      "f": 0.3,
+      "micros": {
+        "mg": 9.04,
+        "zn": 0.39
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "mushroom portabella vegetables and vegetable products"
+    },
+    {
+      "id": "usda-1999628",
+      "fdcId": 1999628,
+      "name": "Mushrooms, shiitake",
+      "kcal": 44.1,
+      "p": 2.4,
+      "c": 8.2,
+      "f": 0.2,
+      "micros": {
+        "mg": 14.1,
+        "zn": 0.76
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "mushrooms shiitake vegetables and vegetable products"
+    },
+    {
+      "id": "usda-1999629",
+      "fdcId": 1999629,
+      "name": "Mushrooms, white button",
+      "kcal": 31.2,
+      "p": 2.9,
+      "c": 4.1,
+      "f": 0.4,
+      "micros": {
+        "mg": 10.2,
+        "zn": 0.51
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "mushrooms white button vegetables and vegetable products"
+    },
+    {
+      "id": "usda-326698",
+      "fdcId": 326698,
+      "name": "Mustard, prepared, yellow",
+      "kcal": 61,
+      "p": 4.3,
+      "c": 5.3,
+      "f": 3.4,
+      "micros": {
+        "mg": 47.7,
+        "zn": 0.64
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Spices and Herbs",
+      "searchText": "mustard prepared yellow spices and herbs"
+    },
+    {
+      "id": "usda-327357",
+      "fdcId": 327357,
+      "name": "Nectarines, raw",
+      "kcal": 39,
+      "p": 1.1,
+      "c": 9.2,
+      "f": 0.3,
+      "micros": {
+        "mg": 8.8,
+        "zn": 0.21
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "nectarines raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-323294",
+      "fdcId": 323294,
+      "name": "Nuts, almonds, dry roasted, with salt added",
+      "kcal": 620,
+      "p": 20.4,
+      "c": 16.2,
+      "f": 57.8,
+      "micros": {
+        "mg": 258,
+        "zn": 2.8
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "nuts almonds dry roasted with salt added nut and seed products"
+    },
+    {
+      "id": "usda-2346393",
+      "fdcId": 2346393,
+      "name": "Nuts, almonds, whole, raw",
+      "kcal": 626,
+      "p": 21.5,
+      "c": 20,
+      "f": 51.1,
+      "micros": {
+        "mg": 258,
+        "zn": 2.86
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "nuts almonds whole raw nut and seed products"
+    },
+    {
+      "id": "usda-2515373",
+      "fdcId": 2515373,
+      "name": "Nuts, brazilnuts, raw",
+      "kcal": 664,
+      "p": 15,
+      "c": 21.6,
+      "f": 57.4,
+      "micros": {
+        "mg": 351,
+        "zn": 3.82
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "nuts brazilnuts raw nut and seed products"
+    },
+    {
+      "id": "usda-2515374",
+      "fdcId": 2515374,
+      "name": "Nuts, cashew nuts, raw",
+      "kcal": 565,
+      "p": 17.4,
+      "c": 36.3,
+      "f": 38.9,
+      "micros": {
+        "mg": 251,
+        "zn": 5.07
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "nuts cashew nuts raw nut and seed products"
+    },
+    {
+      "id": "usda-2515375",
+      "fdcId": 2515375,
+      "name": "Nuts, hazelnuts or filberts, raw",
+      "kcal": 641,
+      "p": 13.5,
+      "c": 26.5,
+      "f": 53.5,
+      "micros": {
+        "mg": 156,
+        "zn": 2.33
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "nuts hazelnuts or filberts raw nut and seed products"
+    },
+    {
+      "id": "usda-2515378",
+      "fdcId": 2515378,
+      "name": "Nuts, macadamia nuts, raw",
+      "kcal": 712,
+      "p": 7.8,
+      "c": 24.1,
+      "f": 64.9,
+      "micros": {
+        "mg": 107,
+        "zn": 1.2
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "nuts macadamia nuts raw nut and seed products"
+    },
+    {
+      "id": "usda-2346395",
+      "fdcId": 2346395,
+      "name": "Nuts, pecans, halves, raw",
+      "kcal": 750,
+      "p": 10,
+      "c": 12.7,
+      "f": 73.3,
+      "micros": {
+        "mg": 103,
+        "zn": 3.93
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "nuts pecans halves raw nut and seed products"
+    },
+    {
+      "id": "usda-2346392",
+      "fdcId": 2346392,
+      "name": "Nuts, pine nuts, raw",
+      "kcal": 689,
+      "p": 15.7,
+      "c": 18.6,
+      "f": 61.3,
+      "micros": {
+        "mg": 206,
+        "zn": 5.71
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "nuts pine nuts raw nut and seed products"
+    },
+    {
+      "id": "usda-2515379",
+      "fdcId": 2515379,
+      "name": "Nuts, pistachio nuts, raw",
+      "kcal": 598,
+      "p": 20.5,
+      "c": 27.7,
+      "f": 45,
+      "micros": {
+        "mg": 110,
+        "zn": 2.18
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "nuts pistachio nuts raw nut and seed products"
+    },
+    {
+      "id": "usda-2346394",
+      "fdcId": 2346394,
+      "name": "Nuts, walnuts, English, halves, raw",
+      "kcal": 730,
+      "p": 14.6,
+      "c": 10.9,
+      "f": 69.7,
+      "micros": {
+        "mg": 142,
+        "zn": 2.76
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "nuts walnuts english halves raw nut and seed products"
+    },
+    {
+      "id": "usda-2257046",
+      "fdcId": 2257046,
+      "name": "Oat milk, unsweetened, plain, refrigerated",
+      "kcal": 48.3,
+      "p": 0.8,
+      "c": 5.1,
+      "f": 2.8,
+      "micros": {
+        "mg": 5.91,
+        "zn": 0.09
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Beverages",
+      "searchText": "oat milk unsweetened plain refrigerated beverages"
+    },
+    {
+      "id": "usda-2346396",
+      "fdcId": 2346396,
+      "name": "Oats, whole grain, rolled, old fashioned",
+      "kcal": 382,
+      "p": 13.5,
+      "c": 68.7,
+      "f": 5.9,
+      "micros": {
+        "mg": 126,
+        "zn": 2.74
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "oats whole grain rolled old fashioned cereal grains and pasta"
+    },
+    {
+      "id": "usda-2346397",
+      "fdcId": 2346397,
+      "name": "Oats, whole grain, steel cut",
+      "kcal": 381,
+      "p": 12.5,
+      "c": 69.8,
+      "f": 5.8,
+      "micros": {
+        "mg": 129,
+        "zn": 2.84
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "oats whole grain steel cut cereal grains and pasta"
+    },
+    {
+      "id": "usda-330458",
+      "fdcId": 330458,
+      "name": "Oil, coconut",
+      "kcal": 833,
+      "p": 0,
+      "c": 0.8,
+      "f": 99.1,
+      "micros": {
+        "zn": 0.02
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fats and Oils",
+      "searchText": "oil coconut fats and oils"
+    },
+    {
+      "id": "usda-332791",
+      "fdcId": 332791,
+      "name": "Olives, green, Manzanilla, stuffed with pimiento",
+      "kcal": 130,
+      "p": 1.1,
+      "c": 5,
+      "f": 12.9,
+      "micros": {
+        "mg": 12.4,
+        "zn": 0.09
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "olives green manzanilla stuffed with pimiento fruits and fruit juices"
+    },
+    {
+      "id": "usda-324317",
+      "fdcId": 324317,
+      "name": "Onion rings, breaded, par fried, frozen, prepared, heated in oven",
+      "kcal": 288,
+      "p": 4.5,
+      "c": 36.3,
+      "f": 14.4,
+      "micros": {
+        "mg": 20.4,
+        "zn": 0.59
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "onion rings breaded par fried frozen prepared heated in oven vegetables and vegetable products"
+    },
+    {
+      "id": "usda-790577",
+      "fdcId": 790577,
+      "name": "Onions, red, raw",
+      "kcal": 44,
+      "p": 0.9,
+      "c": 9.9,
+      "f": 0.1,
+      "micros": {
+        "mg": 11.4,
+        "zn": 0.17
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "onions red raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-1104962",
+      "fdcId": 1104962,
+      "name": "Onions, white, raw",
+      "kcal": 35,
+      "p": 0.9,
+      "c": 7.7,
+      "f": 0.1,
+      "micros": {
+        "mg": 9.3,
+        "zn": 0.12
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "onions white raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-790646",
+      "fdcId": 790646,
+      "name": "Onions, yellow, raw",
+      "kcal": 38,
+      "p": 0.8,
+      "c": 8.6,
+      "f": 0.1,
+      "micros": {
+        "mg": 9,
+        "zn": 0.2
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "onions yellow raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2003591",
+      "fdcId": 2003591,
+      "name": "Orange juice, no pulp, not fortified, from concentrate, refrigerated",
+      "kcal": 47.2,
+      "p": 0.7,
+      "c": 10.3,
+      "f": 0.3,
+      "micros": {
+        "mg": 10.6,
+        "zn": 0.03
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "orange juice no pulp not fortified from concentrate refrigerated fruits and fruit juices"
+    },
+    {
+      "id": "usda-2003597",
+      "fdcId": 2003597,
+      "name": "Orange juice, no pulp, not fortified, not from concentrate, refrigerated",
+      "kcal": 46.5,
+      "p": 0.8,
+      "c": 10,
+      "f": 0.4,
+      "micros": {
+        "mg": 10.3,
+        "zn": 0.03
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "orange juice no pulp not fortified not from concentrate refrigerated fruits and fruit juices"
+    },
+    {
+      "id": "usda-746771",
+      "fdcId": 746771,
+      "name": "Oranges, raw, navels",
+      "kcal": 47,
+      "p": 0.9,
+      "c": 11.8,
+      "f": 0.1,
+      "micros": {
+        "mg": 10.7,
+        "zn": 0.11
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "oranges raw navels fruits and fruit juices"
+    },
+    {
+      "id": "usda-2747659",
+      "fdcId": 2747659,
+      "name": "Parsnips, raw",
+      "kcal": 87.1,
+      "p": 1.3,
+      "c": 19.3,
+      "f": 0.5,
+      "micros": {
+        "mg": 22,
+        "zn": 0.33
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "parsnips raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2727577",
+      "fdcId": 2727577,
+      "name": "Pawpaw, peeled, seeded, raw",
+      "kcal": 4,
+      "p": 1.1,
+      "c": 0,
+      "f": 0,
+      "micros": {
+        "mg": 10.6,
+        "zn": 0.09
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "pawpaw peeled seeded raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-325430",
+      "fdcId": 325430,
+      "name": "Peaches, yellow, raw",
+      "kcal": 42,
+      "p": 0.9,
+      "c": 10.1,
+      "f": 0.3,
+      "micros": {
+        "mg": 8,
+        "zn": 0.23
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "peaches yellow raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2262072",
+      "fdcId": 2262072,
+      "name": "Peanut butter, creamy",
+      "kcal": 632,
+      "p": 24,
+      "c": 22.7,
+      "f": 49.4,
+      "micros": {
+        "mg": 193,
+        "zn": 3.06
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "peanut butter creamy legumes and legume products"
+    },
+    {
+      "id": "usda-2515376",
+      "fdcId": 2515376,
+      "name": "Peanuts, raw",
+      "kcal": 588,
+      "p": 23.2,
+      "c": 26.5,
+      "f": 43.3,
+      "micros": {
+        "mg": 180,
+        "zn": 2.78
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "peanuts raw legumes and legume products"
+    },
+    {
+      "id": "usda-2710836",
+      "fdcId": 2710836,
+      "name": "Pear, Anjou, green, with skin, raw",
+      "kcal": 63.7,
+      "p": 0.3,
+      "c": 14.8,
+      "f": 0.4,
+      "micros": {
+        "mg": 6.49,
+        "zn": 0.11
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "pear anjou green with skin raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-746773",
+      "fdcId": 746773,
+      "name": "Pears, raw, bartlett",
+      "kcal": 57,
+      "p": 0.4,
+      "c": 15.1,
+      "f": 0.2,
+      "micros": {
+        "mg": 5.7,
+        "zn": 0.07
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "pears raw bartlett fruits and fruit juices"
+    },
+    {
+      "id": "usda-2644291",
+      "fdcId": 2644291,
+      "name": "Peas, green, sweet, canned, sodium added, sugar added, drained and rinsed",
+      "kcal": 80.1,
+      "p": 4.7,
+      "c": 12.7,
+      "f": 1.1,
+      "micros": {
+        "mg": 21.9,
+        "zn": 0.71
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "peas green sweet canned sodium added sugar added drained and rinsed vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2747660",
+      "fdcId": 2747660,
+      "name": "Peppers, banana or Hungarian wax, seeded, raw",
+      "kcal": 23.9,
+      "p": 0.7,
+      "c": 5,
+      "f": 0.1,
+      "micros": {
+        "mg": 10.2,
+        "zn": 0.13
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "peppers banana or hungarian wax seeded raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2258588",
+      "fdcId": 2258588,
+      "name": "Peppers, bell, green, raw",
+      "kcal": 22.9,
+      "p": 0.7,
+      "c": 4.8,
+      "f": 0.1,
+      "micros": {
+        "mg": 9,
+        "zn": 0.13
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "peppers bell green raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2258591",
+      "fdcId": 2258591,
+      "name": "Peppers, bell, orange, raw",
+      "kcal": 31.7,
+      "p": 0.9,
+      "c": 6.7,
+      "f": 0.2,
+      "micros": {
+        "mg": 10.4,
+        "zn": 0.24
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "peppers bell orange raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2258590",
+      "fdcId": 2258590,
+      "name": "Peppers, bell, red, raw",
+      "kcal": 31.3,
+      "p": 0.9,
+      "c": 6.7,
+      "f": 0.1,
+      "micros": {
+        "mg": 11,
+        "zn": 0.2
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "peppers bell red raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2258589",
+      "fdcId": 2258589,
+      "name": "Peppers, bell, yellow, raw",
+      "kcal": 30.8,
+      "p": 0.8,
+      "c": 6.6,
+      "f": 0.1,
+      "micros": {
+        "mg": 10.3,
+        "zn": 0.19
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "peppers bell yellow raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2747661",
+      "fdcId": 2747661,
+      "name": "Peppers, jalapeno, seeded, raw",
+      "kcal": 24.1,
+      "p": 0.6,
+      "c": 5.1,
+      "f": 0.1,
+      "micros": {
+        "mg": 8.95,
+        "zn": 0.09
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "peppers jalapeno seeded raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2747662",
+      "fdcId": 2747662,
+      "name": "Peppers, poblano, seeded, raw",
+      "kcal": 28,
+      "p": 1.4,
+      "c": 5.1,
+      "f": 0.2,
+      "micros": {
+        "mg": 10.7,
+        "zn": 0.13
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "peppers poblano seeded raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2747663",
+      "fdcId": 2747663,
+      "name": "Peppers, serrano, seeded, raw",
+      "kcal": 29.2,
+      "p": 0.9,
+      "c": 6.1,
+      "f": 0.1,
+      "micros": {
+        "mg": 12.7,
+        "zn": 0.14
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "peppers serrano seeded raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-324653",
+      "fdcId": 324653,
+      "name": "Pickles, cucumber, dill or kosher dill",
+      "kcal": 12,
+      "p": 0.5,
+      "c": 2,
+      "f": 0.4,
+      "micros": {
+        "mg": 7.1,
+        "zn": 0.11
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "pickles cucumber dill or kosher dill vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2346398",
+      "fdcId": 2346398,
+      "name": "Pineapple, raw",
+      "kcal": 60.1,
+      "p": 0.5,
+      "c": 14.1,
+      "f": 0.2,
+      "micros": {
+        "mg": 13.4,
+        "zn": 0.11
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "pineapple raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2710843",
+      "fdcId": 2710843,
+      "name": "Plantains, overripe, raw",
+      "kcal": 130,
+      "p": 1.2,
+      "c": 29.2,
+      "f": 1,
+      "micros": {
+        "mg": 31.7,
+        "zn": 0.15
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "plantains overripe raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2710817",
+      "fdcId": 2710817,
+      "name": "Plantains, ripe, raw",
+      "kcal": 136,
+      "p": 1.2,
+      "c": 31,
+      "f": 0.9,
+      "micros": {
+        "mg": 33.9,
+        "zn": 0.15
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "plantains ripe raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2710818",
+      "fdcId": 2710818,
+      "name": "Plantains, underripe, raw",
+      "kcal": 145,
+      "p": 1.2,
+      "c": 33.6,
+      "f": 0.7,
+      "micros": {
+        "mg": 29.5,
+        "zn": 0.18
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "plantains underripe raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2710837",
+      "fdcId": 2710837,
+      "name": "Plum, black, with skin, raw",
+      "kcal": 52.7,
+      "p": 0.6,
+      "c": 13.5,
+      "f": 0.3,
+      "micros": {
+        "mg": 6.62,
+        "zn": 0.04
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "plum black with skin raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2727576",
+      "fdcId": 2727576,
+      "name": "Pork, belly, with skin, raw",
+      "kcal": 380,
+      "p": 15.2,
+      "c": 0,
+      "f": 35.8,
+      "micros": {
+        "mg": 12.2,
+        "zn": 1.07
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Pork Products",
+      "searchText": "pork belly with skin raw pork products"
+    },
+    {
+      "id": "usda-2727575",
+      "fdcId": 2727575,
+      "name": "Pork, chop, center cut, raw",
+      "kcal": 138,
+      "p": 22.8,
+      "c": 0,
+      "f": 5.5,
+      "micros": {
+        "mg": 23.4,
+        "zn": 1.32
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Pork Products",
+      "searchText": "pork chop center cut raw pork products"
+    },
+    {
+      "id": "usda-749420",
+      "fdcId": 749420,
+      "name": "Pork, cured, bacon, cooked, restaurant",
+      "kcal": 500,
+      "p": 40.9,
+      "c": 2.1,
+      "f": 36.5,
+      "micros": {
+        "mg": 36.5,
+        "zn": 3.56
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Pork Products",
+      "searchText": "pork cured bacon cooked restaurant pork products"
+    },
+    {
+      "id": "usda-2514745",
+      "fdcId": 2514745,
+      "name": "Pork, ground, raw",
+      "kcal": 228,
+      "p": 17.8,
+      "c": 0,
+      "f": 17.5,
+      "micros": {
+        "mg": 19,
+        "zn": 2.23
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Pork Products",
+      "searchText": "pork ground raw pork products"
+    },
+    {
+      "id": "usda-2646168",
+      "fdcId": 2646168,
+      "name": "Pork, loin, boneless, raw",
+      "kcal": 168,
+      "p": 21.1,
+      "c": 0,
+      "f": 9.5,
+      "micros": {
+        "mg": 22,
+        "zn": 1.57
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Pork Products",
+      "searchText": "pork loin boneless raw pork products"
+    },
+    {
+      "id": "usda-2646169",
+      "fdcId": 2646169,
+      "name": "Pork, loin, tenderloin, boneless, raw",
+      "kcal": 119,
+      "p": 21.6,
+      "c": 0,
+      "f": 3.9,
+      "micros": {
+        "mg": 24.7,
+        "zn": 1.77
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Pork Products",
+      "searchText": "pork loin tenderloin boneless raw pork products"
+    },
+    {
+      "id": "usda-2346403",
+      "fdcId": 2346403,
+      "name": "Potatoes, gold, without skin, raw",
+      "kcal": 73.5,
+      "p": 1.8,
+      "c": 16,
+      "f": 0.3,
+      "micros": {
+        "mg": 22.3,
+        "zn": 0.37
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "potatoes gold without skin raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2346402",
+      "fdcId": 2346402,
+      "name": "Potatoes, red, without skin, raw",
+      "kcal": 75.6,
+      "p": 2.1,
+      "c": 16.3,
+      "f": 0.2,
+      "micros": {
+        "mg": 23.6,
+        "zn": 0.39
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "potatoes red without skin raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2346401",
+      "fdcId": 2346401,
+      "name": "Potatoes, russet, without skin, raw",
+      "kcal": 83.4,
+      "p": 2.3,
+      "c": 17.8,
+      "f": 0.4,
+      "micros": {
+        "mg": 25.6,
+        "zn": 0.38
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "potatoes russet without skin raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2747664",
+      "fdcId": 2747664,
+      "name": "Radicchio, raw",
+      "kcal": 26.4,
+      "p": 1.3,
+      "c": 5,
+      "f": 0.1,
+      "micros": {
+        "mg": 13,
+        "zn": 0.2
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "radicchio raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2747665",
+      "fdcId": 2747665,
+      "name": "Radishes, red, raw",
+      "kcal": 19.6,
+      "p": 0.7,
+      "c": 4.1,
+      "f": 0.1,
+      "micros": {
+        "mg": 8.94,
+        "zn": 0.1
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "radishes red raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2346410",
+      "fdcId": 2346410,
+      "name": "Raspberries, raw",
+      "kcal": 57.3,
+      "p": 1,
+      "c": 12.9,
+      "f": 0.2,
+      "micros": {
+        "mg": 19.2,
+        "zn": 0.22
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "raspberries raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-334536",
+      "fdcId": 334536,
+      "name": "Restaurant, Chinese, fried rice, without meat",
+      "kcal": 174,
+      "p": 3.8,
+      "c": 32.5,
+      "f": 3.2,
+      "micros": {
+        "mg": 9.7,
+        "zn": 0.69
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Restaurant Foods",
+      "searchText": "restaurant chinese fried rice without meat restaurant foods"
+    },
+    {
+      "id": "usda-746774",
+      "fdcId": 746774,
+      "name": "Restaurant, Chinese, sweet and sour pork",
+      "kcal": 260,
+      "p": 8.9,
+      "c": 25.5,
+      "f": 13.6,
+      "micros": {
+        "mg": 13,
+        "zn": 1.07
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Restaurant Foods",
+      "searchText": "restaurant chinese sweet and sour pork restaurant foods"
+    },
+    {
+      "id": "usda-334720",
+      "fdcId": 334720,
+      "name": "Restaurant, Latino, pupusas con frijoles (pupusas, bean)",
+      "kcal": 229,
+      "p": 5.6,
+      "c": 31.5,
+      "f": 9,
+      "micros": {
+        "mg": 53.6,
+        "zn": 0.94
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Restaurant Foods",
+      "searchText": "restaurant latino pupusas con frijoles pupusas bean restaurant foods"
+    },
+    {
+      "id": "usda-334628",
+      "fdcId": 334628,
+      "name": "Restaurant, Latino, tamale, pork",
+      "kcal": 174,
+      "p": 7.4,
+      "c": 15.8,
+      "f": 9,
+      "micros": {
+        "mg": 26.2,
+        "zn": 1.2
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Restaurant Foods",
+      "searchText": "restaurant latino tamale pork restaurant foods"
+    },
+    {
+      "id": "usda-2710825",
+      "fdcId": 2710825,
+      "name": "Rice, black, unenriched, raw",
+      "kcal": 370,
+      "p": 7.6,
+      "c": 77.2,
+      "f": 3.4,
+      "micros": {
+        "mg": 113,
+        "zn": 1.72
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "rice black unenriched raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-2512380",
+      "fdcId": 2512380,
+      "name": "Rice, brown, long grain, unenriched, raw",
+      "kcal": 366,
+      "p": 7.3,
+      "c": 76.7,
+      "f": 3.3,
+      "micros": {
+        "mg": 115,
+        "zn": 1.85
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "rice brown long grain unenriched raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-2710838",
+      "fdcId": 2710838,
+      "name": "Rice, red, unenriched, dry, raw",
+      "kcal": 370,
+      "p": 8.6,
+      "c": 76.2,
+      "f": 3.4,
+      "micros": {
+        "mg": 126,
+        "zn": 2.56
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "rice red unenriched dry raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-2512381",
+      "fdcId": 2512381,
+      "name": "Rice, white, long grain, unenriched, raw",
+      "kcal": 359,
+      "p": 7,
+      "c": 80.3,
+      "f": 1,
+      "micros": {
+        "mg": 26.5,
+        "zn": 1.35
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "rice white long grain unenriched raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-2727580",
+      "fdcId": 2727580,
+      "name": "Rutabaga, peeled, raw",
+      "kcal": 4,
+      "p": 0.9,
+      "c": 0,
+      "f": 0,
+      "micros": {
+        "mg": 15.4,
+        "zn": 0.21
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "rutabaga peeled raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-332282",
+      "fdcId": 332282,
+      "name": "Sauce, pasta, spaghetti/marinara, ready-to-serve",
+      "kcal": 45,
+      "p": 1.4,
+      "c": 8.1,
+      "f": 1.5,
+      "micros": {
+        "mg": 18.5,
+        "zn": 0.2
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Soups, Sauces, and Gravies",
+      "searchText": "sauce pasta spaghetti marinara ready to serve soups sauces and gravies"
+    },
+    {
+      "id": "usda-746777",
+      "fdcId": 746777,
+      "name": "Sauce, salsa, ready-to-serve",
+      "kcal": 29,
+      "p": 1.4,
+      "c": 6.7,
+      "f": 0.2,
+      "micros": {
+        "mg": 15.2,
+        "zn": 0.2
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Soups, Sauces, and Gravies",
+      "searchText": "sauce salsa ready to serve soups sauces and gravies"
+    },
+    {
+      "id": "usda-746779",
+      "fdcId": 746779,
+      "name": "Sausage, breakfast sausage, beef, pre-cooked, unprepared",
+      "kcal": 328,
+      "p": 13.3,
+      "c": 3.4,
+      "f": 28.7,
+      "micros": {
+        "mg": 19.7,
+        "zn": 2.14
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Sausages and Luncheon Meats",
+      "searchText": "sausage breakfast sausage beef pre cooked unprepared sausages and luncheon meats"
+    },
+    {
+      "id": "usda-746780",
+      "fdcId": 746780,
+      "name": "Sausage, Italian, pork, mild, cooked, pan-fried",
+      "kcal": 322,
+      "p": 18.2,
+      "c": 2.1,
+      "f": 26.2,
+      "micros": {
+        "mg": 18.6,
+        "zn": 2.41
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Sausages and Luncheon Meats",
+      "searchText": "sausage italian pork mild cooked pan fried sausages and luncheon meats"
+    },
+    {
+      "id": "usda-746781",
+      "fdcId": 746781,
+      "name": "Sausage, pork, chorizo, link or ground, cooked, pan-fried",
+      "kcal": 346,
+      "p": 19.3,
+      "c": 2.6,
+      "f": 28.1,
+      "micros": {
+        "mg": 30.1,
+        "zn": 2.19
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Sausages and Luncheon Meats",
+      "searchText": "sausage pork chorizo link or ground cooked pan fried sausages and luncheon meats"
+    },
+    {
+      "id": "usda-746783",
+      "fdcId": 746783,
+      "name": "Sausage, turkey, breakfast links, mild, raw",
+      "kcal": 169,
+      "p": 16.7,
+      "c": 0.9,
+      "f": 10.4,
+      "micros": {
+        "mg": 18.9,
+        "zn": 2.58
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Sausages and Luncheon Meats",
+      "searchText": "sausage turkey breakfast links mild raw sausages and luncheon meats"
+    },
+    {
+      "id": "usda-2747666",
+      "fdcId": 2747666,
+      "name": "Scallops, bay, Patagonian, frozen, wild caught",
+      "kcal": 78.5,
+      "p": 16.4,
+      "c": 2.3,
+      "f": 0.4,
+      "micros": {
+        "mg": 46.4,
+        "zn": 1.02
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "scallops bay patagonian frozen wild caught finfish and shellfish products"
+    },
+    {
+      "id": "usda-2747667",
+      "fdcId": 2747667,
+      "name": "Scallops, sea, frozen, wild caught",
+      "kcal": 66.4,
+      "p": 13.5,
+      "c": 2,
+      "f": 0.5,
+      "micros": {
+        "mg": 30.6,
+        "zn": 1
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "scallops sea frozen wild caught finfish and shellfish products"
+    },
+    {
+      "id": "usda-2747668",
+      "fdcId": 2747668,
+      "name": "Sea bass, Chilean, frozen, wild caught",
+      "kcal": 209,
+      "p": 14.9,
+      "c": 0.1,
+      "f": 16.6,
+      "micros": {
+        "mg": 16.6,
+        "zn": 0.29
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "sea bass chilean frozen wild caught finfish and shellfish products"
+    },
+    {
+      "id": "usda-2515380",
+      "fdcId": 2515380,
+      "name": "Seeds, pumpkin seeds (pepitas), raw",
+      "kcal": 555,
+      "p": 29.9,
+      "c": 18.7,
+      "f": 40,
+      "micros": {
+        "mg": 500,
+        "zn": 6.34
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "seeds pumpkin seeds pepitas raw nut and seed products"
+    },
+    {
+      "id": "usda-325524",
+      "fdcId": 325524,
+      "name": "Seeds, sunflower seed kernels, dry roasted, with salt added",
+      "kcal": 612,
+      "p": 21,
+      "c": 17.1,
+      "f": 56.1,
+      "micros": {
+        "mg": 358,
+        "zn": 6
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "seeds sunflower seed kernels dry roasted with salt added nut and seed products"
+    },
+    {
+      "id": "usda-2515381",
+      "fdcId": 2515381,
+      "name": "Seeds, sunflower seed, kernel, raw",
+      "kcal": 609,
+      "p": 18.9,
+      "c": 24.5,
+      "f": 48.4,
+      "micros": {
+        "mg": 302,
+        "zn": 5.58
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "seeds sunflower seed kernel raw nut and seed products"
+    },
+    {
+      "id": "usda-2262073",
+      "fdcId": 2262073,
+      "name": "Sesame butter, creamy",
+      "kcal": 697,
+      "p": 19.7,
+      "c": 14.2,
+      "f": 62.4,
+      "micros": {
+        "mg": 357,
+        "zn": 6.04
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Nut and Seed Products",
+      "searchText": "sesame butter creamy nut and seed products"
+    },
+    {
+      "id": "usda-2727586",
+      "fdcId": 2727586,
+      "name": "Shallots, bulb, peeled, root removed, raw",
+      "kcal": 6,
+      "p": 1.4,
+      "c": 0,
+      "f": 0,
+      "micros": {
+        "mg": 15.1,
+        "zn": 0.28
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "shallots bulb peeled root removed raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2747669",
+      "fdcId": 2747669,
+      "name": "Snapper, frozen, wild caught",
+      "kcal": 89.5,
+      "p": 20.7,
+      "c": 0.4,
+      "f": 0.6,
+      "micros": {
+        "mg": 27.5,
+        "zn": 0.36
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "snapper frozen wild caught finfish and shellfish products"
+    },
+    {
+      "id": "usda-2747670",
+      "fdcId": 2747670,
+      "name": "Snow crab, legs only, frozen  ",
+      "kcal": 69.2,
+      "p": 15.5,
+      "c": 1.1,
+      "f": 0.3,
+      "micros": {
+        "mg": 58.4,
+        "zn": 3.37
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "snow crab legs only frozen finfish and shellfish products"
+    },
+    {
+      "id": "usda-2710839",
+      "fdcId": 2710839,
+      "name": "Sorghum bran, white, unenriched, dry, raw",
+      "kcal": 403,
+      "p": 11.2,
+      "c": 68.7,
+      "f": 9.3,
+      "micros": {
+        "mg": 274,
+        "zn": 4.4
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "sorghum bran white unenriched dry raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-2710840",
+      "fdcId": 2710840,
+      "name": "Sorghum flour, white, pearled, unenriched, dry, raw",
+      "kcal": 364,
+      "p": 10.2,
+      "c": 73.5,
+      "f": 3.2,
+      "micros": {
+        "mg": 107,
+        "zn": 1.32
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "sorghum flour white pearled unenriched dry raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-2710841",
+      "fdcId": 2710841,
+      "name": "Sorghum grain, white, pearled, unenriched, dry, raw",
+      "kcal": 370,
+      "p": 10.2,
+      "c": 74.9,
+      "f": 3.3,
+      "micros": {
+        "mg": 109,
+        "zn": 1.28
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "sorghum grain white pearled unenriched dry raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-2710842",
+      "fdcId": 2710842,
+      "name": "Sorghum, whole grain, white, dry, raw",
+      "kcal": 373,
+      "p": 10.1,
+      "c": 73.6,
+      "f": 4.2,
+      "micros": {
+        "mg": 136,
+        "zn": 1.77
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "sorghum whole grain white dry raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-2257044",
+      "fdcId": 2257044,
+      "name": "Soy milk, sweetened, plain, refrigerated",
+      "kcal": 40.7,
+      "p": 2.8,
+      "c": 3,
+      "f": 2,
+      "micros": {
+        "mg": 17.5,
+        "zn": 0.26
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "soy milk sweetened plain refrigerated legumes and legume products"
+    },
+    {
+      "id": "usda-1999630",
+      "fdcId": 1999630,
+      "name": "Soy milk, unsweetened, plain, shelf stable",
+      "kcal": 38.5,
+      "p": 3.5,
+      "c": 1.3,
+      "f": 2.1,
+      "micros": {
+        "mg": 21.5,
+        "zn": 0.31
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Legumes and Legume Products",
+      "searchText": "soy milk unsweetened plain shelf stable legumes and legume products"
+    },
+    {
+      "id": "usda-1999632",
+      "fdcId": 1999632,
+      "name": "Spinach, baby",
+      "kcal": 26.6,
+      "p": 2.9,
+      "c": 2.4,
+      "f": 0.6,
+      "micros": {
+        "mg": 92.9,
+        "zn": 0.45
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "spinach baby vegetables and vegetable products"
+    },
+    {
+      "id": "usda-1999633",
+      "fdcId": 1999633,
+      "name": "Spinach, mature",
+      "kcal": 27.6,
+      "p": 2.9,
+      "c": 2.6,
+      "f": 0.6,
+      "micros": {
+        "mg": 93,
+        "zn": 0.42
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "spinach mature vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2727578",
+      "fdcId": 2727578,
+      "name": "Squash, pie pumpkin, peeled, seeded, raw",
+      "kcal": 4,
+      "p": 0.9,
+      "c": 0,
+      "f": 0,
+      "micros": {
+        "mg": 12.8,
+        "zn": 0.14
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "squash pie pumpkin peeled seeded raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2727579",
+      "fdcId": 2727579,
+      "name": "Squash, spaghetti, peeled, seeded, raw",
+      "kcal": 3,
+      "p": 0.8,
+      "c": 0,
+      "f": 0,
+      "micros": {
+        "mg": 13.3,
+        "zn": 0.1
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "squash spaghetti peeled seeded raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2685568",
+      "fdcId": 2685568,
+      "name": "Squash, summer, green, zucchini, includes skin, raw",
+      "kcal": 19,
+      "p": 1,
+      "c": 3.3,
+      "f": 0.2,
+      "micros": {
+        "mg": 15.3,
+        "zn": 0.26
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "squash summer green zucchini includes skin raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2685569",
+      "fdcId": 2685569,
+      "name": "Squash, summer, yellow, includes skin, raw",
+      "kcal": 22,
+      "p": 0.9,
+      "c": 4.4,
+      "f": 0.1,
+      "micros": {
+        "mg": 16.8,
+        "zn": 0.2
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "squash summer yellow includes skin raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2685571",
+      "fdcId": 2685571,
+      "name": "Squash, winter, acorn, raw",
+      "kcal": 48.6,
+      "p": 1.3,
+      "c": 10.5,
+      "f": 0.2,
+      "micros": {
+        "mg": 23.8,
+        "zn": 0.29
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "squash winter acorn raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2685570",
+      "fdcId": 2685570,
+      "name": "Squash, winter, butternut, raw",
+      "kcal": 48.1,
+      "p": 1.1,
+      "c": 10.5,
+      "f": 0.2,
+      "micros": {
+        "mg": 15,
+        "zn": 0.19
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "squash winter butternut raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2747671",
+      "fdcId": 2747671,
+      "name": "Squid (calamari), frozen, tubes only",
+      "kcal": 43.9,
+      "p": 8.8,
+      "c": 0.9,
+      "f": 0.6,
+      "micros": {
+        "mg": 10.5,
+        "zn": 0.53
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "squid calamari frozen tubes only finfish and shellfish products"
+    },
+    {
+      "id": "usda-2346409",
+      "fdcId": 2346409,
+      "name": "Strawberries, raw",
+      "kcal": 36.4,
+      "p": 0.6,
+      "c": 8,
+      "f": 0.2,
+      "micros": {
+        "mg": 12.5,
+        "zn": 0.11
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "strawberries raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-746784",
+      "fdcId": 746784,
+      "name": "Sugars, granulated",
+      "kcal": 385,
+      "p": 0,
+      "c": 99.6,
+      "f": 0.3,
+      "micros": {
+        "mg": 0.3,
+        "zn": 0.01
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Sweets",
+      "searchText": "sugars granulated sweets"
+    },
+    {
+      "id": "usda-2346404",
+      "fdcId": 2346404,
+      "name": "Sweet potatoes, orange flesh, without skin, raw",
+      "kcal": 79,
+      "p": 1.6,
+      "c": 17.3,
+      "f": 0.4,
+      "micros": {
+        "mg": 19.1,
+        "zn": 0.34
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "sweet potatoes orange flesh without skin raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2747672",
+      "fdcId": 2747672,
+      "name": "Swordfish, frozen, wild caught",
+      "kcal": 152,
+      "p": 19.2,
+      "c": 0.5,
+      "f": 8.1,
+      "micros": {
+        "mg": 26.7,
+        "zn": 0.54
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "swordfish frozen wild caught finfish and shellfish products"
+    },
+    {
+      "id": "usda-2727582",
+      "fdcId": 2727582,
+      "name": "Tomatillos, dehusked, raw",
+      "kcal": 4,
+      "p": 1.1,
+      "c": 0,
+      "f": 0,
+      "micros": {
+        "mg": 13.5,
+        "zn": 0.16
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "tomatillos dehusked raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2003596",
+      "fdcId": 2003596,
+      "name": "Tomato juice, with added ingredients, from concentrate, shelf stable",
+      "kcal": 23.3,
+      "p": 0.9,
+      "c": 4.3,
+      "f": 0.3,
+      "micros": {
+        "mg": 10.4,
+        "zn": 0.1
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "tomato juice with added ingredients from concentrate shelf stable vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2685580",
+      "fdcId": 2685580,
+      "name": "Tomato, paste, canned, without salt added",
+      "kcal": 104,
+      "p": 4.2,
+      "c": 20.2,
+      "f": 0.7,
+      "micros": {
+        "mg": 49.6,
+        "zn": 0.51
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "tomato paste canned without salt added vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2685582",
+      "fdcId": 2685582,
+      "name": "Tomato, puree, canned",
+      "kcal": 40.8,
+      "p": 1.6,
+      "c": 8,
+      "f": 0.3,
+      "micros": {
+        "mg": 19.3,
+        "zn": 0.21
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "tomato puree canned vegetables and vegetable products"
+    },
+    {
+      "id": "usda-1999634",
+      "fdcId": 1999634,
+      "name": "Tomato, roma",
+      "kcal": 22,
+      "p": 0.7,
+      "c": 3.8,
+      "f": 0.4,
+      "micros": {
+        "mg": 8.09,
+        "zn": 0.08
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "tomato roma vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2685579",
+      "fdcId": 2685579,
+      "name": "Tomato, sauce, canned, with salt added",
+      "kcal": 29.1,
+      "p": 1.4,
+      "c": 6.3,
+      "f": 0.4,
+      "micros": {
+        "mg": 18.7,
+        "zn": 0.18
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "tomato sauce canned with salt added vegetables and vegetable products"
+    },
+    {
+      "id": "usda-333281",
+      "fdcId": 333281,
+      "name": "Tomatoes, canned, red, ripe, diced",
+      "kcal": 18,
+      "p": 0.8,
+      "c": 3.3,
+      "f": 0.5,
+      "micros": {
+        "mg": 9.8,
+        "zn": 0.12
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "tomatoes canned red ripe diced vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2685581",
+      "fdcId": 2685581,
+      "name": "Tomatoes, crushed, canned",
+      "kcal": 37.9,
+      "p": 1.4,
+      "c": 7.1,
+      "f": 0.4,
+      "micros": {
+        "mg": 18.6,
+        "zn": 0.2
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "tomatoes crushed canned vegetables and vegetable products"
+    },
+    {
+      "id": "usda-321360",
+      "fdcId": 321360,
+      "name": "Tomatoes, grape, raw",
+      "kcal": 27,
+      "p": 0.8,
+      "c": 5.5,
+      "f": 0.6,
+      "micros": {
+        "mg": 11.9,
+        "zn": 0.2
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "tomatoes grape raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2685578",
+      "fdcId": 2685578,
+      "name": "Tomatoes, whole, canned, solids and liquids, with salt added",
+      "kcal": 22.5,
+      "p": 0.9,
+      "c": 4.3,
+      "f": 0.2,
+      "micros": {
+        "mg": 10.8,
+        "zn": 0.12
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "tomatoes whole canned solids and liquids with salt added vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2747673",
+      "fdcId": 2747673,
+      "name": "Tuna, ahi or yellowfin, frozen, wild caught",
+      "kcal": 102,
+      "p": 24.7,
+      "c": 0,
+      "f": 0.4,
+      "micros": {
+        "mg": 35.5,
+        "zn": 0.35
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Finfish and Shellfish Products",
+      "searchText": "tuna ahi or yellowfin frozen wild caught finfish and shellfish products"
+    },
+    {
+      "id": "usda-746785",
+      "fdcId": 746785,
+      "name": "Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",
+      "kcal": 220,
+      "p": 27.1,
+      "c": 0,
+      "f": 11.6,
+      "micros": {
+        "mg": 29.1,
+        "zn": 3.77
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Poultry Products",
+      "searchText": "turkey ground 93 lean 7 fat pan broiled crumbles poultry products"
+    },
+    {
+      "id": "usda-2514747",
+      "fdcId": 2514747,
+      "name": "Turkey, ground, 93% lean/ 7% fat, raw",
+      "kcal": 153,
+      "p": 17.3,
+      "c": 0,
+      "f": 9.6,
+      "micros": {
+        "mg": 17.3,
+        "zn": 2.95
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Poultry Products",
+      "searchText": "turkey ground 93 lean 7 fat raw poultry products"
+    },
+    {
+      "id": "usda-2747674",
+      "fdcId": 2747674,
+      "name": "Turnips, raw",
+      "kcal": 34,
+      "p": 1,
+      "c": 7.3,
+      "f": 0.1,
+      "micros": {
+        "mg": 10.4,
+        "zn": 0.16
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Vegetables and Vegetable Products",
+      "searchText": "turnips raw vegetables and vegetable products"
+    },
+    {
+      "id": "usda-2747675",
+      "fdcId": 2747675,
+      "name": "Watermelon, seedless, flesh only, raw",
+      "kcal": 4,
+      "p": 0.9,
+      "c": 0,
+      "f": 0,
+      "micros": {
+        "mg": 11.4,
+        "zn": 0.1
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "watermelon seedless flesh only raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2747676",
+      "fdcId": 2747676,
+      "name": "Watermelon, seedless, rind only, raw",
+      "kcal": 19.4,
+      "p": 0.5,
+      "c": 4.2,
+      "f": 0.1,
+      "micros": {
+        "mg": 9.67,
+        "zn": 0.12
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Fruits and Fruit Juices",
+      "searchText": "watermelon seedless rind only raw fruits and fruit juices"
+    },
+    {
+      "id": "usda-2710821",
+      "fdcId": 2710821,
+      "name": "Wild rice, dry, raw",
+      "kcal": 369,
+      "p": 12.8,
+      "c": 75.7,
+      "f": 1.7,
+      "micros": {
+        "mg": 108,
+        "zn": 5.84
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Cereal Grains and Pasta",
+      "searchText": "wild rice dry raw cereal grains and pasta"
+    },
+    {
+      "id": "usda-330137",
+      "fdcId": 330137,
+      "name": "Yogurt, Greek, plain, nonfat",
+      "kcal": 61,
+      "p": 10.3,
+      "c": 3.6,
+      "f": 0.4,
+      "micros": {
+        "mg": 10.7,
+        "zn": 0.53
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "yogurt greek plain nonfat dairy and egg products"
+    },
+    {
+      "id": "usda-2259794",
+      "fdcId": 2259794,
+      "name": "Yogurt, Greek, plain, whole milk",
+      "kcal": 93.7,
+      "p": 8.8,
+      "c": 4.8,
+      "f": 4.4,
+      "micros": {
+        "mg": 10.7,
+        "zn": 0.47
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "yogurt greek plain whole milk dairy and egg products"
+    },
+    {
+      "id": "usda-330415",
+      "fdcId": 330415,
+      "name": "Yogurt, Greek, strawberry, nonfat",
+      "kcal": 83,
+      "p": 8.1,
+      "c": 12.2,
+      "f": 0.1,
+      "micros": {
+        "mg": 10.4,
+        "zn": 0.46
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "yogurt greek strawberry nonfat dairy and egg products"
+    },
+    {
+      "id": "usda-2647437",
+      "fdcId": 2647437,
+      "name": "Yogurt, plain, nonfat",
+      "kcal": 50,
+      "p": 4.2,
+      "c": 8.1,
+      "f": 0.1,
+      "micros": {
+        "mg": 15.2,
+        "zn": 0.6
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "yogurt plain nonfat dairy and egg products"
+    },
+    {
+      "id": "usda-2259793",
+      "fdcId": 2259793,
+      "name": "Yogurt, plain, whole milk",
+      "kcal": 78,
+      "p": 3.8,
+      "c": 5.6,
+      "f": 4.5,
+      "micros": {
+        "mg": 11.4,
+        "zn": 0.43
+      },
+      "tags": [
+        "usda",
+        "foundation"
+      ],
+      "source": "USDA Foundation",
+      "servingLabel": "100g",
+      "category": "Dairy and Egg Products",
+      "searchText": "yogurt plain whole milk dairy and egg products"
+    }
+  ]
+}

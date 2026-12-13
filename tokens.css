@@ -1,0 +1,106 @@
+/* Hallmark · macrostructure: Workbench Dashboard · tone: calm utilitarian · anchor hue: terracotta coral · genre: modern-minimal · design-system: design.md · designed-as-app */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V4 */
+
+/*
+ * Portable Studio-theme tokens for web tooling and design-system handoff.
+ * React Native does not load this file; src/logic/theme.js remains the runtime
+ * source of truth. Values below mirror its Studio COLORS and DESIGN values.
+ */
+:root {
+  /* Surfaces and rules */
+  --color-paper: #E9E3D5;
+  --color-paper-2: #F4EFE5;
+  --color-paper-3: #DED6C6;
+  --color-surface-raised: #FFF9EC;
+  --color-surface-light: #FFFFFF;
+  --color-rule: #CBBFAE;
+  --color-rule-2: #AA9B87;
+  --color-overlay: rgba(28, 24, 18, 0.44);
+
+  /* Text and actions */
+  --color-ink: #161611;
+  --color-ink-2: #4F4A40;
+  --color-muted: #625B50;
+  --color-neutral: #625B50;
+  --color-accent: #A8382A;
+  --color-accent-ink: #FFFFFF;
+  --color-accent-muted: #F1DCD6;
+  --color-secondary: #6F5A33;
+  --color-secondary-muted: #E9E0CC;
+  --color-focus: #A8382A;
+
+  /* Status and charts */
+  --color-success: #2F7A4A;
+  --color-success-muted: #D7E6D8;
+  --color-warning: #9B6C22;
+  --color-warning-muted: #EEE0C7;
+  --color-danger: #B24F47;
+  --color-danger-muted: #EDD8D4;
+  --color-chart-primary: #A8382A;
+  --color-chart-cardio: #6F5A33;
+  --color-chart-food: #9B6C22;
+
+  /* System typography: matches React Native's unbundled system font stack. */
+  --font-display: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-outlier: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --weight-body: 400;
+  --weight-label: 700;
+  --weight-display: 800;
+  --weight-metric: 900;
+  --tracking-body: 0;
+  --tracking-display: 0;
+
+  /* 4-point spacing scale and exact DESIGN aliases. */
+  --space-3xs: 4px;
+  --space-2xs: 8px;
+  --space-xs: 12px;
+  --space-sm: 16px;
+  --space-md: 20px;
+  --space-lg: 24px;
+  --space-xl: 28px;
+  --space-2xl: 32px;
+  --space-3xl: 40px;
+  --space-4xl: 48px;
+  --space-5xl: 64px;
+  --screen-padding: 20px;
+  --screen-padding-compact: 16px;
+  --screen-padding-wide: 28px;
+  --section-gap: 24px;
+  --list-gap: 10px;
+  --card-padding: 16px;
+  --card-padding-large: 20px;
+  --control-height: 48px;
+  --control-height-compact: 42px;
+
+  /* Rules, radii, width, elevation, and interaction. */
+  --rule-hair: 1px;
+  --rule-fine: 2px;
+  --radius-card: 8px;
+  --radius-button: 8px;
+  --radius-tab: 8px;
+  --radius-badge: 4px;
+  --radius-pill: 4px;
+  --radius-input: 14px;
+  --radius-tile: 16px;
+  --radius-hero: 22px;
+  --app-max-width: 720px;
+  --focus-ring-width: 2px;
+  --shadow-card: 0 10px 28px rgba(45, 35, 24, 0.13);
+  --shadow-tab: 0 -14px 34px rgba(45, 35, 24, 0.16);
+  --shadow-opacity-native: 0.12;
+  --shadow-radius-native: 16px;
+  --press-scale: 0.97;
+  --press-opacity: 0.86;
+  --disabled-opacity: 0.46;
+
+  /* Purposeful shared motion; reduced-motion consumers skip animation. */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 300ms;
+  --stagger-short: 60ms;
+  --stagger-long: 140ms;
+}

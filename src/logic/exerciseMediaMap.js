@@ -404,6 +404,290 @@ export const EXERCISE_MEDIA_MAP = {
   "neck-lateral-flexion": {
     "query": "Neck Lateral Flexion",
     "images": []
+  },
+  "chest-dumbbell-bench-press": {
+    "query": "Flat Dumbbell Bench Press",
+    "images": []
+  },
+  "chest-dumbbell-fly": {
+    "query": "Dumbbell Fly",
+    "images": []
+  },
+  "back-one-arm-dumbbell-row": {
+    "query": "One Arm Dumbbell Row",
+    "images": []
+  },
+  "shoulder-dumbbell-press": {
+    "query": "Dumbbell Shoulder Press",
+    "images": []
+  },
+  "arms-cable-curl": {
+    "query": "Cable Curl",
+    "images": []
+  },
+  "legs-leg-extension": {
+    "query": "Leg Extension",
+    "images": []
+  },
+  "legs-hack-squat": {
+    "query": "Hack Squat",
+    "images": []
+  },
+  "legs-goblet-squat": {
+    "query": "Goblet Squat",
+    "images": []
+  },
+  "legs-step-up": {
+    "query": "Dumbbell Step Up",
+    "images": []
+  },
+  "core-reverse-crunch": {
+    "query": "Reverse Crunch",
+    "images": []
+  },
+  "legs-abductor-machine": {
+    "query": "Hip Abduction Machine",
+    "images": []
+  },
+  "shoulder-machine-press": {
+    "query": "Machine Shoulder Press",
+    "images": []
+  },
+  "back-machine-row": {
+    "query": "Seated Machine Row",
+    "images": []
+  },
+  "legs-front-squat": {
+    "query": "Barbell Front Squat",
+    "images": []
+  },
+  "legs-sumo-deadlift": {
+    "query": "Sumo Deadlift",
+    "images": []
+  },
+  "back-dumbbell-pullover": {
+    "query": "Dumbbell Pullover",
+    "images": []
+  },
+  "arms-dumbbell-triceps-kickback": {
+    "query": "Dumbbell Triceps Kickback",
+    "images": []
+  },
+  "core-v-up": {
+    "query": "V-Up",
+    "images": []
+  },
+  "core-bird-dog": {
+    "query": "Bird Dog",
+    "images": []
+  },
+  "chest-dumbbell-squeeze-press": {
+    "query": "Dumbbell Squeeze Press",
+    "images": []
+  },
+  "back-renegade-row": {
+    "query": "Renegade Row",
+    "images": []
+  },
+  "shoulder-landmine-press": {
+    "query": "Half Kneeling Landmine Press",
+    "images": []
+  },
+  "arms-ez-bar-curl": {
+    "query": "EZ-Bar Curl",
+    "images": []
+  },
+  "legs-smith-machine-squat": {
+    "query": "Smith Machine Squat",
+    "images": []
+  },
+  "legs-lying-leg-curl": {
+    "query": "Lying Leg Curl",
+    "images": []
+  },
+  "legs-walking-lunge": {
+    "query": "Walking Lunge",
+    "images": []
+  },
+  "core-hollow-hold": {
+    "query": "Hollow Hold",
+    "images": []
+  },
+  "core-plank-shoulder-tap": {
+    "query": "Plank Shoulder Tap",
+    "images": []
+  },
+  "legs-single-leg-glute-bridge": {
+    "query": "Single-Leg Glute Bridge",
+    "images": []
+  },
+  "legs-single-leg-rdl": {
+    "query": "Single-Leg Dumbbell RDL",
+    "images": []
+  },
+  "legs-cable-abduction": {
+    "query": "Cable Hip Abduction",
+    "images": []
+  },
+  "legs-single-leg-calf-raise": {
+    "query": "Single-Leg Calf Raise",
+    "images": []
+  },
+  "back-superman": {
+    "query": "Superman Exercise",
+    "images": []
+  },
+  "back-good-morning": {
+    "query": "Barbell Good Morning",
+    "images": []
+  },
+  "shoulder-pike-pushup": {
+    "query": "Pike Push-Up",
+    "images": []
+  },
+  "chest-knee-pushup": {
+    "query": "Knee Push-Up",
+    "images": []
+  },
+  "chest-smith-machine-bench-press": {
+    "query": "Smith Machine Bench Press",
+    "images": []
+  },
+  "chest-incline-dumbbell-fly": {
+    "query": "Incline Dumbbell Fly",
+    "images": []
+  },
+  "chest-cable-press": {
+    "query": "Standing Cable Chest Press",
+    "images": []
+  },
+  "chest-wide-pushup": {
+    "query": "Wide Push-Up",
+    "images": []
+  },
+  "chest-deficit-pushup": {
+    "query": "Deficit Push-Up",
+    "images": []
+  },
+  "back-neutral-grip-pulldown": {
+    "query": "Neutral Grip Lat Pulldown",
+    "images": []
+  },
+  "back-meadows-row": {
+    "query": "Meadows Row",
+    "images": []
+  },
+  "back-barbell-seal-row": {
+    "query": "Barbell Seal Row",
+    "images": []
+  },
+  "back-underhand-barbell-row": {
+    "query": "Underhand Barbell Row",
+    "images": []
+  },
+  "back-assisted-pullup": {
+    "query": "Assisted Pull-Up Machine",
+    "images": []
+  },
+  "shoulder-cuban-rotation": {
+    "query": "Dumbbell Cuban Rotation",
+    "images": []
+  },
+  "shoulder-incline-dumbbell-y-raise": {
+    "query": "Incline Dumbbell Y Raise",
+    "images": []
+  },
+  "shoulder-push-press": {
+    "query": "Barbell Push Press",
+    "images": []
+  },
+  "shoulder-cable-front-raise": {
+    "query": "Cable Front Raise",
+    "images": []
+  },
+  "shoulder-prone-t-raise": {
+    "query": "Prone Dumbbell T Raise",
+    "images": []
+  },
+  "arms-spider-curl": {
+    "query": "Dumbbell Spider Curl",
+    "images": []
+  },
+  "arms-zottman-curl": {
+    "query": "Zottman Curl",
+    "images": []
+  },
+  "arms-drag-curl": {
+    "query": "Barbell Drag Curl",
+    "images": []
+  },
+  "arms-cable-triceps-kickback": {
+    "query": "Cable Triceps Kickback",
+    "images": []
+  },
+  "arms-lying-dumbbell-triceps-extension": {
+    "query": "Lying Dumbbell Triceps Extension",
+    "images": []
+  },
+  "legs-reverse-lunge": {
+    "query": "Reverse Lunge",
+    "images": []
+  },
+  "legs-wall-sit": {
+    "query": "Wall Sit",
+    "images": []
+  },
+  "legs-frog-pump": {
+    "query": "Frog Pump Exercise",
+    "images": []
+  },
+  "legs-dumbbell-split-squat": {
+    "query": "Dumbbell Split Squat",
+    "images": []
+  },
+  "legs-seated-leg-curl": {
+    "query": "Seated Leg Curl Machine",
+    "images": []
+  },
+  "core-toe-touch-crunch": {
+    "query": "Toe Touch Crunch",
+    "images": []
+  },
+  "core-flutter-kicks": {
+    "query": "Flutter Kicks Exercise",
+    "images": []
+  },
+  "core-heel-taps": {
+    "query": "Heel Taps Exercise",
+    "images": []
+  },
+  "core-sit-up": {
+    "query": "Sit-Up Exercise",
+    "images": []
+  },
+  "core-standing-cable-rotation": {
+    "query": "Standing Cable Rotation",
+    "images": []
+  },
+  "neck-chin-tuck": {
+    "query": "Chin Tuck Exercise",
+    "images": []
+  },
+  "neck-isometric-flexion": {
+    "query": "Isometric Neck Flexion",
+    "images": []
+  },
+  "neck-isometric-extension": {
+    "query": "Isometric Neck Extension",
+    "images": []
+  },
+  "neck-isometric-lateral-flexion": {
+    "query": "Isometric Neck Lateral Flexion",
+    "images": []
+  },
+  "neck-band-rotation": {
+    "query": "Band Neck Rotation",
+    "images": []
   }
 };
 

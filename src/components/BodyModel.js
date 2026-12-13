@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Platform, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-import { Defs, LinearGradient, Path, Stop } from 'react-native-svg';
+import { Platform, Pressable, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import Svg, { Defs, LinearGradient, Path, Stop } from 'react-native-svg';
 import { COLORS } from '../logic/theme';
 import {
   MUSCLE_ORDER,
@@ -9,9 +9,9 @@ import {
   SUBMUSCLE_TO_BODY_PARTS,
   SUBMUSCLE_TO_PARENT,
 } from '../logic/muscleMap';
+import { formatGermanText, formatMuscleLabel } from '../logic/displayLabels';
 import { bodyFront } from 'react-native-body-highlighter/dist/assets/bodyFront';
 import { bodyBack } from 'react-native-body-highlighter/dist/assets/bodyBack';
-import { SvgMaleWrapper } from 'react-native-body-highlighter/dist/components/SvgMaleWrapper';
 
 const ALL_SLUGS = [
   'abs', 'adductors', 'ankles', 'biceps', 'calves', 'chest', 'deltoids', 'feet',
@@ -21,8 +21,8 @@ const ALL_SLUGS = [
 
 const BODY_PART_LABELS = {
   chest: 'Brust',
-  'upper-back': 'Oberer Ruecken',
-  'lower-back': 'Unterer Ruecken',
+  'upper-back': 'Oberer Rücken',
+  'lower-back': 'Unterer Rücken',
   trapezius: 'Trapez',
   deltoids: 'Schulter',
   biceps: 'Bizeps',
@@ -30,7 +30,7 @@ const BODY_PART_LABELS = {
   forearm: 'Unterarm',
   quadriceps: 'Quadrizeps',
   hamstring: 'Hamstrings',
-  gluteal: 'Gesaess',
+  gluteal: 'Gesäß',
   adductors: 'Adduktoren',
   calves: 'Waden',
   tibialis: 'Schienbeinmuskel',
@@ -39,11 +39,46 @@ const BODY_PART_LABELS = {
   neck: 'Nacken',
 };
 
-const HEAT_START = '#2A0B0B';
-const HEAT_MID = '#9E1F14';
-const HEAT_END = '#FF5A36';
-const HOVER_FILL = '#1A3642';
+const HEAT_START = '#145346';
+const HEAT_MID = '#26B698';
+const HEAT_END = '#B9F45C';
+const HOVER_FILL = '#204D5B';
 const HOVER_STROKE = '#6CE3FF';
+
+const BODY_SIDE_OPTIONS = [
+  {
+    id: 'front',
+    label: 'Vorne',
+    accessibilityLabel: 'Vorderseite des Körpermodells anzeigen',
+  },
+  {
+    id: 'back',
+    label: 'Hinten',
+    accessibilityLabel: 'Rückseite des Körpermodells anzeigen',
+  },
+];
+
+const BODY_HIT_ZONES = {
+  front: [
+    { muscle: 'Brust', left: 42, top: 24, width: 16, height: 14 },
+    { muscle: 'Schulter', left: 34, top: 24, width: 10, height: 12 },
+    { muscle: 'Schulter', left: 56, top: 24, width: 10, height: 12 },
+    { muscle: 'Arme', left: 30, top: 35, width: 11, height: 23 },
+    { muscle: 'Arme', left: 59, top: 35, width: 11, height: 23 },
+    { muscle: 'Core', left: 42, top: 38, width: 16, height: 20 },
+    { muscle: 'Beine', left: 37, top: 60, width: 26, height: 30 },
+    { muscle: 'Nacken', left: 45, top: 17, width: 10, height: 8 },
+  ],
+  back: [
+    { muscle: 'Ruecken', left: 39, top: 24, width: 22, height: 25 },
+    { muscle: 'Schulter', left: 34, top: 24, width: 32, height: 12 },
+    { muscle: 'Arme', left: 29, top: 35, width: 12, height: 24 },
+    { muscle: 'Arme', left: 59, top: 35, width: 12, height: 24 },
+    { muscle: 'Beine', left: 37, top: 60, width: 26, height: 30 },
+    { muscle: 'Core', left: 42, top: 42, width: 16, height: 14 },
+    { muscle: 'Nacken', left: 44, top: 17, width: 12, height: 8 },
+  ],
+};
 
 const FRONT_SLUGS = new Set(bodyFront.map((part) => part.slug));
 const BACK_SLUGS = new Set(bodyBack.map((part) => part.slug));
@@ -51,6 +86,15 @@ const BACK_SLUGS = new Set(bodyBack.map((part) => part.slug));
 const normalizePart = (part) => (typeof part === 'string' ? { slug: part } : part);
 const makePartKey = (slug, side) => `${slug}:${side || 'both'}`;
 const clamp01 = (value) => Math.max(0, Math.min(1, value));
+
+const SvgBodyWrapper = ({ children, scale, side }) => {
+  const viewBox = side === 'front' ? '0 0 724 1448' : '724 0 724 1448';
+  return (
+    <Svg viewBox={viewBox} height={400 * scale} width={200 * scale}>
+      {children}
+    </Svg>
+  );
+};
 
 const hexToRgb = (hex) => {
   const safeHex = hex.replace('#', '');
@@ -124,6 +168,19 @@ const buildGradientStops = (slug, breakdown, overallIntensity, side) => {
   ];
 };
 
+const getSelectableButtonStateProps = (active) => (
+  Platform.OS === 'web'
+    ? { 'aria-pressed': active }
+    : { accessibilityState: { selected: active } }
+);
+
+const getPrimaryPartKeyForMuscle = (muscle, side) => {
+  const parts = (MUSCLE_TO_BODY_PARTS[muscle] || []).map(normalizePart);
+  const sidePart = parts.find((part) => !part.side || part.side === side);
+  const part = sidePart || parts[0];
+  return part ? makePartKey(part.slug, part.side) : null;
+};
+
 const renderBodyPartPaths = ({
   bodyPart,
   renderSide,
@@ -134,22 +191,46 @@ const renderBodyPartPaths = ({
   onSelect,
   onHoverStart,
   onHoverEnd,
+  interactive = true,
 }) => {
   const pathList = bodyPart.path?.[renderSide] || [];
-  return pathList.map((pathValue) => (
-    <Path
-      key={`${bodyPart.slug}-${renderSide}-${pathValue.slice(0, 18)}`}
-      d={pathValue}
-      fill={fill}
-      fillOpacity={fillOpacity}
-      stroke={stroke}
-      strokeWidth={strokeWidth}
-      onPress={onSelect}
-      onPressIn={onHoverStart}
-      onPressOut={onHoverEnd}
-      {...(Platform.OS === 'web' ? { onMouseEnter: onHoverStart, onMouseLeave: onHoverEnd } : {})}
-    />
-  ));
+  const interactionProps = interactive
+    ? Platform.OS === 'web'
+      ? {
+        onMouseEnter: onHoverStart,
+        onMouseLeave: onHoverEnd,
+      }
+      : {
+        onPress: onSelect,
+        onPressIn: onHoverStart,
+        onPressOut: onHoverEnd,
+      }
+    : {};
+
+  return pathList.flatMap((pathValue) => {
+    const keyBase = `${bodyPart.slug}-${renderSide}-${pathValue.slice(0, 18)}`;
+    return [
+      <Path
+        key={`${keyBase}-shape`}
+        d={pathValue}
+        fill={fill}
+        fillOpacity={fillOpacity}
+        stroke={stroke}
+        strokeWidth={strokeWidth}
+        pointerEvents={interactive ? 'auto' : 'none'}
+        {...interactionProps}
+      />,
+      <Path
+        key={`${keyBase}-hit`}
+        d={pathValue}
+        fill="transparent"
+        stroke="transparent"
+        strokeWidth={18}
+        pointerEvents={interactive ? 'auto' : 'none'}
+        {...interactionProps}
+      />,
+    ];
+  });
 };
 
 const BodyModel = ({
@@ -164,6 +245,7 @@ const BodyModel = ({
 }) => {
   const [side, setSide] = useState('front');
   const [hoveredPartKey, setHoveredPartKey] = useState(null);
+  const [touchInfo, setTouchInfo] = useState(null);
 
   const selected = useMemo(() => {
     if (Array.isArray(selectedMuscles)) return selectedMuscles;
@@ -282,6 +364,7 @@ const BodyModel = ({
   }, [currentBodyParts, partHeatmap, side]);
 
   const hoveredInfo = useMemo(() => {
+    if (touchInfo) return touchInfo;
     if (!hoveredPartKey) return null;
     const breakdown =
       partHeatmap.breakdownByKey[hoveredPartKey] ||
@@ -290,7 +373,7 @@ const BodyModel = ({
     const topBreakdown = breakdown.slice().sort((a, b) => b.intensity - a.intensity)[0];
     if (topBreakdown) {
       return {
-        label: SUBMUSCLE_ID_TO_LABEL[topBreakdown.subMuscleId] || BODY_PART_LABELS[hoveredPartKey.split(':')[0]],
+        label: formatGermanText(SUBMUSCLE_ID_TO_LABEL[topBreakdown.subMuscleId] || BODY_PART_LABELS[hoveredPartKey.split(':')[0]]),
         intensity: topBreakdown.intensity,
       };
     }
@@ -298,13 +381,13 @@ const BodyModel = ({
     const slug = hoveredPartKey.split(':')[0];
     const parentMuscle = slugToMuscle[slug];
     return {
-      label: BODY_PART_LABELS[slug] || parentMuscle || slug,
+      label: formatGermanText(BODY_PART_LABELS[slug] || parentMuscle || slug),
       intensity: null,
     };
-  }, [hoveredPartKey, partHeatmap, slugToMuscle]);
+  }, [hoveredPartKey, partHeatmap, slugToMuscle, touchInfo]);
 
   const renderBody = () => (
-    <SvgMaleWrapper side={side} scale={1.65} border="none">
+    <SvgBodyWrapper side={side} scale={1.65}>
       <Defs>
         {gradients.map((gradient) => (
           <LinearGradient key={gradient.id} id={gradient.id} x1="0%" y1="0%" x2="0%" y2="100%">
@@ -331,24 +414,25 @@ const BodyModel = ({
           const hasHeat = typeof heatIntensity === 'number' && heatIntensity > 0;
           const parentMuscle = slugToMuscle[bodyPart.slug];
           const baseFill = '#171717';
+          const canInteractWithShape = Platform.OS === 'web' || Boolean(onSelectMuscle);
           const useRecoveryFill = !subMuscleHeatmap;
           const loadLevel = useRecoveryFill && parentMuscle ? intensityToLevel(muscleIntensity[parentMuscle] || 0) : 0;
           const recoveryFill =
-            loadLevel === 3 ? '#00A6C6' :
-            loadLevel === 2 ? '#0D3850' :
-            loadLevel === 1 ? '#10242F' :
+            loadLevel === 3 ? '#32D8FF' :
+            loadLevel === 2 ? '#176D8E' :
+            loadLevel === 1 ? '#174157' :
             baseFill;
 
           let fill = recoveryFill;
           let fillOpacity = 1;
-          let stroke = '#252525';
-          let strokeWidth = 0.5;
+          let stroke = '#383838';
+          let strokeWidth = 0.8;
 
           if (hasHeat) {
             fill = `url(#heat-${side}-${bodyPart.slug})`;
-            fillOpacity = 0.32 + (heatIntensity * 0.68);
-            stroke = heatIntensity > 0.7 ? '#FFC7A5' : '#6B1E1B';
-            strokeWidth = 0.7 + (heatIntensity * 0.7);
+            fillOpacity = 0.5 + (heatIntensity * 0.5);
+            stroke = heatIntensity > 0.7 ? '#F6FFB8' : '#2EBAA0';
+            strokeWidth = 1 + (heatIntensity * 0.9);
           }
 
           if (isSelected) {
@@ -383,6 +467,7 @@ const BodyModel = ({
             onSelect: handleSelect,
             onHoverStart: handleHoverStart,
             onHoverEnd: handleHoverEnd,
+            interactive: canInteractWithShape,
           });
         };
 
@@ -392,28 +477,85 @@ const BodyModel = ({
           ...createPaths('right'),
         ];
       })}
-    </SvgMaleWrapper>
+    </SvgBodyWrapper>
   );
+
+  const renderHitZones = () => {
+    if (!onSelectMuscle) return null;
+    return (
+      <View pointerEvents="box-none" style={styles.hitZoneLayer}>
+        {(BODY_HIT_ZONES[side] || []).map((zone, index) => {
+          const active = selected.includes(zone.muscle) || selectedSubParents.has(zone.muscle);
+          const hoverKey = getPrimaryPartKeyForMuscle(zone.muscle, side);
+          const showZoneLabel = () => {
+            if (hoverKey) setHoveredPartKey(hoverKey);
+            setTouchInfo({
+              label: formatMuscleLabel(zone.muscle),
+              intensity: typeof muscleIntensity[zone.muscle] === 'number' ? muscleIntensity[zone.muscle] : null,
+            });
+          };
+          const clearZoneLabel = () => {
+            if (hoverKey) setHoveredPartKey((current) => (current === hoverKey ? null : current));
+            setTouchInfo(null);
+          };
+          return (
+            <Pressable
+              key={`${side}-${zone.muscle}-${index}`}
+              accessibilityRole="button"
+              accessibilityLabel={`${formatMuscleLabel(zone.muscle)} am Körpermodell auswählen`}
+              {...getSelectableButtonStateProps(active)}
+              hitSlop={{ top: 4, right: 4, bottom: 4, left: 4 }}
+              onPress={() => onSelectMuscle(zone.muscle)}
+              onPressIn={showZoneLabel}
+              onLongPress={showZoneLabel}
+              onPressOut={clearZoneLabel}
+              style={[
+                styles.hitZone,
+                {
+                  left: `${zone.left}%`,
+                  top: `${zone.top}%`,
+                  width: `${zone.width}%`,
+                  height: `${zone.height}%`,
+                },
+              ]}
+            />
+          );
+        })}
+      </View>
+    );
+  };
 
   return (
     <View style={styles.wrapper}>
       <View style={styles.topRow}>
-        <TouchableOpacity
-          style={[styles.switchButton, side === 'front' && styles.switchButtonActive]}
-          onPress={() => setSide('front')}
-        >
-          <Text style={[styles.switchLabel, side === 'front' && styles.switchLabelActive]}>Front</Text>
-        </TouchableOpacity>
-        <TouchableOpacity
-          style={[styles.switchButton, side === 'back' && styles.switchButtonActive]}
-          onPress={() => setSide('back')}
-        >
-          <Text style={[styles.switchLabel, side === 'back' && styles.switchLabelActive]}>Back</Text>
-        </TouchableOpacity>
+        {BODY_SIDE_OPTIONS.map((option) => {
+          const active = side === option.id;
+          return (
+            <TouchableOpacity
+              key={option.id}
+              style={[styles.switchButton, active && styles.switchButtonActive]}
+              onPress={() => setSide(option.id)}
+              activeOpacity={0.85}
+              accessibilityRole="tab"
+              accessibilityLabel={option.accessibilityLabel}
+              accessibilityState={{ selected: active }}
+              aria-selected={active}
+              hitSlop={{ top: 4, right: 6, bottom: 4, left: 6 }}
+            >
+              <Text style={[styles.switchLabel, active && styles.switchLabelActive]}>{option.label}</Text>
+            </TouchableOpacity>
+          );
+        })}
       </View>
 
       {showHoverBadge && hoveredInfo && (
-        <View style={styles.hoverBadge}>
+        <View
+          style={styles.hoverBadge}
+          accessible
+          accessibilityLiveRegion="polite"
+          accessibilityLabel={`Körpermodell-Auswahl: ${hoveredInfo.label}${typeof hoveredInfo.intensity === 'number' ? `, ${Math.round(hoveredInfo.intensity * 100)} Prozent Belastung` : ''}`}
+          testID="body-model-hover-badge"
+        >
           <Text style={styles.hoverLabel}>{hoveredInfo.label}</Text>
           {typeof hoveredInfo.intensity === 'number' && (
             <Text style={styles.hoverValue}>{Math.round(hoveredInfo.intensity * 100)}%</Text>
@@ -421,19 +563,29 @@ const BodyModel = ({
         </View>
       )}
 
-      <View style={styles.bodyFrame}>{renderBody()}</View>
+      <View style={styles.bodyFrame} testID="body-model-frame">
+        {renderBody()}
+        {renderHitZones()}
+      </View>
 
       {showLegend && (
         <View style={styles.legend}>
           {MUSCLE_ORDER.map((muscle) => {
             const active = selected.includes(muscle) || selectedSubParents.has(muscle);
+            const legendStateProps = onSelectMuscle ? getSelectableButtonStateProps(active) : {};
             return (
               <TouchableOpacity
                 key={muscle}
                 style={[styles.legendChip, active && styles.legendChipActive]}
                 onPress={() => onSelectMuscle && onSelectMuscle(muscle)}
+                disabled={!onSelectMuscle}
+                activeOpacity={onSelectMuscle ? 0.85 : 1}
+                accessibilityRole={onSelectMuscle ? 'button' : undefined}
+                accessibilityLabel={onSelectMuscle ? `${formatMuscleLabel(muscle)} über Legende auswählen` : undefined}
+                {...legendStateProps}
+                hitSlop={onSelectMuscle ? { top: 4, right: 6, bottom: 4, left: 6 } : undefined}
               >
-                <View style={[styles.legendDot, { backgroundColor: active ? COLORS.primary : '#00A6C6' }]} />
+                <View style={[styles.legendDot, { backgroundColor: active ? COLORS.primary : COLORS.secondary }]} />
                 <Text style={[styles.legendText, active && styles.legendTextActive]}>{muscle}</Text>
               </TouchableOpacity>
             );
@@ -451,17 +603,19 @@ const styles = StyleSheet.create({
   topRow: {
     flexDirection: 'row',
     alignSelf: 'center',
-    backgroundColor: '#0F0F0F',
+    backgroundColor: COLORS.surfaceAlt,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: '#292929',
+    borderColor: COLORS.border,
     padding: 4,
     marginBottom: 10,
   },
   switchButton: {
+    minHeight: 40,
     paddingVertical: 8,
     paddingHorizontal: 18,
     borderRadius: 8,
+    justifyContent: 'center',
   },
   switchButtonActive: {
     backgroundColor: COLORS.primary,
@@ -470,7 +624,7 @@ const styles = StyleSheet.create({
     color: COLORS.textSec,
     fontSize: 12,
     fontWeight: '700',
-    letterSpacing: 0.4,
+    letterSpacing: 0,
   },
   switchLabelActive: {
     color: COLORS.bg,
@@ -480,7 +634,6 @@ const styles = StyleSheet.create({
     top: 54,
     alignSelf: 'center',
     zIndex: 2,
-    pointerEvents: 'none',
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: COLORS.surfaceRaised,
@@ -503,15 +656,23 @@ const styles = StyleSheet.create({
     marginLeft: 8,
   },
   bodyFrame: {
+    position: 'relative',
     minHeight: 460,
     borderRadius: 22,
     borderWidth: 1,
-    borderColor: '#242424',
-    backgroundColor: '#090909',
+    borderColor: COLORS.border,
+    backgroundColor: COLORS.surfaceAlt,
     alignItems: 'center',
     justifyContent: 'center',
     paddingTop: 6,
     overflow: 'hidden',
+  },
+  hitZoneLayer: {
+    ...StyleSheet.absoluteFillObject,
+  },
+  hitZone: {
+    position: 'absolute',
+    backgroundColor: 'transparent',
   },
   legend: {
     marginTop: 14,
@@ -522,9 +683,9 @@ const styles = StyleSheet.create({
   legendChip: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#111111',
+    backgroundColor: COLORS.surfaceRaised,
     borderWidth: 1,
-    borderColor: '#292929',
+    borderColor: COLORS.border,
     borderRadius: 16,
     paddingVertical: 7,
     paddingHorizontal: 11,
@@ -532,7 +693,7 @@ const styles = StyleSheet.create({
   },
   legendChipActive: {
     borderColor: COLORS.primary,
-    backgroundColor: '#1B1F00',
+    backgroundColor: COLORS.primaryMuted,
   },
   legendDot: {
     width: 8,

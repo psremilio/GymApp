@@ -6,27 +6,7 @@ $ErrorActionPreference = "Stop"
 $projectRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
 $serverScript = Join-Path $projectRoot "start-web-windows-server.ps1"
 $windowTitle = "Gym App Server ($Port)"
-
-if ($projectRoot -notmatch '^\\\\wsl\.localhost\\(?<distro>[^\\]+)\\') {
-  throw "Konnte die WSL-Distribution nicht aus '$projectRoot' ableiten."
-}
-
-$distro = $Matches.distro
-
-function Get-WslUrl {
-  param([int]$TargetPort)
-  try {
-    $ip = (wsl.exe -d $distro -e bash -lc "hostname -I | cut -d' ' -f1").Trim()
-    if (-not [string]::IsNullOrWhiteSpace($ip)) {
-      return "http://${ip}:$TargetPort"
-    }
-  } catch {
-  }
-  return $null
-}
-
-$preferredUrl = Get-WslUrl -TargetPort $Port
-$fallbackUrl = "http://localhost:$Port"
+$url = "http://localhost:$Port"
 
 function Test-PortReady {
   param([string]$TargetUrl)
@@ -41,30 +21,27 @@ function Test-PortReady {
   }
 }
 
-if ((Test-PortReady -TargetUrl $preferredUrl) -or (Test-PortReady -TargetUrl $fallbackUrl)) {
-  $readyUrl = if (Test-PortReady -TargetUrl $preferredUrl) { $preferredUrl } else { $fallbackUrl }
-  Start-Process $readyUrl
-  Write-Host "Gym App laeuft bereits auf $readyUrl"
+if (Test-PortReady -TargetUrl $url) {
+  Start-Process $url
+  Write-Host "Gym App laeuft bereits auf $url"
   exit 0
 }
 
-Start-Process powershell -ArgumentList @(
+Start-Process powershell.exe -ArgumentList @(
   "-NoExit",
   "-NoProfile",
   "-ExecutionPolicy", "Bypass",
   "-File", $serverScript,
   "-Port", $Port
-) -WindowStyle Normal
+) -WindowStyle Normal -WorkingDirectory $projectRoot
 
 for ($attempt = 0; $attempt -lt 60; $attempt++) {
   Start-Sleep -Seconds 1
-  $preferredUrl = Get-WslUrl -TargetPort $Port
-  if ((Test-PortReady -TargetUrl $preferredUrl) -or (Test-PortReady -TargetUrl $fallbackUrl)) {
-    $readyUrl = if (Test-PortReady -TargetUrl $preferredUrl) { $preferredUrl } else { $fallbackUrl }
-    Start-Process $readyUrl
-    Write-Host "Gym App gestartet: $readyUrl"
+  if (Test-PortReady -TargetUrl $url) {
+    Start-Process $url
+    Write-Host "Gym App gestartet: $url"
     exit 0
   }
 }
 
-Write-Error "Der Webserver wurde gestartet, hat aber innerhalb von 60 Sekunden weder auf $preferredUrl noch auf $fallbackUrl geantwortet."
+Write-Error "Der Webserver wurde gestartet, hat aber innerhalb von 60 Sekunden nicht auf $url geantwortet."

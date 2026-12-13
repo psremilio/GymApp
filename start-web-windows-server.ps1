@@ -5,12 +5,10 @@ param(
 $ErrorActionPreference = "Stop"
 $Host.UI.RawUI.WindowTitle = "Gym App Server ($Port)"
 $projectRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
+Set-Location $projectRoot
 
-if ($projectRoot -notmatch '^\\\\wsl\.localhost\\(?<distro>[^\\]+)\\(?<linuxPath>.+)$') {
-  throw "Konnte den WSL-Projektpfad nicht aus '$projectRoot' ableiten."
+if (-not (Test-Path (Join-Path $projectRoot "package.json"))) {
+  throw "package.json wurde nicht in '$projectRoot' gefunden."
 }
 
-$distro = $Matches.distro
-$linuxPath = "/" + (($Matches.linuxPath -replace '\\', '/').TrimStart('/'))
-
-wsl.exe -d $distro -e bash -lc "cd '$linuxPath' && npx expo start --web --port $Port --clear"
+npx expo start --web --port $Port --clear

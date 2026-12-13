@@ -1,0 +1,7254 @@
+{
+  "styleId": "gymapp-clean-instructional-2026-05",
+  "status": "batch-in-progress",
+  "notes": [
+    "Only real generated image files should be referenced here.",
+    "No generic SVG placeholders.",
+    "Use 2 frames for simple machine/isolation movements and 3 frames for complex free-weight/bodyweight movements."
+  ],
+  "style": {
+    "medium": "clean semi-realistic instructional fitness illustration",
+    "background": "ruhiger hellblau-grauer Studiohintergrund wie ein klares Uebungsreferenzbild",
+    "subject": "same athletic adult model, neutral clothing, no branding",
+    "camera": "stable side or slight three-quarter view per exercise",
+    "muscleHighlight": "subtle teal/lime highlight on primary target muscles",
+    "avoid": "text, labels, logos, watermarks, exaggerated anatomy, confusing extra equipment"
+  },
+  "prioritySets": [
+    {
+      "exerciseId": "chest-bench",
+      "name": "Bankdruecken (LH)",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 1
+    },
+    {
+      "exerciseId": "legs-squat",
+      "name": "Kniebeugen",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 2
+    },
+    {
+      "exerciseId": "back-deadlift",
+      "name": "Kreuzheben",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 3
+    },
+    {
+      "exerciseId": "back-pullups",
+      "name": "Pull-Ups",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 4
+    },
+    {
+      "exerciseId": "legs-press",
+      "name": "Beinpresse",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 5
+    },
+    {
+      "exerciseId": "chest-pushups",
+      "name": "Liegestuetze",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 6
+    },
+    {
+      "exerciseId": "back-row-seated",
+      "name": "Sitzendes Kabelrudern",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 7
+    },
+    {
+      "exerciseId": "shoulder-lateral-raise",
+      "name": "Seitheben",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 8
+    },
+    {
+      "exerciseId": "arms-barbell-curl",
+      "name": "Langhantel Curls",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 9
+    },
+    {
+      "exerciseId": "core-plank",
+      "name": "Plank",
+      "frames": [
+        "hold"
+      ],
+      "priority": 10
+    },
+    {
+      "exerciseId": "core-ab-wheel",
+      "name": "Ab Wheel Rollout",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 11
+    },
+    {
+      "exerciseId": "legs-rdl",
+      "name": "Romanian Deadlift",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 12
+    },
+    {
+      "exerciseId": "legs-lunge",
+      "name": "Ausfallschritte",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 13
+    },
+    {
+      "exerciseId": "legs-hip-thrust",
+      "name": "Hip Thrust",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 14
+    },
+    {
+      "exerciseId": "chest-incline-dumbbell",
+      "name": "Schraegbank (KH)",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 15
+    },
+    {
+      "exerciseId": "chest-dips",
+      "name": "Dips",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 16
+    },
+    {
+      "exerciseId": "chest-cable-fly",
+      "name": "Cable Flys",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 17
+    },
+    {
+      "exerciseId": "back-lat-pulldown",
+      "name": "Latzug",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 18
+    },
+    {
+      "exerciseId": "back-row-barbell",
+      "name": "Langhantel-Rudern",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 19
+    },
+    {
+      "exerciseId": "shoulder-military-press",
+      "name": "Military Press",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 20
+    },
+    {
+      "exerciseId": "shoulder-face-pull",
+      "name": "Face Pulls",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 21
+    },
+    {
+      "exerciseId": "arms-hammer-curl",
+      "name": "Hammer Curls",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 22
+    },
+    {
+      "exerciseId": "core-leg-raise",
+      "name": "Hanging Leg Raises",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 23
+    },
+    {
+      "exerciseId": "arms-pushdown",
+      "name": "Trizepsdruecken",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 24
+    },
+    {
+      "exerciseId": "arms-skull-crusher",
+      "name": "Skull Crusher",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 25
+    },
+    {
+      "exerciseId": "core-cable-crunch",
+      "name": "Cable Crunch",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 26
+    },
+    {
+      "exerciseId": "core-ab-wheel",
+      "name": "Ab Wheel Rollout",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 27
+    },
+    {
+      "exerciseId": "legs-curl",
+      "name": "Beinbeuger",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 28
+    },
+    {
+      "exerciseId": "legs-calf-raise",
+      "name": "Wadenheben",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 29
+    },
+    {
+      "exerciseId": "chest-machine-press",
+      "name": "Maschinen-Bankdruecken",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 30
+    },
+    {
+      "exerciseId": "chest-pec-deck",
+      "name": "Pec Deck",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 31
+    },
+    {
+      "exerciseId": "back-chest-supported-row",
+      "name": "Chest Supported Row",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 32
+    },
+    {
+      "exerciseId": "back-straight-arm",
+      "name": "Straight-Arm Pulldown",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 33
+    },
+    {
+      "exerciseId": "shoulder-reverse-fly",
+      "name": "Reverse Flys",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 34
+    },
+    {
+      "exerciseId": "shoulder-arnold-press",
+      "name": "Arnold Press",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 35
+    },
+    {
+      "exerciseId": "chest-incline-press",
+      "name": "Incline Chest Press",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 36
+    },
+    {
+      "exerciseId": "chest-decline-press",
+      "name": "Decline Press",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 37
+    },
+    {
+      "exerciseId": "chest-low-cable-fly",
+      "name": "Low Cable Fly",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 38
+    },
+    {
+      "exerciseId": "chest-incline-barbell",
+      "name": "Incline Bench Press",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 39
+    },
+    {
+      "exerciseId": "chest-decline-pushup",
+      "name": "Decline Push-Up",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 40
+    },
+    {
+      "exerciseId": "back-tbar-row",
+      "name": "T-Bar Row",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 41
+    },
+    {
+      "exerciseId": "back-rack-pull",
+      "name": "Rack Pull",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 42
+    },
+    {
+      "exerciseId": "back-back-extension",
+      "name": "Back Extension",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 43
+    },
+    {
+      "exerciseId": "back-shrugs",
+      "name": "Shrugs",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 44
+    },
+    {
+      "exerciseId": "back-single-arm-lat-pulldown",
+      "name": "Single-Arm Lat Pulldown",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 45
+    },
+    {
+      "exerciseId": "back-barbell-shrug",
+      "name": "Barbell Shrug",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 46
+    },
+    {
+      "exerciseId": "back-cable-shrug",
+      "name": "Cable Shrug",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 47
+    },
+    {
+      "exerciseId": "shoulder-upright-row",
+      "name": "Upright Row",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 48
+    },
+    {
+      "exerciseId": "shoulder-front-raise",
+      "name": "Frontheben",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 49
+    },
+    {
+      "exerciseId": "shoulder-handstand-pushup",
+      "name": "Handstand Push-Up",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 50
+    },
+    {
+      "exerciseId": "shoulder-cable-lateral-raise",
+      "name": "Cable Lateral Raise",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 51
+    },
+    {
+      "exerciseId": "shoulder-machine-rear-delt",
+      "name": "Rear Delt Fly Machine",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 52
+    },
+    {
+      "exerciseId": "shoulder-machine-lateral-raise",
+      "name": "Lateral Raise Machine",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 53
+    },
+    {
+      "exerciseId": "legs-standing-calf-raise",
+      "name": "Standing Calf Raise",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 54
+    },
+    {
+      "exerciseId": "arms-diamond-pushup",
+      "name": "Diamant-Liegestuetze",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 55
+    },
+    {
+      "exerciseId": "arms-bench-dips",
+      "name": "Bench Dips",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 56
+    },
+    {
+      "exerciseId": "arms-close-grip-bench",
+      "name": "Enges Bankdruecken",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 57
+    },
+    {
+      "exerciseId": "core-russian-twist",
+      "name": "Russian Twists",
+      "frames": [
+        "left",
+        "middle",
+        "right"
+      ],
+      "priority": 58
+    },
+    {
+      "exerciseId": "core-side-plank",
+      "name": "Side Plank",
+      "frames": [
+        "setup",
+        "hold"
+      ],
+      "priority": 59
+    },
+    {
+      "exerciseId": "core-pallof-press",
+      "name": "Pallof Press",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 60
+    },
+    {
+      "exerciseId": "legs-glute-bridge",
+      "name": "Glute Bridge",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 61
+    },
+    {
+      "exerciseId": "legs-seated-calf-raise",
+      "name": "Seated Calf Raise",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 62
+    },
+    {
+      "exerciseId": "legs-tibialis-raise",
+      "name": "Tibialis Raise",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 63
+    },
+    {
+      "exerciseId": "arms-preacher-curl",
+      "name": "Preacher Curls",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 64
+    },
+    {
+      "exerciseId": "arms-overhead-triceps",
+      "name": "Overhead Triceps Extension",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 65
+    },
+    {
+      "exerciseId": "arms-reverse-curl",
+      "name": "Reverse Curls",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 66
+    },
+    {
+      "exerciseId": "arms-incline-curl",
+      "name": "Incline Dumbbell Curl",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 67
+    },
+    {
+      "exerciseId": "arms-concentration-curl",
+      "name": "Concentration Curl",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 68
+    },
+    {
+      "exerciseId": "arms-cross-body-hammer",
+      "name": "Cross Body Hammer Curl",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 69
+    },
+    {
+      "exerciseId": "arms-reverse-grip-pushdown",
+      "name": "Reverse Grip Pushdown",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 70
+    },
+    {
+      "exerciseId": "arms-rope-hammer-curl",
+      "name": "Rope Hammer Curl",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 71
+    },
+    {
+      "exerciseId": "arms-farmers-carry",
+      "name": "Farmer Carry",
+      "frames": [
+        "stand",
+        "walk"
+      ],
+      "priority": 72
+    },
+    {
+      "exerciseId": "core-wood-chop",
+      "name": "Cable Wood Chop",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 73
+    },
+    {
+      "exerciseId": "legs-cable-kickback",
+      "name": "Cable Kickback",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 74
+    },
+    {
+      "exerciseId": "legs-cossack-squat",
+      "name": "Cossack Squat",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 75
+    },
+    {
+      "exerciseId": "legs-cable-adduction",
+      "name": "Cable Adduction",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 76
+    },
+    {
+      "exerciseId": "legs-banded-tibialis-raise",
+      "name": "Banded Tibialis Raise",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 77
+    },
+    {
+      "exerciseId": "legs-toe-raise-walk",
+      "name": "Toe Raise Walk",
+      "frames": [
+        "stand",
+        "step"
+      ],
+      "priority": 78
+    },
+    {
+      "exerciseId": "legs-adductor-machine",
+      "name": "Adduktoren-Maschine",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 79
+    },
+    {
+      "exerciseId": "legs-bulgarian-split-squat",
+      "name": "Bulgarian Split Squat",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 80
+    },
+    {
+      "exerciseId": "legs-pistol-squat",
+      "name": "Pistol Squats",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 81
+    },
+    {
+      "exerciseId": "legs-nordic-curl",
+      "name": "Nordic Curl",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "priority": 82
+    },
+    {
+      "exerciseId": "core-machine-crunch",
+      "name": "Crunch Maschine",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 83
+    },
+    {
+      "exerciseId": "core-mountain-climbers",
+      "name": "Mountain Climbers",
+      "frames": [
+        "start",
+        "left",
+        "right"
+      ],
+      "priority": 84
+    },
+    {
+      "exerciseId": "core-bicycle-crunch",
+      "name": "Bicycle Crunches",
+      "frames": [
+        "left",
+        "middle",
+        "right"
+      ],
+      "priority": 85
+    },
+    {
+      "exerciseId": "neck-flexion",
+      "name": "Neck Flexion (Band)",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 86
+    },
+    {
+      "exerciseId": "neck-extension",
+      "name": "Neck Extension (Band)",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 87
+    },
+    {
+      "exerciseId": "neck-lateral-flexion",
+      "name": "Neck Lateral Flexion (Band)",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 88
+    },
+    {
+      "exerciseId": "arms-wrist-curl",
+      "name": "Wrist Curl",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 89
+    },
+    {
+      "exerciseId": "arms-chin-up",
+      "name": "Chin-Up",
+      "frames": [
+        "hang",
+        "middle",
+        "top"
+      ],
+      "priority": 90
+    },
+    {
+      "exerciseId": "arms-bayesian-curl",
+      "name": "Bayesian Curl",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 91
+    },
+    {
+      "exerciseId": "arms-cable-overhead-triceps",
+      "name": "Cable Overhead Triceps Extension",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 92
+    },
+    {
+      "exerciseId": "arms-single-arm-reverse-pushdown",
+      "name": "Single-Arm Reverse Pushdown",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "priority": 93
+    }
+  ],
+  "generatedSets": [
+    {
+      "exerciseId": "chest-bench",
+      "name": "Bankdruecken (LH)",
+      "type": "strip",
+      "file": "generated/chest-bench-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-squat",
+      "name": "Kniebeugen",
+      "type": "strip",
+      "file": "generated/legs-squat-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-deadlift",
+      "name": "Kreuzheben",
+      "type": "strip",
+      "file": "generated/back-deadlift-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-pullups",
+      "name": "Pull-Ups",
+      "type": "strip",
+      "file": "generated/back-pullups-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-press",
+      "name": "Beinpresse",
+      "type": "strip",
+      "file": "generated/legs-press-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-adductor-machine",
+      "name": "Adduktoren-Maschine",
+      "type": "strip",
+      "file": "generated/legs-adductor-machine-strip-v2.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "quality-replacement"
+    },
+    {
+      "exerciseId": "chest-pushups",
+      "name": "Liegestuetze",
+      "type": "strip",
+      "file": "generated/chest-pushups-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-row-seated",
+      "name": "Sitzendes Kabelrudern",
+      "type": "strip",
+      "file": "generated/back-row-seated-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-lateral-raise",
+      "name": "Seitheben",
+      "type": "strip",
+      "file": "generated/shoulder-lateral-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-barbell-curl",
+      "name": "Langhantel Curls",
+      "type": "strip",
+      "file": "generated/arms-barbell-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-close-grip-bench",
+      "name": "Enges Bankdruecken",
+      "type": "strip",
+      "file": "generated/arms-close-grip-bench-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-preacher-curl",
+      "name": "Preacher Curls",
+      "type": "strip",
+      "file": "generated/arms-preacher-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-overhead-triceps",
+      "name": "Overhead Triceps Extension",
+      "type": "strip",
+      "file": "generated/arms-overhead-triceps-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-reverse-curl",
+      "name": "Reverse Curls",
+      "type": "strip",
+      "file": "generated/arms-reverse-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-reverse-grip-pushdown",
+      "name": "Reverse Grip Pushdown",
+      "type": "strip",
+      "file": "generated/arms-reverse-grip-pushdown-strip-v2.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "quality-replacement"
+    },
+    {
+      "exerciseId": "core-plank",
+      "name": "Plank",
+      "type": "strip",
+      "file": "generated/core-plank-strip-v1.png",
+      "frames": [
+        "start",
+        "hold"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-bodyweight-squat",
+      "name": "Koerpergewicht-Kniebeuge",
+      "type": "strip",
+      "file": "generated/legs-bodyweight-squat-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "style-test"
+    },
+    {
+      "exerciseId": "legs-rdl",
+      "name": "Romanian Deadlift",
+      "type": "strip",
+      "file": "generated/legs-rdl-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-bulgarian-split-squat",
+      "name": "Bulgarian Split Squat",
+      "type": "strip",
+      "file": "generated/legs-bulgarian-split-squat-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-lunge",
+      "name": "Ausfallschritte",
+      "type": "strip",
+      "file": "generated/legs-lunge-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-hip-thrust",
+      "name": "Hip Thrust",
+      "type": "strip",
+      "file": "generated/legs-hip-thrust-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-incline-dumbbell",
+      "name": "Schraegbank (KH)",
+      "type": "strip",
+      "file": "generated/chest-incline-dumbbell-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-dips",
+      "name": "Dips",
+      "type": "strip",
+      "file": "generated/chest-dips-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-cable-fly",
+      "name": "Cable Flys",
+      "type": "strip",
+      "file": "generated/chest-cable-fly-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-lat-pulldown",
+      "name": "Latzug",
+      "type": "strip",
+      "file": "generated/back-lat-pulldown-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-row-barbell",
+      "name": "Langhantel-Rudern",
+      "type": "strip",
+      "file": "generated/back-row-barbell-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-military-press",
+      "name": "Military Press",
+      "type": "strip",
+      "file": "generated/shoulder-military-press-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-face-pull",
+      "name": "Face Pulls",
+      "type": "strip",
+      "file": "generated/shoulder-face-pull-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-hammer-curl",
+      "name": "Hammer Curls",
+      "type": "strip",
+      "file": "generated/arms-hammer-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-incline-curl",
+      "name": "Incline Dumbbell Curl",
+      "type": "strip",
+      "file": "generated/arms-incline-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-concentration-curl",
+      "name": "Concentration Curl",
+      "type": "strip",
+      "file": "generated/arms-concentration-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-cross-body-hammer",
+      "name": "Cross Body Hammer Curl",
+      "type": "strip",
+      "file": "generated/arms-cross-body-hammer-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-rope-hammer-curl",
+      "name": "Rope Hammer Curl",
+      "type": "strip",
+      "file": "generated/arms-rope-hammer-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-farmers-carry",
+      "name": "Farmer Carry",
+      "type": "strip",
+      "file": "generated/arms-farmers-carry-strip-v1.png",
+      "frames": [
+        "stand",
+        "walk"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-leg-raise",
+      "name": "Hanging Leg Raises",
+      "type": "strip",
+      "file": "generated/core-leg-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-tibialis-raise",
+      "name": "Tibialis Raise",
+      "type": "strip",
+      "file": "generated/legs-tibialis-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-pushdown",
+      "name": "Trizepsdruecken",
+      "type": "strip",
+      "file": "generated/arms-pushdown-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-diamond-pushup",
+      "name": "Diamant-Liegestuetze",
+      "type": "strip",
+      "file": "generated/arms-diamond-pushup-strip-v2.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "quality-replacement"
+    },
+    {
+      "exerciseId": "arms-bench-dips",
+      "name": "Bench Dips",
+      "type": "strip",
+      "file": "generated/arms-bench-dips-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-skull-crusher",
+      "name": "Skull Crusher",
+      "type": "strip",
+      "file": "generated/arms-skull-crusher-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-cable-crunch",
+      "name": "Cable Crunch",
+      "type": "strip",
+      "file": "generated/core-cable-crunch-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-machine-crunch",
+      "name": "Crunch Maschine",
+      "type": "strip",
+      "file": "generated/core-machine-crunch-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-russian-twist",
+      "name": "Russian Twists",
+      "type": "strip",
+      "file": "generated/core-russian-twist-strip-v1.png",
+      "frames": [
+        "left",
+        "middle",
+        "right"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-side-plank",
+      "name": "Side Plank",
+      "type": "strip",
+      "file": "generated/core-side-plank-strip-v1.png",
+      "frames": [
+        "setup",
+        "hold"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-pallof-press",
+      "name": "Pallof Press",
+      "type": "strip",
+      "file": "generated/core-pallof-press-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-wood-chop",
+      "name": "Cable Wood Chop",
+      "type": "strip",
+      "file": "generated/core-wood-chop-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-mountain-climbers",
+      "name": "Mountain Climbers",
+      "type": "strip",
+      "file": "generated/core-mountain-climbers-strip-v2.png",
+      "frames": [
+        "start",
+        "left",
+        "right"
+      ],
+      "status": "quality-replacement"
+    },
+    {
+      "exerciseId": "core-bicycle-crunch",
+      "name": "Bicycle Crunches",
+      "type": "strip",
+      "file": "generated/core-bicycle-crunch-strip-v1.png",
+      "frames": [
+        "left",
+        "middle",
+        "right"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-ab-wheel",
+      "name": "Ab Wheel Rollout",
+      "type": "strip",
+      "file": "generated/core-ab-wheel-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-curl",
+      "name": "Beinbeuger",
+      "type": "strip",
+      "file": "generated/legs-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-calf-raise",
+      "name": "Wadenheben",
+      "type": "strip",
+      "file": "generated/legs-calf-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-glute-bridge",
+      "name": "Glute Bridge",
+      "type": "strip",
+      "file": "generated/legs-glute-bridge-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-pistol-squat",
+      "name": "Pistol Squats",
+      "type": "strip",
+      "file": "generated/legs-pistol-squat-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-seated-calf-raise",
+      "name": "Seated Calf Raise",
+      "type": "strip",
+      "file": "generated/legs-seated-calf-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-cable-kickback",
+      "name": "Cable Kickback",
+      "type": "strip",
+      "file": "generated/legs-cable-kickback-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-nordic-curl",
+      "name": "Nordic Curl",
+      "type": "strip",
+      "file": "generated/legs-nordic-curl-strip-v2.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "quality-replacement"
+    },
+    {
+      "exerciseId": "legs-cossack-squat",
+      "name": "Cossack Squat",
+      "type": "strip",
+      "file": "generated/legs-cossack-squat-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-cable-adduction",
+      "name": "Cable Adduction",
+      "type": "strip",
+      "file": "generated/legs-cable-adduction-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-banded-tibialis-raise",
+      "name": "Banded Tibialis Raise",
+      "type": "strip",
+      "file": "generated/legs-banded-tibialis-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-toe-raise-walk",
+      "name": "Toe Raise Walk",
+      "type": "strip",
+      "file": "generated/legs-toe-raise-walk-strip-v1.png",
+      "frames": [
+        "stand",
+        "step"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-machine-press",
+      "name": "Maschinen-Bankdruecken",
+      "type": "strip",
+      "file": "generated/chest-machine-press-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-pec-deck",
+      "name": "Pec Deck",
+      "type": "strip",
+      "file": "generated/chest-pec-deck-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-chest-supported-row",
+      "name": "Chest Supported Row",
+      "type": "strip",
+      "file": "generated/back-chest-supported-row-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-straight-arm",
+      "name": "Straight-Arm Pulldown",
+      "type": "strip",
+      "file": "generated/back-straight-arm-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-reverse-fly",
+      "name": "Reverse Flys",
+      "type": "strip",
+      "file": "generated/shoulder-reverse-fly-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-arnold-press",
+      "name": "Arnold Press",
+      "type": "strip",
+      "file": "generated/shoulder-arnold-press-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-incline-press",
+      "name": "Incline Chest Press",
+      "type": "strip",
+      "file": "generated/chest-incline-press-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-decline-press",
+      "name": "Decline Press",
+      "type": "strip",
+      "file": "generated/chest-decline-press-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-low-cable-fly",
+      "name": "Low Cable Fly",
+      "type": "strip",
+      "file": "generated/chest-low-cable-fly-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-incline-barbell",
+      "name": "Incline Bench Press",
+      "type": "strip",
+      "file": "generated/chest-incline-barbell-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-decline-pushup",
+      "name": "Decline Push-Up",
+      "type": "strip",
+      "file": "generated/chest-decline-pushup-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-tbar-row",
+      "name": "T-Bar Row",
+      "type": "strip",
+      "file": "generated/back-tbar-row-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-rack-pull",
+      "name": "Rack Pull",
+      "type": "strip",
+      "file": "generated/back-rack-pull-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-back-extension",
+      "name": "Back Extension",
+      "type": "strip",
+      "file": "generated/back-back-extension-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-shrugs",
+      "name": "Shrugs",
+      "type": "strip",
+      "file": "generated/back-shrugs-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-single-arm-lat-pulldown",
+      "name": "Single-Arm Lat Pulldown",
+      "type": "strip",
+      "file": "generated/back-single-arm-lat-pulldown-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-barbell-shrug",
+      "name": "Barbell Shrug",
+      "type": "strip",
+      "file": "generated/back-barbell-shrug-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-cable-shrug",
+      "name": "Cable Shrug",
+      "type": "strip",
+      "file": "generated/back-cable-shrug-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-upright-row",
+      "name": "Upright Row",
+      "type": "strip",
+      "file": "generated/shoulder-upright-row-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-front-raise",
+      "name": "Frontheben",
+      "type": "strip",
+      "file": "generated/shoulder-front-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-handstand-pushup",
+      "name": "Handstand Push-Up",
+      "type": "strip",
+      "file": "generated/shoulder-handstand-pushup-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-cable-lateral-raise",
+      "name": "Cable Lateral Raise",
+      "type": "strip",
+      "file": "generated/shoulder-cable-lateral-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-machine-rear-delt",
+      "name": "Rear Delt Fly Machine",
+      "type": "strip",
+      "file": "generated/shoulder-machine-rear-delt-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-machine-lateral-raise",
+      "name": "Lateral Raise Machine",
+      "type": "strip",
+      "file": "generated/shoulder-machine-lateral-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-standing-calf-raise",
+      "name": "Standing Calf Raise",
+      "type": "strip",
+      "file": "generated/legs-calf-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "reused"
+    },
+    {
+      "exerciseId": "neck-flexion",
+      "name": "Neck Flexion (Band)",
+      "type": "strip",
+      "file": "generated/neck-flexion-strip-v2.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "quality-replacement"
+    },
+    {
+      "exerciseId": "neck-extension",
+      "name": "Neck Extension (Band)",
+      "type": "strip",
+      "file": "generated/neck-extension-strip-v2.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "quality-replacement"
+    },
+    {
+      "exerciseId": "neck-lateral-flexion",
+      "name": "Neck Lateral Flexion (Band)",
+      "type": "strip",
+      "file": "generated/neck-lateral-flexion-strip-v2.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "quality-replacement"
+    },
+    {
+      "exerciseId": "arms-wrist-curl",
+      "name": "Wrist Curl",
+      "type": "strip",
+      "file": "generated/arms-wrist-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-chin-up",
+      "name": "Chin-Up",
+      "type": "strip",
+      "file": "generated/arms-chin-up-strip-v1.png",
+      "frames": [
+        "hang",
+        "middle",
+        "top"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-bayesian-curl",
+      "name": "Bayesian Curl",
+      "type": "strip",
+      "file": "generated/arms-bayesian-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-cable-overhead-triceps",
+      "name": "Cable Overhead Triceps Extension",
+      "type": "strip",
+      "file": "generated/arms-cable-overhead-triceps-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-single-arm-reverse-pushdown",
+      "name": "Single-Arm Reverse Pushdown",
+      "type": "strip",
+      "file": "generated/arms-single-arm-reverse-pushdown-strip-v2.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "quality-replacement"
+    },
+    {
+      "exerciseId": "chest-dumbbell-floor-press",
+      "name": "Kurzhantel Floor Press",
+      "type": "strip",
+      "file": "generated/chest-dumbbell-floor-press-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-band-row",
+      "name": "Bandrudern",
+      "type": "strip",
+      "file": "generated/back-band-row-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-inverted-row",
+      "name": "Inverted Row",
+      "type": "strip",
+      "file": "generated/back-inverted-row-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-band-pull-apart",
+      "name": "Band Pull-Apart",
+      "type": "strip",
+      "file": "generated/shoulder-band-pull-apart-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-band-lateral-raise",
+      "name": "Band-Seitheben",
+      "type": "strip",
+      "file": "generated/shoulder-band-lateral-raise-strip-v2.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "quality-replacement"
+    },
+    {
+      "exerciseId": "arms-band-curl",
+      "name": "Band Curls",
+      "type": "strip",
+      "file": "generated/arms-band-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-band-pushdown",
+      "name": "Band Pushdown",
+      "type": "strip",
+      "file": "generated/arms-band-pushdown-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-band-walk",
+      "name": "Lateral Band Walk",
+      "type": "strip",
+      "file": "generated/legs-band-walk-strip-v1.png",
+      "frames": [
+        "stand",
+        "step"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-band-good-morning",
+      "name": "Band Good Morning",
+      "type": "strip",
+      "file": "generated/legs-band-good-morning-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-dead-bug",
+      "name": "Dead Bug",
+      "type": "strip",
+      "file": "generated/core-dead-bug-strip-v2.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "quality-replacement"
+    },
+    {
+      "exerciseId": "chest-band-press",
+      "name": "Band-Brustpresse",
+      "type": "strip",
+      "file": "generated/chest-band-press-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-band-fly",
+      "name": "Band-Flys",
+      "type": "strip",
+      "file": "generated/chest-band-fly-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-band-lat-pulldown",
+      "name": "Band-Latzug",
+      "type": "strip",
+      "file": "generated/back-band-lat-pulldown-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-band-straight-arm-pulldown",
+      "name": "Band Straight-Arm Pulldown",
+      "type": "strip",
+      "file": "generated/back-band-straight-arm-pulldown-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-band-face-pull",
+      "name": "Band Face Pulls",
+      "type": "strip",
+      "file": "generated/shoulder-band-face-pull-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-band-external-rotation",
+      "name": "Band-Außenrotation",
+      "type": "strip",
+      "file": "generated/shoulder-band-external-rotation-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-band-overhead-triceps-extension",
+      "name": "Band Overhead Triceps Extension",
+      "type": "strip",
+      "file": "generated/arms-band-overhead-triceps-extension-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-band-triceps-kickback",
+      "name": "Band-Trizeps-Kickback",
+      "type": "strip",
+      "file": "generated/arms-band-triceps-kickback-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-band-glute-kickback",
+      "name": "Band Glute Kickback",
+      "type": "strip",
+      "file": "generated/legs-band-glute-kickback-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-band-hamstring-curl",
+      "name": "Band Hamstring Curl",
+      "type": "strip",
+      "file": "generated/legs-band-hamstring-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-band-leg-extension",
+      "name": "Band-Beinstrecken",
+      "type": "strip",
+      "file": "generated/legs-band-leg-extension-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-band-glute-bridge",
+      "name": "Band Glute Bridge",
+      "type": "strip",
+      "file": "generated/legs-band-glute-bridge-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-band-pallof-press",
+      "name": "Pallof Press (Band)",
+      "type": "strip",
+      "file": "generated/core-band-pallof-press-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-band-wood-chop",
+      "name": "Band Wood Chop",
+      "type": "strip",
+      "file": "generated/core-band-wood-chop-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-dumbbell-bench-press",
+      "name": "Kurzhantel Bankdruecken",
+      "type": "strip",
+      "file": "generated/chest-dumbbell-bench-press-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-dumbbell-fly",
+      "name": "Kurzhantel Flys",
+      "type": "strip",
+      "file": "generated/chest-dumbbell-fly-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-one-arm-dumbbell-row",
+      "name": "Einarmiges Kurzhantel-Rudern",
+      "type": "strip",
+      "file": "generated/back-one-arm-dumbbell-row-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-dumbbell-press",
+      "name": "Kurzhantel Schulterdruecken",
+      "type": "strip",
+      "file": "generated/shoulder-dumbbell-press-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-cable-curl",
+      "name": "Cable Curl",
+      "type": "strip",
+      "file": "generated/arms-cable-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-leg-extension",
+      "name": "Beinstrecken",
+      "type": "strip",
+      "file": "generated/legs-leg-extension-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-hack-squat",
+      "name": "Hack Squat",
+      "type": "strip",
+      "file": "generated/legs-hack-squat-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-goblet-squat",
+      "name": "Goblet Squat",
+      "type": "strip",
+      "file": "generated/legs-goblet-squat-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-step-up",
+      "name": "Step-Ups",
+      "type": "strip",
+      "file": "generated/legs-step-up-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-reverse-crunch",
+      "name": "Reverse Crunch",
+      "type": "strip",
+      "file": "generated/core-reverse-crunch-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-abductor-machine",
+      "name": "Abduktoren-Maschine",
+      "type": "strip",
+      "file": "generated/legs-abductor-machine-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-machine-press",
+      "name": "Maschinen-Schulterdruecken",
+      "type": "strip",
+      "file": "generated/shoulder-machine-press-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-machine-row",
+      "name": "Maschinenrudern",
+      "type": "strip",
+      "file": "generated/back-machine-row-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-front-squat",
+      "name": "Front Squat",
+      "type": "strip",
+      "file": "generated/legs-front-squat-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-sumo-deadlift",
+      "name": "Sumo Kreuzheben",
+      "type": "strip",
+      "file": "generated/legs-sumo-deadlift-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-dumbbell-pullover",
+      "name": "Kurzhantel-Pullover",
+      "type": "strip",
+      "file": "generated/back-dumbbell-pullover-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-dumbbell-triceps-kickback",
+      "name": "Kurzhantel Trizeps-Kickback",
+      "type": "strip",
+      "file": "generated/arms-dumbbell-triceps-kickback-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-v-up",
+      "name": "V-Up",
+      "type": "strip",
+      "file": "generated/core-v-up-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-bird-dog",
+      "name": "Bird Dog",
+      "type": "strip",
+      "file": "generated/core-bird-dog-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-dumbbell-squeeze-press",
+      "name": "Kurzhantel Squeeze Press",
+      "type": "strip",
+      "file": "generated/chest-dumbbell-squeeze-press-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-renegade-row",
+      "name": "Renegade Row",
+      "type": "strip",
+      "file": "generated/back-renegade-row-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-landmine-press",
+      "name": "Landmine Press",
+      "type": "strip",
+      "file": "generated/shoulder-landmine-press-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-ez-bar-curl",
+      "name": "EZ-Bar Curl",
+      "type": "strip",
+      "file": "generated/arms-ez-bar-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-smith-machine-squat",
+      "name": "Smith Machine Squat",
+      "type": "strip",
+      "file": "generated/legs-smith-machine-squat-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-lying-leg-curl",
+      "name": "Liegender Beinbeuger",
+      "type": "strip",
+      "file": "generated/legs-lying-leg-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-walking-lunge",
+      "name": "Walking Lunge",
+      "type": "strip",
+      "file": "generated/legs-walking-lunge-strip-v1.png",
+      "frames": [
+        "step",
+        "bottom",
+        "step-through"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-hollow-hold",
+      "name": "Hollow Hold",
+      "type": "strip",
+      "file": "generated/core-hollow-hold-strip-v1.png",
+      "frames": [
+        "setup",
+        "hold"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-plank-shoulder-tap",
+      "name": "Plank Shoulder Tap",
+      "type": "strip",
+      "file": "generated/core-plank-shoulder-tap-strip-v1.png",
+      "frames": [
+        "start",
+        "left",
+        "right"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-single-leg-glute-bridge",
+      "name": "Single-Leg Glute Bridge",
+      "type": "strip",
+      "file": "generated/legs-single-leg-glute-bridge-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-single-leg-rdl",
+      "name": "Single-Leg Kurzhantel-RDL",
+      "type": "strip",
+      "file": "generated/legs-single-leg-rdl-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-cable-abduction",
+      "name": "Cable Abduction",
+      "type": "strip",
+      "file": "generated/legs-cable-abduction-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-single-leg-calf-raise",
+      "name": "Single-Leg Calf Raise",
+      "type": "strip",
+      "file": "generated/legs-single-leg-calf-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-superman",
+      "name": "Superman",
+      "type": "strip",
+      "file": "generated/back-superman-strip-v1.png",
+      "frames": [
+        "start",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-good-morning",
+      "name": "Good Morning",
+      "type": "strip",
+      "file": "generated/back-good-morning-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-pike-pushup",
+      "name": "Pike Push-Up",
+      "type": "strip",
+      "file": "generated/shoulder-pike-pushup-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-knee-pushup",
+      "name": "Knie-Liegestuetze",
+      "type": "strip",
+      "file": "generated/chest-knee-pushup-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-smith-machine-bench-press",
+      "name": "Smith Machine Bankdruecken",
+      "type": "strip",
+      "file": "generated/chest-smith-machine-bench-press-strip-v1.png",
+      "frames": [
+        "start",
+        "lower",
+        "press"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-incline-dumbbell-fly",
+      "name": "Incline Kurzhantel-Fly",
+      "type": "strip",
+      "file": "generated/chest-incline-dumbbell-fly-strip-v1.png",
+      "frames": [
+        "start",
+        "open",
+        "close"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-cable-press",
+      "name": "Cable Chest Press",
+      "type": "strip",
+      "file": "generated/chest-cable-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "lockout"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-wide-pushup",
+      "name": "Wide Push-Up",
+      "type": "strip",
+      "file": "generated/chest-wide-pushup-strip-v1.png",
+      "frames": [
+        "top",
+        "bottom",
+        "top"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-deficit-pushup",
+      "name": "Deficit Push-Up",
+      "type": "strip",
+      "file": "generated/chest-deficit-pushup-strip-v1.png",
+      "frames": [
+        "top",
+        "deep",
+        "press"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-single-arm-cable-press",
+      "name": "Single-Arm Cable Chest Press",
+      "type": "strip",
+      "file": "generated/chest-single-arm-cable-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-archer-pushup",
+      "name": "Archer Push-Up",
+      "type": "strip",
+      "file": "generated/chest-archer-pushup-strip-v1.png",
+      "frames": [
+        "start",
+        "left",
+        "right"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-high-to-low-cable-fly",
+      "name": "High-to-Low Cable Fly",
+      "type": "strip",
+      "file": "generated/chest-high-to-low-cable-fly-strip-v1.png",
+      "frames": [
+        "start",
+        "sweep",
+        "finish"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-close-grip-pushup",
+      "name": "Close-Grip Push-Up",
+      "type": "strip",
+      "file": "generated/chest-close-grip-pushup-strip-v1.png",
+      "frames": [
+        "start",
+        "lower",
+        "press"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-neutral-grip-pulldown",
+      "name": "Neutral-Grip Lat Pulldown",
+      "type": "strip",
+      "file": "generated/back-neutral-grip-pulldown-strip-v1.png",
+      "frames": [
+        "stretch",
+        "pull",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-meadows-row",
+      "name": "Meadows Row",
+      "type": "strip",
+      "file": "generated/back-meadows-row-strip-v1.png",
+      "frames": [
+        "start",
+        "row",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-barbell-seal-row",
+      "name": "Barbell Seal Row",
+      "type": "strip",
+      "file": "generated/back-barbell-seal-row-strip-v1.png",
+      "frames": [
+        "hang",
+        "row",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-underhand-barbell-row",
+      "name": "Untergriff Langhantel-Rudern",
+      "type": "strip",
+      "file": "generated/back-underhand-barbell-row-strip-v1.png",
+      "frames": [
+        "start",
+        "row",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-assisted-pullup",
+      "name": "Assisted Pull-Up",
+      "type": "strip",
+      "file": "generated/back-assisted-pullup-strip-v1.png",
+      "frames": [
+        "hang",
+        "pull",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-kneeling-single-arm-pulldown",
+      "name": "Kneeling Single-Arm Pulldown",
+      "type": "strip",
+      "file": "generated/back-kneeling-single-arm-pulldown-strip-v1.png",
+      "frames": [
+        "start",
+        "pull"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-scapular-pullup",
+      "name": "Scapular Pull-Up",
+      "type": "strip",
+      "file": "generated/back-scapular-pullup-strip-v1.png",
+      "frames": [
+        "dead-hang",
+        "scapular-depression"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-dead-hang",
+      "name": "Dead Hang",
+      "type": "strip",
+      "file": "generated/back-dead-hang-strip-v1.png",
+      "frames": [
+        "grip",
+        "hang"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-prone-swimmer",
+      "name": "Prone Swimmer",
+      "type": "strip",
+      "file": "generated/back-prone-swimmer-strip-v1.png",
+      "frames": [
+        "y",
+        "t",
+        "i"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-bird-dog-row",
+      "name": "Bird-Dog Dumbbell Row",
+      "type": "strip",
+      "file": "generated/back-bird-dog-row-strip-v1.png",
+      "frames": [
+        "start",
+        "row",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-cuban-rotation",
+      "name": "Cuban Rotation",
+      "type": "strip",
+      "file": "generated/shoulder-cuban-rotation-strip-v1.png",
+      "frames": [
+        "down",
+        "rotate",
+        "up"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-incline-dumbbell-y-raise",
+      "name": "Incline Dumbbell Y-Raise",
+      "type": "strip",
+      "file": "generated/shoulder-incline-dumbbell-y-raise-strip-v1.png",
+      "frames": [
+        "hang",
+        "raise",
+        "top"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-push-press",
+      "name": "Push Press",
+      "type": "strip",
+      "file": "generated/shoulder-push-press-strip-v1.png",
+      "frames": [
+        "rack",
+        "drive",
+        "lockout"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-cable-front-raise",
+      "name": "Cable Front Raise",
+      "type": "strip",
+      "file": "generated/shoulder-cable-front-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "raise",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-cable-external-rotation",
+      "name": "Cable External Rotation",
+      "type": "strip",
+      "file": "generated/shoulder-cable-external-rotation-strip-v1.png",
+      "frames": [
+        "start",
+        "external"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-cable-internal-rotation",
+      "name": "Cable Internal Rotation",
+      "type": "strip",
+      "file": "generated/shoulder-cable-internal-rotation-strip-v1.png",
+      "frames": [
+        "start",
+        "internal"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-band-internal-rotation",
+      "name": "Band Internal Rotation",
+      "type": "strip",
+      "file": "generated/shoulder-band-internal-rotation-strip-v1.png",
+      "frames": [
+        "start",
+        "internal"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-side-lying-external-rotation",
+      "name": "Side-Lying External Rotation",
+      "type": "strip",
+      "file": "generated/shoulder-side-lying-external-rotation-strip-v1.png",
+      "frames": [
+        "start",
+        "external"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-scapular-wall-slide",
+      "name": "Scapular Wall Slide",
+      "type": "strip",
+      "file": "generated/shoulder-scapular-wall-slide-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "overhead"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-dumbbell-scaption",
+      "name": "Dumbbell Scaption Raise",
+      "type": "strip",
+      "file": "generated/shoulder-dumbbell-scaption-strip-v1.png",
+      "frames": [
+        "start",
+        "half",
+        "shoulder"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-scapular-pushup",
+      "name": "Scapular Push-Up",
+      "type": "strip",
+      "file": "generated/shoulder-scapular-pushup-strip-v1.png",
+      "frames": [
+        "neutral",
+        "retract",
+        "plus"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-leaning-cable-lateral-raise",
+      "name": "Leaning Cable Lateral Raise",
+      "type": "strip",
+      "file": "generated/shoulder-leaning-cable-lateral-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "raise",
+        "top"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-spider-curl",
+      "name": "Spider Curl",
+      "type": "strip",
+      "file": "generated/arms-spider-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "curl",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-zottman-curl",
+      "name": "Zottman Curl",
+      "type": "strip",
+      "file": "generated/arms-zottman-curl-strip-v1.png",
+      "frames": [
+        "supinated",
+        "curl",
+        "pronated-lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-drag-curl",
+      "name": "Drag Curl",
+      "type": "strip",
+      "file": "generated/arms-drag-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "drag",
+        "top"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-cable-triceps-kickback",
+      "name": "Cable Trizeps-Kickback",
+      "type": "strip",
+      "file": "generated/arms-cable-triceps-kickback-strip-v1.png",
+      "frames": [
+        "bent",
+        "extend",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-lying-dumbbell-triceps-extension",
+      "name": "Liegende Kurzhantel-Trizepsstreckung",
+      "type": "strip",
+      "file": "generated/arms-lying-dumbbell-triceps-extension-strip-v1.png",
+      "frames": [
+        "top",
+        "lower",
+        "extend"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-tate-press",
+      "name": "Dumbbell Tate Press",
+      "type": "strip",
+      "file": "generated/arms-tate-press-strip-v1.png",
+      "frames": [
+        "start",
+        "lower",
+        "extend"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-overhead-cable-curl",
+      "name": "Overhead Cable Curl",
+      "type": "strip",
+      "file": "generated/arms-overhead-cable-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "curl",
+        "squeeze"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-cross-body-cable-triceps-extension",
+      "name": "Cross-Body Cable Triceps Extension",
+      "type": "strip",
+      "file": "generated/arms-cross-body-cable-triceps-extension-strip-v1.png",
+      "frames": [
+        "start",
+        "extend",
+        "lockout"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-reverse-lunge",
+      "name": "Reverse Lunge",
+      "type": "strip",
+      "file": "generated/legs-reverse-lunge-strip-v1.png",
+      "frames": [
+        "stand",
+        "step-back",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-wall-sit",
+      "name": "Wall Sit",
+      "type": "strip",
+      "file": "generated/legs-wall-sit-strip-v1.png",
+      "frames": [
+        "stand",
+        "slide",
+        "hold"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-dumbbell-split-squat",
+      "name": "Kurzhantel Split Squat",
+      "type": "strip",
+      "file": "generated/legs-dumbbell-split-squat-strip-v1.png",
+      "frames": [
+        "start",
+        "bottom",
+        "rise"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-seated-leg-curl",
+      "name": "Seated Leg Curl",
+      "type": "strip",
+      "file": "generated/legs-seated-leg-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "curl",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-lateral-lunge",
+      "name": "Lateral Lunge",
+      "type": "strip",
+      "file": "generated/legs-lateral-lunge-strip-v1.png",
+      "frames": [
+        "stand",
+        "lunge",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-curtsy-lunge",
+      "name": "Curtsy Lunge",
+      "type": "strip",
+      "file": "generated/legs-curtsy-lunge-strip-v1.png",
+      "frames": [
+        "stand",
+        "cross-back",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-clamshell",
+      "name": "Clamshell",
+      "type": "strip",
+      "file": "generated/legs-clamshell-strip-v1.png",
+      "frames": [
+        "closed",
+        "open"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-side-lying-hip-abduction",
+      "name": "Side-Lying Hip Abduction",
+      "type": "strip",
+      "file": "generated/legs-side-lying-hip-abduction-strip-v1.png",
+      "frames": [
+        "start",
+        "lift"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-cable-pull-through",
+      "name": "Cable Pull-Through",
+      "type": "strip",
+      "file": "generated/legs-cable-pull-through-strip-v1.png",
+      "frames": [
+        "hinge",
+        "drive",
+        "stand"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-lateral-step-down",
+      "name": "Lateral Step-Down",
+      "type": "strip",
+      "file": "generated/legs-lateral-step-down-strip-v1.png",
+      "frames": [
+        "stand",
+        "lower",
+        "tap"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-reverse-nordic-curl",
+      "name": "Reverse Nordic Curl",
+      "type": "strip",
+      "file": "generated/legs-reverse-nordic-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "lean",
+        "deep"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-hip-airplane",
+      "name": "Hip Airplane",
+      "type": "strip",
+      "file": "generated/legs-hip-airplane-strip-v1.png",
+      "frames": [
+        "hinge",
+        "open",
+        "close"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-copenhagen-plank",
+      "name": "Copenhagen Plank",
+      "type": "strip",
+      "file": "generated/legs-copenhagen-plank-strip-v1.png",
+      "frames": [
+        "setup",
+        "hold",
+        "raise"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-spanish-squat",
+      "name": "Spanish Squat",
+      "type": "strip",
+      "file": "generated/legs-spanish-squat-strip-v1.png",
+      "frames": [
+        "stand",
+        "descend",
+        "bottom"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-sissy-squat",
+      "name": "Sissy Squat",
+      "type": "strip",
+      "file": "generated/legs-sissy-squat-strip-v1.png",
+      "frames": [
+        "stand",
+        "lean",
+        "bottom"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-standing-cable-hamstring-curl",
+      "name": "Standing Cable Hamstring Curl",
+      "type": "strip",
+      "file": "generated/legs-standing-cable-hamstring-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "curl",
+        "squeeze"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-toe-touch-crunch",
+      "name": "Toe Touch Crunch",
+      "type": "strip",
+      "file": "generated/core-toe-touch-crunch-strip-v1.png",
+      "frames": [
+        "start",
+        "reach",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-flutter-kicks",
+      "name": "Flutter Kicks",
+      "type": "strip",
+      "file": "generated/core-flutter-kicks-strip-v1.png",
+      "frames": [
+        "start",
+        "left",
+        "right"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-heel-taps",
+      "name": "Heel Taps",
+      "type": "strip",
+      "file": "generated/core-heel-taps-strip-v1.png",
+      "frames": [
+        "start",
+        "left",
+        "right"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-sit-up",
+      "name": "Sit-Up",
+      "type": "strip",
+      "file": "generated/core-sit-up-strip-v1.png",
+      "frames": [
+        "start",
+        "rise",
+        "top"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-standing-cable-rotation",
+      "name": "Standing Cable Rotation",
+      "type": "strip",
+      "file": "generated/core-standing-cable-rotation-strip-v1.png",
+      "frames": [
+        "start",
+        "rotate",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-half-kneeling-cable-lift",
+      "name": "Half-Kneeling Cable Lift",
+      "type": "strip",
+      "file": "generated/core-half-kneeling-cable-lift-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-half-kneeling-cable-chop",
+      "name": "Half-Kneeling Cable Chop",
+      "type": "strip",
+      "file": "generated/core-half-kneeling-cable-chop-strip-v1.png",
+      "frames": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-half-kneeling-pallof-press",
+      "name": "Half-Kneeling Pallof Press",
+      "type": "strip",
+      "file": "generated/core-half-kneeling-pallof-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "hold"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-landmine-rotation",
+      "name": "Landmine Rotation",
+      "type": "strip",
+      "file": "generated/core-landmine-rotation-strip-v1.png",
+      "frames": [
+        "left",
+        "middle",
+        "right"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-side-plank-rotation",
+      "name": "Side Plank Rotation",
+      "type": "strip",
+      "file": "generated/core-side-plank-rotation-strip-v1.png",
+      "frames": [
+        "open",
+        "thread",
+        "open"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-plank-hip-dips",
+      "name": "Plank Hip Dips",
+      "type": "strip",
+      "file": "generated/core-plank-hip-dips-strip-v1.png",
+      "frames": [
+        "center",
+        "left-dip",
+        "right-dip"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-cable-anti-rotation-walkout",
+      "name": "Cable Anti-Rotation Walkout",
+      "type": "strip",
+      "file": "generated/core-cable-anti-rotation-walkout-strip-v1.png",
+      "frames": [
+        "start",
+        "step-away",
+        "hold"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-quadruped-thoracic-rotation",
+      "name": "Quadruped Thoracic Rotation",
+      "type": "strip",
+      "file": "generated/core-quadruped-thoracic-rotation-strip-v1.png",
+      "frames": [
+        "start",
+        "elbow-down",
+        "open"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-bear-crawl",
+      "name": "Bear Crawl",
+      "type": "strip",
+      "file": "generated/core-bear-crawl-strip-v1.png",
+      "frames": [
+        "start",
+        "step-a",
+        "step-b"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-suitcase-carry",
+      "name": "Suitcase Carry",
+      "type": "strip",
+      "file": "generated/core-suitcase-carry-strip-v1.png",
+      "frames": [
+        "stand",
+        "step",
+        "carry"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-dumbbell-windmill",
+      "name": "Dumbbell Windmill",
+      "type": "strip",
+      "file": "generated/core-dumbbell-windmill-strip-v1.png",
+      "frames": [
+        "start",
+        "hinge",
+        "bottom"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-hanging-knee-raise",
+      "name": "Hanging Knee Raise",
+      "type": "strip",
+      "file": "generated/core-hanging-knee-raise-strip-v1.png",
+      "frames": [
+        "hang",
+        "raise",
+        "top"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-dumbbell-turkish-get-up",
+      "name": "Dumbbell Turkish Get-Up",
+      "type": "strip",
+      "file": "generated/core-dumbbell-turkish-get-up-strip-v1.png",
+      "frames": [
+        "floor",
+        "support",
+        "half-kneel"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-side-plank-hip-abduction",
+      "name": "Side Plank Hip Abduction",
+      "type": "strip",
+      "file": "generated/core-side-plank-hip-abduction-strip-v1.png",
+      "frames": [
+        "start",
+        "lift",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-dead-bug-pullover",
+      "name": "Dead Bug Dumbbell Pullover",
+      "type": "strip",
+      "file": "generated/core-dead-bug-pullover-strip-v1.png",
+      "frames": [
+        "start",
+        "lower",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-plank-reach",
+      "name": "Plank Reach",
+      "type": "strip",
+      "file": "generated/core-plank-reach-strip-v1.png",
+      "frames": [
+        "start",
+        "reach",
+        "hold"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-single-arm-dumbbell-bench-press",
+      "name": "Single-Arm Dumbbell Bench Press",
+      "type": "strip",
+      "file": "generated/chest-single-arm-dumbbell-bench-press-strip-v1.png",
+      "frames": [
+        "start",
+        "lower",
+        "press"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-half-kneeling-single-arm-cable-row",
+      "name": "Half-Kneeling Single-Arm Cable Row",
+      "type": "strip",
+      "file": "generated/back-half-kneeling-single-arm-cable-row-strip-v1.png",
+      "frames": [
+        "start",
+        "row",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-dumbbell-z-press",
+      "name": "Dumbbell Z-Press",
+      "type": "strip",
+      "file": "generated/shoulder-dumbbell-z-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-band-pass-through",
+      "name": "Band Pass-Through",
+      "type": "strip",
+      "file": "generated/shoulder-band-pass-through-strip-v1.png",
+      "frames": [
+        "front",
+        "overhead",
+        "behind"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-reverse-dumbbell-wrist-curl",
+      "name": "Reverse Dumbbell Wrist Curl",
+      "type": "strip",
+      "file": "generated/arms-reverse-dumbbell-wrist-curl-strip-v1.png",
+      "frames": [
+        "low",
+        "extend",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-sphinx-pushup",
+      "name": "Sphinx Push-Up",
+      "type": "strip",
+      "file": "generated/arms-sphinx-pushup-strip-v1.png",
+      "frames": [
+        "forearm",
+        "press",
+        "plank"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-front-foot-elevated-split-squat",
+      "name": "Front-Foot Elevated Split Squat",
+      "type": "strip",
+      "file": "generated/legs-front-foot-elevated-split-squat-strip-v1.png",
+      "frames": [
+        "start",
+        "bottom",
+        "stand"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-slider-hamstring-curl",
+      "name": "Slider Hamstring Curl",
+      "type": "strip",
+      "file": "generated/legs-slider-hamstring-curl-strip-v1.png",
+      "frames": [
+        "long",
+        "curl",
+        "extend"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-single-leg-hip-thrust",
+      "name": "Single-Leg Hip Thrust",
+      "type": "strip",
+      "file": "generated/legs-single-leg-hip-thrust-strip-v1.png",
+      "frames": [
+        "bottom",
+        "top",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-90-90-hip-switch",
+      "name": "90/90 Hip Switch",
+      "type": "strip",
+      "file": "generated/legs-90-90-hip-switch-strip-v1.png",
+      "frames": [
+        "side-a",
+        "switch",
+        "side-b"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-standing-dumbbell-side-bend",
+      "name": "Standing Dumbbell Side Bend",
+      "type": "strip",
+      "file": "generated/core-standing-dumbbell-side-bend-strip-v1.png",
+      "frames": [
+        "start",
+        "bend",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-standing-band-rotation",
+      "name": "Standing Band Rotation",
+      "type": "strip",
+      "file": "generated/core-standing-band-rotation-strip-v1.png",
+      "frames": [
+        "start",
+        "rotate",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-staggered-pushup",
+      "name": "Staggered Push-Up",
+      "type": "strip",
+      "file": "generated/chest-staggered-pushup-strip-v1.png",
+      "frames": [
+        "start",
+        "bottom",
+        "top"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-typewriter-pushup",
+      "name": "Typewriter Push-Up",
+      "type": "strip",
+      "file": "generated/chest-typewriter-pushup-strip-v1.png",
+      "frames": [
+        "left",
+        "center",
+        "right"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-wide-grip-lat-pulldown",
+      "name": "Wide-Grip Lat Pulldown",
+      "type": "strip",
+      "file": "generated/back-wide-grip-lat-pulldown-strip-v1.png",
+      "frames": [
+        "start",
+        "pull",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-standing-single-arm-cable-row",
+      "name": "Standing Single-Arm Cable Row",
+      "type": "strip",
+      "file": "generated/back-standing-single-arm-cable-row-strip-v1.png",
+      "frames": [
+        "start",
+        "row",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-cable-y-raise",
+      "name": "Cable Y-Raise",
+      "type": "strip",
+      "file": "generated/shoulder-cable-y-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "raise",
+        "top"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-wall-walk",
+      "name": "Wall Walk",
+      "type": "strip",
+      "file": "generated/shoulder-wall-walk-strip-v1.png",
+      "frames": [
+        "start",
+        "walk",
+        "wall"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-dumbbell-pronation-supination",
+      "name": "Dumbbell Pronation/Supination",
+      "type": "strip",
+      "file": "generated/arms-dumbbell-pronation-supination-strip-v1.png",
+      "frames": [
+        "supinated",
+        "neutral",
+        "pronated"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-single-arm-overhead-cable-triceps-extension",
+      "name": "Single-Arm Overhead Cable Triceps Extension",
+      "type": "strip",
+      "file": "generated/arms-single-arm-overhead-cable-triceps-extension-strip-v1.png",
+      "frames": [
+        "bend",
+        "extend",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-skater-squat",
+      "name": "Skater Squat",
+      "type": "strip",
+      "file": "generated/legs-skater-squat-strip-v1.png",
+      "frames": [
+        "start",
+        "bottom",
+        "stand"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-hamstring-walkout",
+      "name": "Hamstring Walkout",
+      "type": "strip",
+      "file": "generated/legs-hamstring-walkout-strip-v1.png",
+      "frames": [
+        "bridge",
+        "walkout",
+        "long"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-body-saw",
+      "name": "Body Saw",
+      "type": "strip",
+      "file": "generated/core-body-saw-strip-v1.png",
+      "frames": [
+        "start",
+        "back",
+        "forward"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-bird-dog-crunch",
+      "name": "Bird-Dog Crunch",
+      "type": "strip",
+      "file": "generated/core-bird-dog-crunch-strip-v1.png",
+      "frames": [
+        "extend",
+        "crunch",
+        "extend"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-standing-landmine-press",
+      "name": "Standing Landmine Chest Press",
+      "type": "strip",
+      "file": "generated/chest-standing-landmine-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-pendlay-row",
+      "name": "Pendlay Row",
+      "type": "strip",
+      "file": "generated/back-pendlay-row-strip-v1.png",
+      "frames": [
+        "setup",
+        "pull",
+        "floor"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-snatch-grip-deadlift",
+      "name": "Snatch-Grip Deadlift",
+      "type": "strip",
+      "file": "generated/back-snatch-grip-deadlift-strip-v1.png",
+      "frames": [
+        "start",
+        "knee",
+        "lockout"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-reverse-hyperextension",
+      "name": "Reverse Hyperextension",
+      "type": "strip",
+      "file": "generated/back-reverse-hyperextension-strip-v1.png",
+      "frames": [
+        "hang",
+        "lift",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-wall-angel",
+      "name": "Wall Angel",
+      "type": "strip",
+      "file": "generated/shoulder-wall-angel-strip-v1.png",
+      "frames": [
+        "low",
+        "slide",
+        "high"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-cable-reverse-curl",
+      "name": "Cable Reverse Curl",
+      "type": "strip",
+      "file": "generated/arms-cable-reverse-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "curl",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-machine-preacher-curl",
+      "name": "Machine Preacher Curl",
+      "type": "strip",
+      "file": "generated/arms-machine-preacher-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "curl",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-zercher-squat",
+      "name": "Zercher Squat",
+      "type": "strip",
+      "file": "generated/legs-zercher-squat-strip-v1.png",
+      "frames": [
+        "stand",
+        "squat",
+        "rise"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-box-squat",
+      "name": "Barbell Box Squat",
+      "type": "strip",
+      "file": "generated/legs-box-squat-strip-v1.png",
+      "frames": [
+        "stand",
+        "box",
+        "rise"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-single-leg-leg-press",
+      "name": "Single-Leg Leg Press",
+      "type": "strip",
+      "file": "generated/legs-single-leg-leg-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-belt-squat",
+      "name": "Belt Squat",
+      "type": "strip",
+      "file": "generated/legs-belt-squat-strip-v1.png",
+      "frames": [
+        "stand",
+        "squat",
+        "rise"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-hanging-windshield-wiper",
+      "name": "Hanging Windshield Wiper",
+      "type": "strip",
+      "file": "generated/core-hanging-windshield-wiper-strip-v1.png",
+      "frames": [
+        "center",
+        "left",
+        "right"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-cable-wrist-curl",
+      "name": "Cable Wrist Curl",
+      "type": "strip",
+      "file": "generated/arms-cable-wrist-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "curl",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-machine-pullover",
+      "name": "Machine Pullover",
+      "type": "strip",
+      "file": "generated/back-machine-pullover-strip-v1.png",
+      "frames": [
+        "start",
+        "pull",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-incline-pushup",
+      "name": "Incline Push-Up",
+      "type": "strip",
+      "file": "generated/chest-incline-pushup-strip-v1.png",
+      "frames": [
+        "start",
+        "lower",
+        "press"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-band-dead-bug-pulldown",
+      "name": "Band Dead Bug Pulldown",
+      "type": "strip",
+      "file": "generated/core-band-dead-bug-pulldown-strip-v1.png",
+      "frames": [
+        "start",
+        "pull",
+        "switch"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-dragon-flag",
+      "name": "Dragon Flag",
+      "type": "strip",
+      "file": "generated/core-dragon-flag-strip-v1.png",
+      "frames": [
+        "top",
+        "lower",
+        "bottom"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-lying-windshield-wiper",
+      "name": "Lying Windshield Wiper",
+      "type": "strip",
+      "file": "generated/core-lying-windshield-wiper-strip-v1.png",
+      "frames": [
+        "center",
+        "left",
+        "right"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-plank-jack",
+      "name": "Plank Jack",
+      "type": "strip",
+      "file": "generated/core-plank-jack-strip-v1.png",
+      "frames": [
+        "narrow",
+        "wide",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-kickstand-dumbbell-rdl",
+      "name": "Kickstand Dumbbell RDL",
+      "type": "strip",
+      "file": "generated/legs-kickstand-dumbbell-rdl-strip-v1.png",
+      "frames": [
+        "start",
+        "hinge",
+        "stand"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-seated-good-morning",
+      "name": "Seated Good Morning",
+      "type": "strip",
+      "file": "generated/legs-seated-good-morning-strip-v1.png",
+      "frames": [
+        "start",
+        "hinge",
+        "rise"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-single-leg-box-squat",
+      "name": "Single-Leg Box Squat",
+      "type": "strip",
+      "file": "generated/legs-single-leg-box-squat-strip-v1.png",
+      "frames": [
+        "start",
+        "box",
+        "stand"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-bent-over-rear-delt-row",
+      "name": "Bent-Over Rear-Delt Row",
+      "type": "strip",
+      "file": "generated/shoulder-bent-over-rear-delt-row-strip-v1.png",
+      "frames": [
+        "start",
+        "row",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-cable-face-pull-external-rotation",
+      "name": "Face Pull External Rotation",
+      "type": "strip",
+      "file": "generated/shoulder-cable-face-pull-external-rotation-strip-v1.png",
+      "frames": [
+        "start",
+        "pull",
+        "rotate"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "neck-chin-tuck",
+      "name": "Chin Tuck",
+      "type": "strip",
+      "file": "generated/neck-chin-tuck-strip-v1.png",
+      "frames": [
+        "neutral",
+        "tuck",
+        "hold"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "neck-isometric-flexion",
+      "name": "Isometric Neck Flexion",
+      "type": "strip",
+      "file": "generated/neck-isometric-flexion-strip-v1.png",
+      "frames": [
+        "setup",
+        "press",
+        "hold"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "neck-isometric-extension",
+      "name": "Isometric Neck Extension",
+      "type": "strip",
+      "file": "generated/neck-isometric-extension-strip-v1.png",
+      "frames": [
+        "setup",
+        "press",
+        "hold"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "neck-isometric-lateral-flexion",
+      "name": "Isometric Neck Lateral Flexion",
+      "type": "strip",
+      "file": "generated/neck-isometric-lateral-flexion-strip-v1.png",
+      "frames": [
+        "setup",
+        "press",
+        "hold"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "neck-band-rotation",
+      "name": "Band Neck Rotation",
+      "type": "strip",
+      "file": "generated/neck-band-rotation-strip-v1.png",
+      "frames": [
+        "start",
+        "rotate",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "neck-isometric-rotation",
+      "name": "Isometric Neck Rotation",
+      "type": "strip",
+      "file": "generated/neck-isometric-rotation-strip-v1.png",
+      "frames": [
+        "start",
+        "left",
+        "right"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-cable-concentration-curl",
+      "name": "Cable Concentration Curl",
+      "type": "strip",
+      "file": "generated/arms-cable-concentration-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "curl",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-incline-hammer-curl",
+      "name": "Incline Hammer Curl",
+      "type": "strip",
+      "file": "generated/arms-incline-hammer-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "curl",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-single-arm-cable-pushdown",
+      "name": "Single-Arm Cable Pushdown",
+      "type": "strip",
+      "file": "generated/arms-single-arm-cable-pushdown-strip-v1.png",
+      "frames": [
+        "start",
+        "extend",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-machine-high-row",
+      "name": "Machine High Row",
+      "type": "strip",
+      "file": "generated/back-machine-high-row-strip-v1.png",
+      "frames": [
+        "start",
+        "row",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-decline-dumbbell-press",
+      "name": "Decline Dumbbell Press",
+      "type": "strip",
+      "file": "generated/chest-decline-dumbbell-press-strip-v1.png",
+      "frames": [
+        "start",
+        "lower",
+        "press"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-incline-cable-fly",
+      "name": "Incline Cable Fly",
+      "type": "strip",
+      "file": "generated/chest-incline-cable-fly-strip-v1.png",
+      "frames": [
+        "open",
+        "close",
+        "top"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-cable-side-bend",
+      "name": "Cable Side Bend",
+      "type": "strip",
+      "file": "generated/core-cable-side-bend-strip-v1.png",
+      "frames": [
+        "start",
+        "bend",
+        "stand"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-forearm-plank-leg-lift",
+      "name": "Forearm Plank Leg Lift",
+      "type": "strip",
+      "file": "generated/core-forearm-plank-leg-lift-strip-v1.png",
+      "frames": [
+        "start",
+        "lift",
+        "switch"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-machine-glute-kickback",
+      "name": "Machine Glute Kickback",
+      "type": "strip",
+      "file": "generated/legs-machine-glute-kickback-strip-v1.png",
+      "frames": [
+        "start",
+        "kickback",
+        "return"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-single-leg-leg-extension",
+      "name": "Single-Leg Leg Extension",
+      "type": "strip",
+      "file": "generated/legs-single-leg-leg-extension-strip-v1.png",
+      "frames": [
+        "start",
+        "extend",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "neck-incline-dumbbell-shrug",
+      "name": "Incline Dumbbell Shrug",
+      "type": "strip",
+      "file": "generated/neck-incline-dumbbell-shrug-strip-v1.png",
+      "frames": [
+        "low",
+        "shrug",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-cable-rear-delt-fly",
+      "name": "Cable Rear-Delt Fly",
+      "type": "strip",
+      "file": "generated/shoulder-cable-rear-delt-fly-strip-v1.png",
+      "frames": [
+        "start",
+        "open",
+        "lower"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-dumbbell-l-raise",
+      "name": "Dumbbell L-Raise",
+      "type": "strip",
+      "file": "generated/shoulder-dumbbell-l-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "raise",
+        "hold"
+      ],
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-machine-dip",
+      "name": "Machine Dip",
+      "file": "generated/arms-machine-dip-strip-v1.png",
+      "frames": [
+        "top",
+        "bottom",
+        "press"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-machine-triceps-extension",
+      "name": "Machine Triceps Extension",
+      "file": "generated/arms-machine-triceps-extension-strip-v1.png",
+      "frames": [
+        "bent",
+        "extend",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-rope-triceps-pushdown",
+      "name": "Rope Triceps Pushdown",
+      "file": "generated/arms-rope-triceps-pushdown-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-reverse-grip-lat-pulldown",
+      "name": "Reverse-Grip Lat Pulldown",
+      "file": "generated/back-reverse-grip-lat-pulldown-strip-v1.png",
+      "frames": [
+        "stretch",
+        "pull",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-v-bar-seated-cable-row",
+      "name": "V-Bar Seated Cable Row",
+      "file": "generated/back-v-bar-seated-cable-row-strip-v1.png",
+      "frames": [
+        "stretch",
+        "row",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-trap-bar-deadlift",
+      "name": "Trap-Bar Deadlift",
+      "file": "generated/back-trap-bar-deadlift-strip-v2.png",
+      "frames": [
+        "start",
+        "stand",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-seated-dumbbell-lateral-raise",
+      "name": "Seated Dumbbell Lateral Raise",
+      "file": "generated/shoulder-seated-dumbbell-lateral-raise-strip-v2.png",
+      "frames": [
+        "start",
+        "raise",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-cable-upright-row",
+      "name": "Cable Upright Row",
+      "file": "generated/shoulder-cable-upright-row-strip-v2.png",
+      "frames": [
+        "start",
+        "pull",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-wide-stance-leg-press",
+      "name": "Wide-Stance Leg Press",
+      "file": "generated/legs-wide-stance-leg-press-strip-v2.png",
+      "frames": [
+        "bottom",
+        "press",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-glute-ham-raise",
+      "name": "Glute-Ham Raise",
+      "file": "generated/legs-glute-ham-raise-strip-v1.png",
+      "frames": [
+        "start",
+        "lower",
+        "raise"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-smith-machine-calf-raise",
+      "name": "Smith Machine Calf Raise",
+      "file": "generated/legs-smith-machine-calf-raise-strip-v1.png",
+      "frames": [
+        "low",
+        "raise",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-decline-sit-up",
+      "name": "Decline Sit-Up",
+      "file": "generated/core-decline-sit-up-strip-v1.png",
+      "frames": [
+        "down",
+        "up",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-captains-chair-knee-raise",
+      "name": "Captain's Chair Knee Raise",
+      "file": "generated/core-captains-chair-knee-raise-strip-v1.png",
+      "frames": [
+        "hang",
+        "raise",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-seated-cable-rotation",
+      "name": "Seated Cable Rotation",
+      "file": "generated/core-seated-cable-rotation-strip-v1.png",
+      "frames": [
+        "center",
+        "rotate",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-smith-machine-incline-bench-press",
+      "name": "Smith Machine Incline Bench Press",
+      "file": "generated/chest-smith-machine-incline-bench-press-strip-v1.png",
+      "frames": [
+        "start",
+        "lower",
+        "press"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-single-arm-machine-row",
+      "name": "Single-Arm Machine Row",
+      "file": "generated/back-single-arm-machine-row-strip-v1.png",
+      "frames": [
+        "reach",
+        "row",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-deficit-deadlift",
+      "name": "Deficit Deadlift",
+      "file": "generated/back-deficit-deadlift-strip-v1.png",
+      "frames": [
+        "start",
+        "stand",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-90-90-cable-external-rotation",
+      "name": "90/90 Cable External Rotation",
+      "file": "generated/shoulder-90-90-cable-external-rotation-strip-v1.png",
+      "frames": [
+        "inside",
+        "external-rotate",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-dumbbell-halo",
+      "name": "Dumbbell Halo",
+      "file": "generated/shoulder-dumbbell-halo-strip-v2.png",
+      "frames": [
+        "front",
+        "circle",
+        "front"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-cable-lying-triceps-extension",
+      "name": "Cable Lying Triceps Extension",
+      "file": "generated/arms-cable-lying-triceps-extension-strip-v1.png",
+      "frames": [
+        "bend",
+        "extend",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-seated-dumbbell-curl",
+      "name": "Seated Dumbbell Curl",
+      "file": "generated/arms-seated-dumbbell-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "curl",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-donkey-calf-raise",
+      "name": "Donkey Calf Raise",
+      "file": "generated/legs-donkey-calf-raise-strip-v1.png",
+      "frames": [
+        "low",
+        "raise",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-standing-leg-curl-machine",
+      "name": "Standing Leg Curl Machine",
+      "file": "generated/legs-standing-leg-curl-machine-strip-v1.png",
+      "frames": [
+        "start",
+        "curl",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-machine-hip-thrust",
+      "name": "Machine Hip Thrust",
+      "file": "generated/legs-machine-hip-thrust-strip-v1.png",
+      "frames": [
+        "bottom",
+        "extend",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-cable-russian-twist",
+      "name": "Cable Russian Twist",
+      "file": "generated/core-cable-russian-twist-strip-v1.png",
+      "frames": [
+        "center",
+        "rotate",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-dumbbell-russian-twist",
+      "name": "Dumbbell Russian Twist",
+      "file": "generated/core-dumbbell-russian-twist-strip-v1.png",
+      "frames": [
+        "center",
+        "rotate",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-smith-machine-decline-bench-press",
+      "name": "Smith Machine Decline Bench Press",
+      "file": "generated/chest-smith-machine-decline-bench-press-strip-v1.png",
+      "frames": [
+        "start",
+        "lower",
+        "press"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-single-arm-machine-press",
+      "name": "Single-Arm Machine Press",
+      "file": "generated/chest-single-arm-machine-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-close-grip-lat-pulldown",
+      "name": "Close-Grip Lat Pulldown",
+      "file": "generated/back-close-grip-lat-pulldown-strip-v1.png",
+      "frames": [
+        "long",
+        "pull",
+        "extend"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-seated-rope-cable-row",
+      "name": "Seated Rope Cable Row",
+      "file": "generated/back-seated-rope-cable-row-strip-v1.png",
+      "frames": [
+        "long",
+        "pull",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-seated-barbell-press",
+      "name": "Seated Barbell Press",
+      "file": "generated/shoulder-seated-barbell-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-single-arm-dumbbell-press",
+      "name": "Single-Arm Dumbbell Press",
+      "file": "generated/shoulder-single-arm-dumbbell-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-cable-preacher-curl",
+      "name": "Cable Preacher Curl",
+      "file": "generated/arms-cable-preacher-curl-strip-v1.png",
+      "frames": [
+        "long",
+        "curl",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-machine-biceps-curl",
+      "name": "Machine Biceps Curl",
+      "file": "generated/arms-machine-biceps-curl-strip-v1.png",
+      "frames": [
+        "long",
+        "curl",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-smith-machine-lunge",
+      "name": "Smith Machine Lunge",
+      "file": "generated/legs-smith-machine-lunge-strip-v1.png",
+      "frames": [
+        "stand",
+        "deep",
+        "up"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-smith-machine-romanian-deadlift",
+      "name": "Smith Machine Romanian Deadlift",
+      "file": "generated/legs-smith-machine-romanian-deadlift-strip-v1.png",
+      "frames": [
+        "stand",
+        "hinge",
+        "extend"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-cable-crunch-twist",
+      "name": "Cable Crunch Twist",
+      "file": "generated/core-cable-crunch-twist-strip-v2.png",
+      "frames": [
+        "start",
+        "diagonal",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-standing-cable-high-to-low-chop",
+      "name": "Standing Cable High-to-Low Chop",
+      "file": "generated/core-standing-cable-high-to-low-chop-strip-v1.png",
+      "frames": [
+        "high",
+        "diagonal",
+        "low"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-barbell-floor-press",
+      "name": "Barbell Floor Press",
+      "file": "generated/chest-barbell-floor-press-strip-v2.png",
+      "frames": [
+        "start",
+        "lower",
+        "press"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-cable-crossover",
+      "name": "Cable Crossover",
+      "file": "generated/chest-cable-crossover-strip-v1.png",
+      "frames": [
+        "open",
+        "crossover",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-single-arm-landmine-row",
+      "name": "Single-Arm Landmine Row",
+      "file": "generated/back-single-arm-landmine-row-strip-v1.png",
+      "frames": [
+        "reach",
+        "row",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-wide-grip-seated-cable-row",
+      "name": "Wide-Grip Seated Cable Row",
+      "file": "generated/back-wide-grip-seated-cable-row-strip-v1.png",
+      "frames": [
+        "reach",
+        "pull",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-behind-back-cable-lateral-raise",
+      "name": "Behind-Back Cable Lateral Raise",
+      "file": "generated/shoulder-behind-back-cable-lateral-raise-strip-v1.png",
+      "frames": [
+        "low",
+        "raise",
+        "hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-90-90-cable-internal-rotation",
+      "name": "90/90 Cable Internal Rotation",
+      "file": "generated/shoulder-90-90-cable-internal-rotation-strip-v2.png",
+      "frames": [
+        "open",
+        "rotate",
+        "inside"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-cross-body-cable-curl",
+      "name": "Cross-Body Cable Curl",
+      "file": "generated/arms-cross-body-cable-curl-strip-v1.png",
+      "frames": [
+        "long",
+        "curl",
+        "peak"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-rope-overhead-triceps-extension",
+      "name": "Rope Overhead Triceps Extension",
+      "file": "generated/arms-rope-overhead-triceps-extension-strip-v1.png",
+      "frames": [
+        "bent",
+        "extend",
+        "hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-landmine-squat",
+      "name": "Landmine Squat",
+      "file": "generated/legs-landmine-squat-strip-v1.png",
+      "frames": [
+        "stand",
+        "squat",
+        "stand"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-dumbbell-step-up",
+      "name": "Dumbbell Step-Up",
+      "file": "generated/legs-dumbbell-step-up-strip-v1.png",
+      "frames": [
+        "setup",
+        "step",
+        "stand"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-landmine-rainbow",
+      "name": "Landmine Rainbow",
+      "file": "generated/core-landmine-rainbow-strip-v1.png",
+      "frames": [
+        "left",
+        "center",
+        "right"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-standing-cable-low-to-high-chop",
+      "name": "Standing Cable Low-to-High Chop",
+      "file": "generated/core-standing-cable-low-to-high-chop-strip-v1.png",
+      "frames": [
+        "low",
+        "diagonal",
+        "high"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-single-arm-cable-fly",
+      "name": "Single-Arm Cable Fly",
+      "file": "generated/chest-single-arm-cable-fly-strip-v1.png",
+      "frames": [
+        "open",
+        "close",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-single-arm-machine-fly",
+      "name": "Single-Arm Machine Fly",
+      "file": "generated/chest-single-arm-machine-fly-strip-v1.png",
+      "frames": [
+        "open",
+        "close",
+        "hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-dumbbell-seal-row",
+      "name": "Dumbbell Seal Row",
+      "file": "generated/back-dumbbell-seal-row-strip-v1.png",
+      "frames": [
+        "long",
+        "pull",
+        "hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-smith-machine-row",
+      "name": "Smith Machine Row",
+      "file": "generated/back-smith-machine-row-strip-v1.png",
+      "frames": [
+        "long",
+        "pull",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-barbell-front-raise",
+      "name": "Barbell Front Raise",
+      "file": "generated/shoulder-barbell-front-raise-strip-v1.png",
+      "frames": [
+        "low",
+        "raise",
+        "hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-band-y-raise",
+      "name": "Band Y-Raise",
+      "file": "generated/shoulder-band-y-raise-strip-v1.png",
+      "frames": [
+        "low",
+        "raise",
+        "y"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-dumbbell-pjr-pullover",
+      "name": "Dumbbell PJR Pullover",
+      "file": "generated/arms-dumbbell-pjr-pullover-strip-v1.png",
+      "frames": [
+        "start",
+        "bend",
+        "extend"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-incline-cable-triceps-extension",
+      "name": "Incline Cable Triceps Extension",
+      "file": "generated/arms-incline-cable-triceps-extension-strip-v1.png",
+      "frames": [
+        "bend",
+        "extend",
+        "hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-smith-machine-split-squat",
+      "name": "Smith Machine Split Squat",
+      "file": "generated/legs-smith-machine-split-squat-strip-v1.png",
+      "frames": [
+        "stand",
+        "low",
+        "up"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-cable-front-squat",
+      "name": "Cable Front Squat",
+      "file": "generated/legs-cable-front-squat-strip-v1.png",
+      "frames": [
+        "stand",
+        "low",
+        "up"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-high-plank-knee-to-elbow",
+      "name": "High Plank Knee-to-Elbow",
+      "file": "generated/core-high-plank-knee-to-elbow-strip-v1.png",
+      "frames": [
+        "plank",
+        "knee",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-hanging-oblique-knee-raise",
+      "name": "Hanging Oblique Knee Raise",
+      "file": "generated/core-hanging-oblique-knee-raise-strip-v1.png",
+      "frames": [
+        "hang",
+        "diagonal",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-assisted-machine-dip",
+      "name": "Assisted Machine Chest Dip",
+      "file": "generated/chest-assisted-machine-dip-strip-v1.png",
+      "frames": [
+        "top",
+        "dip",
+        "press"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-clap-pushup",
+      "name": "Clap Push-Up",
+      "file": "generated/chest-clap-pushup-strip-v1.png",
+      "frames": [
+        "low",
+        "clap",
+        "land"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-archer-pullup",
+      "name": "Archer Pull-Up",
+      "file": "generated/back-archer-pullup-strip-v1.png",
+      "frames": [
+        "hang",
+        "side-pull",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-cable-kayak-row",
+      "name": "Cable Kayak Row",
+      "file": "generated/back-cable-kayak-row-strip-v1.png",
+      "frames": [
+        "start",
+        "pull",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-landmine-lateral-raise",
+      "name": "Landmine Lateral Raise",
+      "file": "generated/shoulder-landmine-lateral-raise-strip-v1.png",
+      "frames": [
+        "low",
+        "raise",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-dumbbell-cuban-press",
+      "name": "Dumbbell Cuban Press",
+      "file": "generated/shoulder-dumbbell-cuban-press-strip-v1.png",
+      "frames": [
+        "high-pull",
+        "external-rotate",
+        "press"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-band-hammer-curl",
+      "name": "Band Hammer Curl",
+      "file": "generated/arms-band-hammer-curl-strip-v1.png",
+      "frames": [
+        "long",
+        "curl",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-dumbbell-incline-triceps-extension",
+      "name": "Incline Dumbbell Triceps Extension",
+      "file": "generated/arms-dumbbell-incline-triceps-extension-strip-v1.png",
+      "frames": [
+        "start",
+        "bend",
+        "extend"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-cable-deadlift",
+      "name": "Cable Deadlift",
+      "file": "generated/legs-cable-deadlift-strip-v1.png",
+      "frames": [
+        "hinge",
+        "stand",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-glute-bridge-march",
+      "name": "Glute Bridge March",
+      "file": "generated/legs-glute-bridge-march-strip-v1.png",
+      "frames": [
+        "bridge",
+        "left-march",
+        "right-march"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-cable-standing-crunch",
+      "name": "Standing Cable Crunch",
+      "file": "generated/core-cable-standing-crunch-strip-v1.png",
+      "frames": [
+        "start",
+        "crunch",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-band-seated-twist",
+      "name": "Band Seated Twist",
+      "file": "generated/core-band-seated-twist-strip-v1.png",
+      "frames": [
+        "center",
+        "rotate",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-pseudo-planche-pushup",
+      "name": "Pseudo Planche Push-Up",
+      "file": "generated/chest-pseudo-planche-pushup-strip-v1.png",
+      "frames": [
+        "lean",
+        "lower",
+        "press"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-landmine-floor-press",
+      "name": "Landmine Floor Press",
+      "file": "generated/chest-landmine-floor-press-strip-v1.png",
+      "frames": [
+        "bottom",
+        "press",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-incline-dumbbell-row",
+      "name": "Incline Dumbbell Row",
+      "file": "generated/back-incline-dumbbell-row-strip-v1.png",
+      "frames": [
+        "hang",
+        "row",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-cable-high-row",
+      "name": "Cable High Row",
+      "file": "generated/back-cable-high-row-strip-v1.png",
+      "frames": [
+        "reach",
+        "row",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-prone-w-raise",
+      "name": "Prone W-Raise",
+      "file": "generated/shoulder-prone-w-raise-strip-v1.png",
+      "frames": [
+        "low",
+        "w-raise",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-leaning-dumbbell-lateral-raise",
+      "name": "Leaning Dumbbell Lateral Raise",
+      "file": "generated/shoulder-leaning-dumbbell-lateral-raise-strip-v1.png",
+      "frames": [
+        "low",
+        "raise",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-barbell-jm-press",
+      "name": "Barbell JM Press",
+      "file": "generated/arms-barbell-jm-press-strip-v1.png",
+      "frames": [
+        "top",
+        "bottom",
+        "press"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-dumbbell-waiter-curl",
+      "name": "Dumbbell Waiter Curl",
+      "file": "generated/arms-dumbbell-waiter-curl-strip-v1.png",
+      "frames": [
+        "low",
+        "curl",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-dumbbell-front-rack-reverse-lunge",
+      "name": "Dumbbell Front-Rack Reverse Lunge",
+      "file": "generated/legs-dumbbell-front-rack-reverse-lunge-strip-v1.png",
+      "frames": [
+        "stand",
+        "reverse-lunge",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-cable-lateral-lunge",
+      "name": "Cable Lateral Lunge",
+      "file": "generated/legs-cable-lateral-lunge-strip-v1.png",
+      "frames": [
+        "stand",
+        "side-lunge",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-plank-to-pushup",
+      "name": "Plank-to-Push-Up",
+      "file": "generated/core-plank-to-pushup-strip-v1.png",
+      "frames": [
+        "forearm",
+        "transition",
+        "high-plank"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-dumbbell-suitcase-deadlift",
+      "name": "Dumbbell Suitcase Deadlift",
+      "file": "generated/legs-dumbbell-suitcase-deadlift-strip-v1.png",
+      "frames": [
+        "bottom",
+        "stand",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-reverse-grip-bench-press",
+      "name": "Reverse-Grip Bench Press",
+      "file": "generated/chest-reverse-grip-bench-press-strip-v1.png",
+      "frames": [
+        "top",
+        "bottom",
+        "press"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-band-resisted-pushup",
+      "name": "Band-Resisted Push-Up",
+      "file": "generated/chest-band-resisted-pushup-strip-v1.png",
+      "frames": [
+        "top",
+        "bottom",
+        "press"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-sternum-pullup",
+      "name": "Sternum Pull-Up",
+      "file": "generated/back-sternum-pullup-strip-v2.png",
+      "frames": [
+        "hang",
+        "sternum",
+        "high"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-lying-cable-pullover",
+      "name": "Lying Cable Pullover",
+      "file": "generated/back-lying-cable-pullover-strip-v1.png",
+      "frames": [
+        "overhead",
+        "pull",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-cable-scarecrow",
+      "name": "Cable Scarecrow",
+      "file": "generated/shoulder-cable-scarecrow-strip-v1.png",
+      "frames": [
+        "start",
+        "rotate",
+        "goalpost"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-dumbbell-powell-raise",
+      "name": "Dumbbell Powell Raise",
+      "file": "generated/shoulder-dumbbell-powell-raise-strip-v1.png",
+      "frames": [
+        "low",
+        "raise",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-cable-drag-curl",
+      "name": "Cable Drag Curl",
+      "file": "generated/arms-cable-drag-curl-strip-v1.png",
+      "frames": [
+        "low",
+        "drag",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-dumbbell-rolling-triceps-extension",
+      "name": "Dumbbell Rolling Triceps Extension",
+      "file": "generated/arms-dumbbell-rolling-triceps-extension-strip-v1.png",
+      "frames": [
+        "top",
+        "roll",
+        "extend"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-cable-reverse-lunge",
+      "name": "Cable Reverse Lunge",
+      "file": "generated/legs-cable-reverse-lunge-strip-v1.png",
+      "frames": [
+        "stand",
+        "reverse-lunge",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-dumbbell-cossack-squat",
+      "name": "Dumbbell Cossack Squat",
+      "file": "generated/legs-dumbbell-cossack-squat-strip-v1.png",
+      "frames": [
+        "center",
+        "side-squat",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-kneeling-band-crunch",
+      "name": "Kneeling Band Crunch",
+      "file": "generated/core-kneeling-band-crunch-strip-v1.png",
+      "frames": [
+        "start",
+        "crunch",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-hollow-rock",
+      "name": "Hollow Rock",
+      "file": "generated/core-hollow-rock-strip-v1.png",
+      "frames": [
+        "start",
+        "rock",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-hindu-pushup",
+      "name": "Hindu Push-Up",
+      "file": "generated/chest-hindu-pushup-strip-v1.png",
+      "frames": [
+        "pike",
+        "sweep",
+        "press"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-spiderman-pushup",
+      "name": "Spiderman Push-Up",
+      "file": "generated/chest-spiderman-pushup-strip-v1.png",
+      "frames": [
+        "plank",
+        "knee",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-commando-pullup",
+      "name": "Commando Pull-Up",
+      "file": "generated/back-commando-pullup-strip-v1.png",
+      "frames": [
+        "hang",
+        "left",
+        "right"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-single-arm-cable-straight-arm-pulldown",
+      "name": "Single-Arm Cable Straight-Arm Pulldown",
+      "file": "generated/back-single-arm-cable-straight-arm-pulldown-strip-v1.png",
+      "frames": [
+        "reach",
+        "pull",
+        "finish"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-cable-cross-body-rear-delt-fly",
+      "name": "Cable Cross-Body Rear-Delt Fly",
+      "file": "generated/shoulder-cable-cross-body-rear-delt-fly-strip-v1.png",
+      "frames": [
+        "across",
+        "open",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-dumbbell-iron-cross",
+      "name": "Dumbbell Iron Cross",
+      "file": "generated/shoulder-dumbbell-iron-cross-strip-v1.png",
+      "frames": [
+        "start",
+        "raise",
+        "hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-cable-spider-curl",
+      "name": "Cable Spider Curl",
+      "file": "generated/arms-cable-spider-curl-strip-v1.png",
+      "frames": [
+        "long",
+        "curl",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-bodyweight-triceps-extension",
+      "name": "Bodyweight Triceps Extension",
+      "file": "generated/arms-bodyweight-triceps-extension-strip-v1.png",
+      "frames": [
+        "start",
+        "bend",
+        "extend"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-cyclist-squat",
+      "name": "Cyclist Squat",
+      "file": "generated/legs-cyclist-squat-strip-v1.png",
+      "frames": [
+        "stand",
+        "deep",
+        "rise"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-landmine-romanian-deadlift",
+      "name": "Landmine Romanian Deadlift",
+      "file": "generated/legs-landmine-romanian-deadlift-strip-v1.png",
+      "frames": [
+        "stand",
+        "hinge",
+        "extend"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-cable-pallof-rotation",
+      "name": "Cable Pallof Rotation",
+      "file": "generated/core-cable-pallof-rotation-strip-v1.png",
+      "frames": [
+        "center",
+        "rotate",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-oblique-v-up",
+      "name": "Oblique V-Up",
+      "file": "generated/core-oblique-v-up-strip-v1.png",
+      "frames": [
+        "side",
+        "v-up",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-decline-dumbbell-fly",
+      "name": "Decline Dumbbell Fly",
+      "file": "generated/chest-decline-dumbbell-fly-strip-v1.png",
+      "frames": [
+        "top",
+        "open",
+        "close"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-one-arm-pushup",
+      "name": "One-Arm Push-Up",
+      "file": "generated/chest-one-arm-pushup-strip-v1.png",
+      "frames": [
+        "top",
+        "lower",
+        "press"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-wide-grip-pullup",
+      "name": "Wide-Grip Pull-Up",
+      "file": "generated/back-wide-grip-pullup-strip-v1.png",
+      "frames": [
+        "hang",
+        "pull",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-kneeling-straight-arm-pulldown",
+      "name": "Kneeling Straight-Arm Pulldown",
+      "file": "generated/back-kneeling-straight-arm-pulldown-strip-v2.png",
+      "frames": [
+        "long",
+        "pull",
+        "low"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-dumbbell-around-the-world",
+      "name": "Dumbbell Around the World",
+      "file": "generated/shoulder-dumbbell-around-the-world-strip-v1.png",
+      "frames": [
+        "low",
+        "circle",
+        "overhead"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-dumbbell-upright-row",
+      "name": "Dumbbell Upright Row",
+      "file": "generated/shoulder-dumbbell-upright-row-strip-v1.png",
+      "frames": [
+        "low",
+        "pull",
+        "high"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-ez-bar-preacher-curl",
+      "name": "EZ-Bar Preacher Curl",
+      "file": "generated/arms-ez-bar-preacher-curl-strip-v1.png",
+      "frames": [
+        "long",
+        "curl",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-cable-incline-curl",
+      "name": "Cable Incline Curl",
+      "file": "generated/arms-cable-incline-curl-strip-v1.png",
+      "frames": [
+        "long",
+        "curl",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-landmine-reverse-lunge",
+      "name": "Landmine Reverse Lunge",
+      "file": "generated/legs-landmine-reverse-lunge-strip-v1.png",
+      "frames": [
+        "stand",
+        "step-back",
+        "lunge"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-heel-elevated-goblet-squat",
+      "name": "Heel-Elevated Goblet Squat",
+      "file": "generated/legs-heel-elevated-goblet-squat-strip-v1.png",
+      "frames": [
+        "stand",
+        "squat",
+        "deep"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-reverse-plank",
+      "name": "Reverse Plank",
+      "file": "generated/core-reverse-plank-strip-v1.png",
+      "frames": [
+        "sit",
+        "lift",
+        "hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "neck-prone-neck-extension",
+      "name": "Prone Neck Extension",
+      "file": "generated/neck-prone-neck-extension-strip-v1.png",
+      "frames": [
+        "down",
+        "neutral",
+        "lift"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-incline-cable-press",
+      "name": "Incline Cable Press",
+      "file": "generated/chest-incline-cable-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-underhand-seated-cable-row",
+      "name": "Underhand Seated Cable Row",
+      "file": "generated/back-underhand-seated-cable-row-strip-v1.png",
+      "frames": [
+        "long",
+        "pull",
+        "finish"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-band-pullover",
+      "name": "Band Pullover",
+      "file": "generated/back-band-pullover-strip-v2.png",
+      "frames": [
+        "long",
+        "arc",
+        "low"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-half-kneeling-landmine-press",
+      "name": "Half-Kneeling Landmine Press",
+      "file": "generated/shoulder-half-kneeling-landmine-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-band-front-raise",
+      "name": "Band Front Raise",
+      "file": "generated/shoulder-band-front-raise-strip-v1.png",
+      "frames": [
+        "low",
+        "raise",
+        "front"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-single-arm-dumbbell-preacher-curl",
+      "name": "Single-Arm Dumbbell Preacher Curl",
+      "file": "generated/arms-single-arm-dumbbell-preacher-curl-strip-v1.png",
+      "frames": [
+        "long",
+        "curl",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-dumbbell-cross-body-triceps-extension",
+      "name": "Dumbbell Cross-Body Triceps Extension",
+      "file": "generated/arms-dumbbell-cross-body-triceps-extension-strip-v3.png",
+      "frames": [
+        "top",
+        "diagonal",
+        "extend"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-barbell-hip-thrust",
+      "name": "Barbell Hip Thrust",
+      "file": "generated/legs-barbell-hip-thrust-strip-v1.png",
+      "frames": [
+        "low",
+        "drive",
+        "lockout"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-dumbbell-lateral-lunge",
+      "name": "Dumbbell Lateral Lunge",
+      "file": "generated/legs-dumbbell-lateral-lunge-strip-v1.png",
+      "frames": [
+        "stand",
+        "side-step",
+        "lunge"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-single-leg-wall-sit",
+      "name": "Single-Leg Wall Sit",
+      "file": "generated/legs-single-leg-wall-sit-strip-v1.png",
+      "frames": [
+        "stand",
+        "wall-sit",
+        "single-leg"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-long-lever-plank",
+      "name": "Long-Lever Plank",
+      "file": "generated/core-long-lever-plank-strip-v1.png",
+      "frames": [
+        "kneel",
+        "extend",
+        "hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "neck-side-lying-neck-lateral-flexion",
+      "name": "Side-Lying Neck Lateral Flexion",
+      "file": "generated/neck-side-lying-neck-lateral-flexion-strip-v1.png",
+      "frames": [
+        "down",
+        "line",
+        "lift"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-incline-machine-press",
+      "name": "Incline Machine Press",
+      "file": "generated/chest-incline-machine-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-decline-machine-press",
+      "name": "Decline Machine Press",
+      "file": "generated/chest-decline-machine-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "extend"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-neutral-grip-pullup",
+      "name": "Neutral-Grip Pull-Up",
+      "file": "generated/back-neutral-grip-pullup-strip-v1.png",
+      "frames": [
+        "hang",
+        "pull",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-gorilla-row",
+      "name": "Gorilla Row",
+      "file": "generated/back-gorilla-row-strip-v1.png",
+      "frames": [
+        "start",
+        "left-row",
+        "right-row"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-prone-t-raise",
+      "name": "Prone T-Raise",
+      "file": "generated/shoulder-prone-t-raise-strip-v1.png",
+      "frames": [
+        "low",
+        "raise",
+        "t-hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-seated-overhead-dumbbell-triceps-extension",
+      "name": "Seated Overhead Dumbbell Triceps Extension",
+      "file": "generated/arms-seated-overhead-dumbbell-triceps-extension-strip-v2.png",
+      "frames": [
+        "low",
+        "extend",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-barbell-reverse-wrist-curl",
+      "name": "Barbell Reverse Wrist Curl",
+      "file": "generated/arms-barbell-reverse-wrist-curl-strip-v1.png",
+      "frames": [
+        "down",
+        "lift",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-pendulum-squat",
+      "name": "Pendulum Squat",
+      "file": "generated/legs-pendulum-squat-strip-v1.png",
+      "frames": [
+        "top",
+        "descend",
+        "bottom"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-frog-pump",
+      "name": "Frog Pump",
+      "file": "generated/legs-frog-pump-strip-v1.png",
+      "frames": [
+        "low",
+        "drive",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-v-sit-hold",
+      "name": "V-Sit Hold",
+      "file": "generated/core-v-sit-hold-strip-v1.png",
+      "frames": [
+        "sit",
+        "lift",
+        "hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-plank-dumbbell-drag",
+      "name": "Plank Dumbbell Drag",
+      "file": "generated/core-plank-dumbbell-drag-strip-v1.png",
+      "frames": [
+        "left",
+        "drag",
+        "right"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "neck-seated-neck-rotation",
+      "name": "Seated Neck Rotation",
+      "file": "generated/neck-seated-neck-rotation-strip-v1.png",
+      "frames": [
+        "center",
+        "left",
+        "right"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-feet-elevated-inverted-row",
+      "name": "Feet-Elevated Inverted Row",
+      "file": "generated/back-feet-elevated-inverted-row-strip-v1.png",
+      "frames": [
+        "hang",
+        "pull",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-side-plank-crunch",
+      "name": "Side Plank Crunch",
+      "file": "generated/core-side-plank-crunch-strip-v1.png",
+      "frames": [
+        "long",
+        "crunch",
+        "extend"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-single-arm-dumbbell-fly",
+      "name": "Single-Arm Dumbbell Fly",
+      "file": "generated/chest-single-arm-dumbbell-fly-strip-v1.png",
+      "frames": [
+        "top",
+        "stretch",
+        "close"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-underhand-inverted-row",
+      "name": "Underhand Inverted Row",
+      "file": "generated/back-underhand-inverted-row-strip-v1.png",
+      "frames": [
+        "hang",
+        "pull",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-chest-supported-cable-row",
+      "name": "Chest-Supported Cable Row",
+      "file": "generated/back-chest-supported-cable-row-strip-v1.png",
+      "frames": [
+        "long",
+        "pull",
+        "finish"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-cable-shoulder-press",
+      "name": "Cable Shoulder Press",
+      "file": "generated/shoulder-cable-shoulder-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-plate-front-raise",
+      "name": "Plate Front Raise",
+      "file": "generated/shoulder-plate-front-raise-strip-v1.png",
+      "frames": [
+        "low",
+        "raise",
+        "shoulder-height"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-lying-cable-biceps-curl",
+      "name": "Lying Cable Biceps Curl",
+      "file": "generated/arms-lying-cable-biceps-curl-strip-v1.png",
+      "frames": [
+        "long",
+        "curl",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-leg-press-calf-raise",
+      "name": "Leg Press Calf Raise",
+      "file": "generated/legs-leg-press-calf-raise-strip-v1.png",
+      "frames": [
+        "low",
+        "press",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-barbell-standing-calf-raise",
+      "name": "Barbell Standing Calf Raise",
+      "file": "generated/legs-barbell-standing-calf-raise-strip-v1.png",
+      "frames": [
+        "stand",
+        "raise",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-single-leg-seated-calf-raise",
+      "name": "Single-Leg Seated Calf Raise",
+      "file": "generated/legs-single-leg-seated-calf-raise-strip-v1.png",
+      "frames": [
+        "low",
+        "raise",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-seated-knee-tuck",
+      "name": "Seated Knee Tuck",
+      "file": "generated/core-seated-knee-tuck-strip-v1.png",
+      "frames": [
+        "long",
+        "tuck",
+        "extend"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-tuck-l-sit-hold",
+      "name": "Tuck L-Sit Hold",
+      "file": "generated/core-tuck-l-sit-hold-strip-v1.png",
+      "frames": [
+        "seat",
+        "lift",
+        "hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "neck-prone-neck-rotation",
+      "name": "Prone Neck Rotation",
+      "file": "generated/neck-prone-neck-rotation-strip-v1.png",
+      "frames": [
+        "center",
+        "left",
+        "right"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-plate-bus-driver",
+      "name": "Plate Bus Driver",
+      "file": "generated/shoulder-plate-bus-driver-strip-v1.png",
+      "frames": [
+        "center",
+        "turn",
+        "opposite"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-band-overhead-press",
+      "name": "Band Overhead Press",
+      "file": "generated/shoulder-band-overhead-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-reverse-preacher-curl",
+      "name": "Reverse Preacher Curl",
+      "file": "generated/arms-reverse-preacher-curl-strip-v1.png",
+      "frames": [
+        "low",
+        "curl",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-wrist-roller",
+      "name": "Wrist Roller",
+      "file": "generated/arms-wrist-roller-strip-v1.png",
+      "frames": [
+        "start",
+        "roll",
+        "raised"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-sled-push",
+      "name": "Sled Push",
+      "file": "generated/legs-sled-push-strip-v1.png",
+      "frames": [
+        "start",
+        "push",
+        "continue"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-sled-drag",
+      "name": "Backward Sled Drag",
+      "file": "generated/legs-sled-drag-strip-v1.png",
+      "frames": [
+        "start",
+        "pull",
+        "continue"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-barbell-step-up",
+      "name": "Barbell Step-Up",
+      "file": "generated/legs-barbell-step-up-strip-v1.png",
+      "frames": [
+        "start",
+        "step",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-barbell-overhead-squat",
+      "name": "Barbell Overhead Squat",
+      "file": "generated/legs-barbell-overhead-squat-strip-v1.png",
+      "frames": [
+        "stand",
+        "descend",
+        "bottom"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-hanging-toes-to-bar",
+      "name": "Hanging Toes-to-Bar",
+      "file": "generated/core-hanging-toes-to-bar-strip-v1.png",
+      "frames": [
+        "hang",
+        "raise",
+        "bar"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-captains-chair-straight-leg-raise",
+      "name": "Captains Chair Straight Leg Raise",
+      "file": "generated/core-captains-chair-straight-leg-raise-strip-v1.png",
+      "frames": [
+        "hang",
+        "raise",
+        "hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-crab-toe-touch",
+      "name": "Crab Toe Touch",
+      "file": "generated/core-crab-toe-touch-strip-v1.png",
+      "frames": [
+        "support",
+        "right",
+        "left"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-stir-the-pot",
+      "name": "Stir the Pot",
+      "file": "generated/core-stir-the-pot-strip-v1.png",
+      "frames": [
+        "plank",
+        "circle",
+        "opposite"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-barbell-clean-pull",
+      "name": "Barbell Clean Pull",
+      "file": "generated/back-barbell-clean-pull-strip-v1.png",
+      "frames": [
+        "start",
+        "pull",
+        "high"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-barbell-rollout",
+      "name": "Barbell Rollout",
+      "file": "generated/core-barbell-rollout-strip-v1.png",
+      "frames": [
+        "start",
+        "roll",
+        "long"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-cable-resisted-dead-bug",
+      "name": "Cable-Resisted Dead Bug",
+      "file": "generated/core-cable-resisted-dead-bug-strip-v1.png",
+      "frames": [
+        "start",
+        "extend",
+        "alternate"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-stability-ball-pike",
+      "name": "Stability Ball Pike",
+      "file": "generated/core-stability-ball-pike-strip-v1.png",
+      "frames": [
+        "plank",
+        "draw-in",
+        "pike"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-stability-ball-rollout",
+      "name": "Stability Ball Rollout",
+      "file": "generated/core-stability-ball-rollout-strip-v1.png",
+      "frames": [
+        "start",
+        "roll",
+        "long"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-stability-ball-hamstring-curl",
+      "name": "Stability Ball Hamstring Curl",
+      "file": "generated/legs-stability-ball-hamstring-curl-strip-v1.png",
+      "frames": [
+        "bridge",
+        "curl",
+        "close"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-barbell-hack-squat",
+      "name": "Barbell Hack Squat",
+      "file": "generated/legs-barbell-hack-squat-strip-v1.png",
+      "frames": [
+        "stand",
+        "lower",
+        "bottom"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-dumbbell-thruster",
+      "name": "Dumbbell Thruster",
+      "file": "generated/legs-dumbbell-thruster-strip-v1.png",
+      "frames": [
+        "rack",
+        "squat",
+        "press"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-barbell-thruster",
+      "name": "Barbell Thruster",
+      "file": "generated/legs-barbell-thruster-strip-v1.png",
+      "frames": [
+        "rack",
+        "squat",
+        "press"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-barbell-push-jerk",
+      "name": "Barbell Push Jerk",
+      "file": "generated/shoulder-barbell-push-jerk-strip-v1.png",
+      "frames": [
+        "rack",
+        "dip",
+        "catch"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-prone-i-raise",
+      "name": "Prone I-Raise",
+      "file": "generated/shoulder-prone-i-raise-strip-v1.png",
+      "frames": [
+        "hang",
+        "raise",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-sots-press",
+      "name": "Sots Press",
+      "file": "generated/shoulder-sots-press-strip-v1.png",
+      "frames": [
+        "squat",
+        "press",
+        "lockout"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-svend-press",
+      "name": "Svend Press",
+      "file": "generated/chest-svend-press-strip-v1.png",
+      "frames": [
+        "chest",
+        "press",
+        "extend"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-two-arm-dumbbell-row",
+      "name": "Two-Arm Dumbbell Row",
+      "file": "generated/back-two-arm-dumbbell-row-strip-v1.png",
+      "frames": [
+        "hang",
+        "row",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-dumbbell-shrug",
+      "name": "Dumbbell Shrug",
+      "file": "generated/back-dumbbell-shrug-strip-v1.png",
+      "frames": [
+        "low",
+        "shrug",
+        "lower"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-machine-low-row",
+      "name": "Machine Low Row",
+      "file": "generated/back-machine-low-row-strip-v1.png",
+      "frames": [
+        "stretch",
+        "row",
+        "squeeze"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-bradford-press",
+      "name": "Bradford Press",
+      "file": "generated/shoulder-bradford-press-strip-v1.png",
+      "frames": [
+        "front",
+        "over",
+        "behind"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-barbell-z-press",
+      "name": "Barbell Z-Press",
+      "file": "generated/shoulder-barbell-z-press-strip-v1.png",
+      "frames": [
+        "rack",
+        "press",
+        "lockout"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-single-leg-hamstring-curl-machine",
+      "name": "Single-Leg Hamstring Curl Machine",
+      "file": "generated/legs-single-leg-hamstring-curl-machine-strip-v1.png",
+      "frames": [
+        "long",
+        "curl",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-box-jump",
+      "name": "Box Jump",
+      "file": "generated/legs-box-jump-strip-v1.png",
+      "frames": [
+        "load",
+        "jump",
+        "land"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-band-squat",
+      "name": "Band Squat",
+      "file": "generated/legs-band-squat-strip-v1.png",
+      "frames": [
+        "stand",
+        "squat",
+        "rise"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-cable-reverse-crunch",
+      "name": "Cable Reverse Crunch",
+      "file": "generated/core-cable-reverse-crunch-strip-v1.png",
+      "frames": [
+        "start",
+        "curl",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-bear-plank-kick-through",
+      "name": "Bear Plank Kick-Through",
+      "file": "generated/core-bear-plank-kick-through-strip-v2.png",
+      "frames": [
+        "bear",
+        "kick-through",
+        "opposite"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-plank-to-side-plank",
+      "name": "Plank to Side Plank",
+      "file": "generated/core-plank-to-side-plank-strip-v1.png",
+      "frames": [
+        "plank",
+        "rotate",
+        "side"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-cable-judo-flip",
+      "name": "Cable Judo Flip",
+      "file": "generated/core-cable-judo-flip-strip-v1.png",
+      "frames": [
+        "high",
+        "rotate",
+        "low"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-cable-seated-twist",
+      "name": "Cable Seated Twist",
+      "file": "generated/core-cable-seated-twist-strip-v1.png",
+      "frames": [
+        "start",
+        "twist",
+        "end"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-band-standing-twisting-crunch",
+      "name": "Band Standing Twisting Crunch",
+      "file": "generated/core-band-standing-twisting-crunch-strip-v1.png",
+      "frames": [
+        "start",
+        "crunch",
+        "low"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-band-kneeling-twisting-crunch",
+      "name": "Band Kneeling Twisting Crunch",
+      "file": "generated/core-band-kneeling-twisting-crunch-strip-v1.png",
+      "frames": [
+        "kneel",
+        "twist",
+        "low"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-band-pull-through",
+      "name": "Band Pull-Through",
+      "file": "generated/legs-band-pull-through-strip-v1.png",
+      "frames": [
+        "hinge",
+        "stand",
+        "finish"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-barbell-jump-squat",
+      "name": "Barbell Jump Squat",
+      "file": "generated/legs-barbell-jump-squat-strip-v1.png",
+      "frames": [
+        "rack",
+        "squat",
+        "jump"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-cable-standing-hip-extension",
+      "name": "Cable Standing Hip Extension",
+      "file": "generated/legs-cable-standing-hip-extension-strip-v1.png",
+      "frames": [
+        "stand",
+        "extend",
+        "finish"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-band-assisted-pullup",
+      "name": "Band-Assisted Pull-Up",
+      "file": "generated/back-band-assisted-pullup-strip-v1.png",
+      "frames": [
+        "hang",
+        "pull",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-band-one-arm-twisting-seated-row",
+      "name": "Band One-Arm Twisting Seated Row",
+      "file": "generated/back-band-one-arm-twisting-seated-row-strip-v1.png",
+      "frames": [
+        "long",
+        "row",
+        "twist"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-cable-seated-chest-press",
+      "name": "Cable Seated Chest Press",
+      "file": "generated/chest-cable-seated-chest-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "finish"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-band-reverse-fly",
+      "name": "Band Reverse Fly",
+      "file": "generated/shoulder-band-reverse-fly-strip-v2.png",
+      "frames": [
+        "hang",
+        "raise",
+        "top"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-cable-rope-lying-triceps-extension",
+      "name": "Cable Rope Lying Triceps Extension",
+      "file": "generated/arms-cable-rope-lying-triceps-extension-strip-v1.png",
+      "frames": [
+        "bend",
+        "extend",
+        "finish"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-band-one-arm-twisting-chest-press",
+      "name": "Band One-Arm Twisting Chest Press",
+      "file": "generated/chest-band-one-arm-twisting-chest-press-strip-v1.png",
+      "frames": [
+        "start",
+        "rotate",
+        "press"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-band-twisting-overhead-press",
+      "name": "Band Twisting Overhead Press",
+      "file": "generated/shoulder-band-twisting-overhead-press-strip-v1.png",
+      "frames": [
+        "rack",
+        "press",
+        "overhead"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-band-kneeling-one-arm-pulldown",
+      "name": "Band Kneeling One-Arm Pulldown",
+      "file": "generated/back-band-kneeling-one-arm-pulldown-strip-v1.png",
+      "frames": [
+        "reach",
+        "pull",
+        "finish"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-band-shrug",
+      "name": "Band Shrug",
+      "file": "generated/back-band-shrug-strip-v2.png",
+      "frames": [
+        "low",
+        "shrug",
+        "hold"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-band-step-up",
+      "name": "Band Step-Up",
+      "file": "generated/legs-band-step-up-strip-v1.png",
+      "frames": [
+        "floor",
+        "step",
+        "stand"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-band-single-leg-split-squat",
+      "name": "Band Single-Leg Split Squat",
+      "file": "generated/legs-band-single-leg-split-squat-strip-v1.png",
+      "frames": [
+        "start",
+        "lower",
+        "stand"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-band-bent-over-hip-extension",
+      "name": "Band Bent-Over Hip Extension",
+      "file": "generated/legs-band-bent-over-hip-extension-strip-v2.png",
+      "frames": [
+        "hinge",
+        "extend",
+        "finish"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-band-vertical-pallof-press",
+      "name": "Band Vertical Pallof Press",
+      "file": "generated/core-band-vertical-pallof-press-strip-v1.png",
+      "frames": [
+        "chest",
+        "raise",
+        "overhead"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-band-bicycle-crunch",
+      "name": "Band Bicycle Crunch",
+      "file": "generated/core-band-bicycle-crunch-strip-v2.png",
+      "frames": [
+        "start",
+        "twist",
+        "switch"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-cable-twist-up-down",
+      "name": "Cable Twist Up-Down",
+      "file": "generated/core-cable-twist-up-down-strip-v2.png",
+      "frames": [
+        "high",
+        "middle",
+        "low"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-cable-palm-rotational-row",
+      "name": "Cable Palm Rotational Row",
+      "file": "generated/back-cable-palm-rotational-row-strip-v2.png",
+      "frames": [
+        "reach",
+        "rotate",
+        "row"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-cable-decline-one-arm-press",
+      "name": "Cable Decline One-Arm Press",
+      "file": "generated/chest-cable-decline-one-arm-press-strip-v1.png",
+      "frames": [
+        "start",
+        "press",
+        "finish"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-front-plank-with-twist",
+      "name": "Front Plank With Twist",
+      "file": "generated/core-front-plank-with-twist-strip-v2.png",
+      "frames": [
+        "plank",
+        "twist",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-lunge-with-twist",
+      "name": "Lunge With Twist",
+      "file": "generated/core-lunge-with-twist-strip-v1.png",
+      "frames": [
+        "stand",
+        "lunge",
+        "twist"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-hanging-straight-twisting-leg-hip-raise",
+      "name": "Hanging Straight Twisting Leg Hip Raise",
+      "file": "generated/core-hanging-straight-twisting-leg-hip-raise-strip-v1.png",
+      "frames": [
+        "hang",
+        "raise",
+        "twist"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-band-alternating-v-up",
+      "name": "Band Alternating V-Up",
+      "file": "generated/core-band-alternating-v-up-strip-v1.png",
+      "frames": [
+        "start",
+        "right",
+        "left"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-band-assisted-wheel-rollout",
+      "name": "Band-Assisted Wheel Rollout",
+      "file": "generated/core-band-assisted-wheel-rollout-strip-v2.png",
+      "frames": [
+        "kneel",
+        "roll",
+        "extend"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-band-squat-row",
+      "name": "Band Squat Row",
+      "file": "generated/legs-band-squat-row-strip-v1.png",
+      "frames": [
+        "stand",
+        "squat",
+        "row"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-cable-standing-twist-row-vbar",
+      "name": "Cable Standing Twist Row (V-Bar)",
+      "file": "generated/back-cable-standing-twist-row-vbar-strip-v1.png",
+      "frames": [
+        "reach",
+        "rotate",
+        "row"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-cable-twisting-pull",
+      "name": "Cable Twisting Pull",
+      "file": "generated/back-cable-twisting-pull-strip-v1.png",
+      "frames": [
+        "reach",
+        "pull",
+        "turn"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-cable-squat-row-rope",
+      "name": "Cable Squat Row (Rope)",
+      "file": "generated/back-cable-squat-row-rope-strip-v1.png",
+      "frames": [
+        "reach",
+        "squat",
+        "row"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-dumbbell-contralateral-forward-lunge",
+      "name": "Dumbbell Contralateral Forward Lunge",
+      "file": "generated/legs-dumbbell-contralateral-forward-lunge-strip-v2.png",
+      "frames": [
+        "stand",
+        "lunge",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-dumbbell-alternate-side-press",
+      "name": "Dumbbell Alternate Side Press",
+      "file": "generated/shoulder-dumbbell-alternate-side-press-strip-v1.png",
+      "frames": [
+        "start",
+        "right",
+        "left"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-barbell-side-bend",
+      "name": "Barbell Side Bend",
+      "file": "generated/core-barbell-side-bend-strip-v1.png",
+      "frames": [
+        "center",
+        "left",
+        "right"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "arms-band-alternating-biceps-curl",
+      "name": "Band Alternating Biceps Curl",
+      "file": "generated/arms-band-alternating-biceps-curl-strip-v1.png",
+      "frames": [
+        "start",
+        "right",
+        "left"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-band-close-grip-pulldown",
+      "name": "Band Close-Grip Pulldown",
+      "file": "generated/back-band-close-grip-pulldown-strip-v1.png",
+      "frames": [
+        "long",
+        "pull",
+        "low"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "back-dumbbell-palm-rotational-bent-over-row",
+      "name": "Dumbbell Palm Rotational Bent-Over Row",
+      "file": "generated/back-dumbbell-palm-rotational-bent-over-row-strip-v1.png",
+      "frames": [
+        "long",
+        "row",
+        "rotate"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "chest-dumbbell-decline-twist-fly",
+      "name": "Dumbbell Decline Twist Fly",
+      "file": "generated/chest-dumbbell-decline-twist-fly-strip-v1.png",
+      "frames": [
+        "top",
+        "open",
+        "close"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-band-jack-knife-sit-up",
+      "name": "Band Jack Knife Sit-Up",
+      "file": "generated/core-band-jack-knife-sit-up-strip-v1.png",
+      "frames": [
+        "start",
+        "raise",
+        "v-sit"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-barbell-standing-twist",
+      "name": "Barbell Standing Twist",
+      "file": "generated/core-barbell-standing-twist-strip-v1.png",
+      "frames": [
+        "center",
+        "left",
+        "right"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-cable-russian-twists-on-stability-ball",
+      "name": "Cable Russian Twists On Stability Ball",
+      "file": "generated/core-cable-russian-twists-on-stability-ball-strip-v1.png",
+      "frames": [
+        "start",
+        "twist",
+        "return"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "core-twisted-leg-raise",
+      "name": "Twisted Leg Raise",
+      "file": "generated/core-twisted-leg-raise-strip-v1.png",
+      "frames": [
+        "low",
+        "raise",
+        "twist"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-band-lying-hip-internal-rotation",
+      "name": "Band Lying Hip Internal Rotation",
+      "file": "generated/legs-band-lying-hip-internal-rotation-strip-v1.png",
+      "frames": [
+        "start",
+        "left",
+        "right"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-band-stiff-leg-deadlift",
+      "name": "Band Stiff-Leg Deadlift",
+      "file": "generated/legs-band-stiff-leg-deadlift-strip-v1.png",
+      "frames": [
+        "stand",
+        "hinge",
+        "up"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "legs-smith-hack-squat",
+      "name": "Smith Hack Squat",
+      "file": "generated/legs-smith-hack-squat-strip-v1.png",
+      "frames": [
+        "stand",
+        "deep",
+        "up"
+      ],
+      "type": "strip",
+      "status": "generated"
+    },
+    {
+      "exerciseId": "shoulder-cable-alternate-shoulder-press",
+      "name": "Cable Alternate Shoulder Press",
+      "file": "generated/shoulder-cable-alternate-shoulder-press-strip-v1.png",
+      "frames": [
+        "start",
+        "right",
+        "left"
+      ],
+      "type": "strip",
+      "status": "generated"
+    }
+  ]
+}

@@ -3,6 +3,8 @@ import { SUBMUSCLE_ID_TO_LABEL, SUBMUSCLE_TO_PARENT } from './muscleMap';
 
 const clamp01 = (value) => Math.max(0, Math.min(1, value));
 
+const RECOVERY_DECAY_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
+
 const makeProfile = (entries) => {
   const total = entries.reduce((sum, entry) => sum + entry.share, 0) || 1;
   return entries.map((entry) => ({
@@ -309,9 +311,34 @@ const EXERCISE_ACTIVATION_MAP = {
   'neck-extension': makeProfile([{ subMuscleId: 'neck', share: 1 }]),
 };
 
-const buildDefaultProfile = (exercise) => makeProfile([
-  { subMuscleId: exercise.subMuscleId, share: 1 },
-]);
+const buildDefaultProfile = (exercise) => {
+  const subMuscleId = typeof exercise?.subMuscleId === 'string'
+    ? exercise.subMuscleId.trim()
+    : '';
+
+  if (!subMuscleId || !SUBMUSCLE_TO_PARENT[subMuscleId]) return [];
+
+  return makeProfile([
+    { subMuscleId, share: 1 },
+  ]);
+};
+
+const buildExerciseNameLookup = (workoutExercises) => {
+  const exercisesByName = new Map();
+  const addExercise = (exercise) => {
+    const name = typeof exercise?.name === 'string' ? exercise.name : '';
+    if (!name || exercisesByName.has(name)) return;
+    exercisesByName.set(name, exercise);
+  };
+
+  // The session snapshot is authoritative for custom exercises. Keeping the
+  // first occurrence makes duplicate names deterministic while the DB fallback
+  // preserves reports for legacy history entries that only stored log names.
+  (Array.isArray(workoutExercises) ? workoutExercises : []).forEach(addExercise);
+  EXERCISE_DB.forEach(addExercise);
+
+  return exercisesByName;
+};
 
 const isLoggedSet = (set) => {
   const reps = parseInt(set?.reps, 10);
@@ -346,13 +373,14 @@ export const getExerciseActivationProfile = (exercise) => {
   return EXERCISE_ACTIVATION_MAP[exercise.id] || buildDefaultProfile(exercise);
 };
 
-export const calculateWorkoutHeatmap = (workoutLogs) => {
+export const calculateWorkoutHeatmap = (workoutLogs, workoutExercises = []) => {
   const subMuscleLoad = {};
   const muscleLoad = {};
   const exerciseReports = [];
+  const exercisesByName = buildExerciseNameLookup(workoutExercises);
 
   Object.entries(workoutLogs || {}).forEach(([exerciseName, sets]) => {
-    const exercise = EXERCISE_DB.find((entry) => entry.name === exerciseName);
+    const exercise = exercisesByName.get(exerciseName);
     if (!exercise) return;
 
     const validSets = (sets || []).filter(isLoggedSet);
@@ -360,6 +388,7 @@ export const calculateWorkoutHeatmap = (workoutLogs) => {
     if (totalLoad <= 0) return;
 
     const activationProfile = getExerciseActivationProfile(exercise);
+    if (activationProfile.length === 0) return;
 
     activationProfile.forEach((target) => {
       const targetLoad = totalLoad * target.share;
@@ -435,3 +464,74 @@ export const mergeWorkoutReports = (reports) => {
     muscleIntensity: normalizeMap(muscleLoad),
   };
 };
+
+const toTimestamp = (value) => {
+  if (Number.isFinite(value)) return value;
+  if (typeof value !== 'string' || !value.trim()) return null;
+  const parsed = Date.parse(value);
+  return Number.isFinite(parsed) ? parsed : null;
+};
+
+const getReportMuscleIntensity = (report) => {
+  const storedIntensity = Object.entries(report?.muscleIntensity || {}).reduce((result, [muscle, value]) => {
+    const intensity = Number(value);
+    if (muscle && Number.isFinite(intensity) && intensity > 0) {
+      result[muscle] = clamp01(intensity);
+    }
+    return result;
+  }, {});
+
+  if (Object.keys(storedIntensity).length > 0) return storedIntensity;
+
+  const validMuscleLoad = Object.entries(report?.muscleLoad || {}).reduce((result, [muscle, value]) => {
+    const load = Number(value);
+    if (muscle && Number.isFinite(load) && load > 0) result[muscle] = load;
+    return result;
+  }, {});
+  return normalizeMap(validMuscleLoad);
+};
+
+const getRecoveryDecay = (ageMs) => {
+  if (ageMs >= RECOVERY_DECAY_WINDOW_MS) return 0;
+
+  // Recovery is deliberately conservative: workload starts at full strength,
+  // then follows a smooth quadratic fade (about 0.33 after 72 hours) and is
+  // treated as recovered after seven days. Unlike normalizeMap, this leaves
+  // absolute age visible when an older session is the only remaining load.
+  const remainingWindow = 1 - clamp01(Math.max(0, ageMs) / RECOVERY_DECAY_WINDOW_MS);
+  return remainingWindow * remainingWindow;
+};
+
+export const aggregateRecoveryIntensity = (completedSessions, now = Date.now()) => {
+  const muscleIntensity = {};
+  let usableReportCount = 0;
+  const referenceTime = Number.isFinite(now) ? now : Date.now();
+
+  (Array.isArray(completedSessions) ? completedSessions : []).forEach((session) => {
+    const report = session?.report;
+    const finishedAt = [session?.finishedAt, session?.endTime, report?.finishedAt]
+      .map(toTimestamp)
+      .find((timestamp) => timestamp !== null) ?? null;
+    const reportIntensity = getReportMuscleIntensity(report);
+
+    if (finishedAt === null || Object.keys(reportIntensity).length === 0) return;
+    usableReportCount += 1;
+
+    const decay = getRecoveryDecay(Math.max(0, referenceTime - finishedAt));
+    if (decay <= 0) return;
+
+    Object.entries(reportIntensity).forEach(([muscle, intensity]) => {
+      muscleIntensity[muscle] = clamp01((muscleIntensity[muscle] || 0) + (intensity * decay));
+    });
+  });
+
+  return {
+    muscleIntensity,
+    hasUsableTimestampedReports: usableReportCount > 0,
+    usableReportCount,
+  };
+};
+
+// Keep the helper available through the established report-aggregation seam
+// without changing the persisted report format or Stats' normal merge result.
+mergeWorkoutReports.aggregateRecoveryIntensity = aggregateRecoveryIntensity;

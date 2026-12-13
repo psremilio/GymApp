@@ -3,6 +3,14 @@ import { StyleSheet, Text, View } from 'react-native';
 import { COLORS } from '../logic/theme';
 import Card from './Card';
 
+const WEEKDAY_LABELS = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
+
+const getRelativeDayLabel = (daysAgo, weekday) => {
+  if (daysAgo === 0) return 'Heute';
+  if (daysAgo === 1) return 'Gestern';
+  return weekday;
+};
+
 const WeeklySummaryChart = ({ log, goals }) => {
   const weekData = useMemo(() => {
     const days = Array(7).fill(0).map(() => ({ p: 0, c: 0, f: 0, kcal: 0 }));
@@ -25,30 +33,59 @@ const WeeklySummaryChart = ({ log, goals }) => {
     return days;
   }, [log]);
 
-  const maxKcal = Math.max(goals.kcal, ...weekData.map((day) => day.kcal));
+  const dayLabels = useMemo(() => {
+    const todayIndex = new Date().getDay();
+    return weekData.map((_, index) => {
+      const daysAgo = 6 - index;
+      const weekday = WEEKDAY_LABELS[(todayIndex + 7 - daysAgo) % 7];
+      return {
+        shortLabel: weekday,
+        accessibilityLabel: getRelativeDayLabel(daysAgo, weekday),
+      };
+    });
+  }, [weekData]);
+
+  const goalKcal = Number(goals.kcal) || 0;
+  const maxKcal = Math.max(goalKcal, ...weekData.map((day) => day.kcal), 1);
+  const weeklyKcal = Math.round(weekData.reduce((sum, day) => sum + (day.kcal || 0), 0));
+  const chartAccessibilityLabel = `Wochenübersicht Ernährung: ${weeklyKcal} kcal in den letzten 7 Tagen. Tagesziel ${goalKcal} kcal.`;
 
   return (
     <Card style={styles.card}>
-      <View style={styles.header}>
+      <View
+        style={styles.header}
+        accessible
+        accessibilityLabel={chartAccessibilityLabel}
+      >
         <View>
-          <Text style={styles.cardTitle}>Wochenuebersicht</Text>
+          <Text style={styles.cardTitle}>Wochenübersicht</Text>
           <Text style={styles.cardText}>Kalorien der letzten 7 Tage im Vergleich zu deinem Ziel.</Text>
         </View>
         <View style={styles.goalBadge}>
-          <Text style={styles.goalBadgeText}>{goals.kcal} kcal</Text>
+          <Text style={styles.goalBadgeText}>{goalKcal} kcal</Text>
         </View>
       </View>
 
       <View style={styles.chartRow}>
-        {weekData.map((day, i) => (
-          <View key={i} style={styles.barWrap}>
-            <View style={styles.barTrack}>
-              <View style={[styles.barFill, { height: `${(day.kcal / maxKcal) * 100}%` }]} />
+        {weekData.map((day, i) => {
+          const kcal = Math.round(day.kcal || 0);
+          const progressPercent = Math.round(((day.kcal || 0) / maxKcal) * 100);
+          const dayAccessibilityLabel = `${dayLabels[i].accessibilityLabel}: ${kcal} kcal von ${goalKcal} kcal Tagesziel.`;
+          return (
+            <View
+              key={i}
+              style={styles.barWrap}
+              accessible
+              accessibilityLabel={dayAccessibilityLabel}
+            >
+              <View style={styles.barTrack}>
+                <View style={[styles.barFill, { height: `${progressPercent}%` }]} />
+              </View>
+              <Text style={styles.dayLabel}>{dayLabels[i].shortLabel}</Text>
+              <Text style={styles.dayValue}>{kcal}</Text>
             </View>
-            <Text style={styles.dayLabel}>{['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'][(new Date().getDay() + 7 - (6 - i)) % 7]}</Text>
-            <Text style={styles.dayValue}>{Math.round(day.kcal)}</Text>
-          </View>
-        ))}
+          );
+        })}
       </View>
     </Card>
   );
@@ -114,13 +151,13 @@ const styles = StyleSheet.create({
     alignSelf: 'flex-end',
   },
   dayLabel: {
-    fontSize: 10,
+    fontSize: 11,
     color: COLORS.textSec,
     marginTop: 6,
     fontWeight: '700',
   },
   dayValue: {
-    fontSize: 10,
+    fontSize: 11,
     color: COLORS.textMuted,
     marginTop: 2,
   },

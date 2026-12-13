@@ -1,54 +1,2662 @@
 {
-  "chest-bench": ["Bench Press", "Barbell Bench Press"],
-  "chest-incline-dumbbell": ["Incline Dumbbell Bench Press", "Incline Dumbbell Press"],
-  "chest-cable-fly": ["Cable Fly", "Cable Flyes"],
-  "chest-dips": ["Dips", "Chest Dip"],
-  "chest-machine-press": ["Chest Press", "Machine Chest Press"],
-  "chest-incline-press": ["Incline Bench Press", "Incline Chest Press"],
-  "chest-decline-press": ["Decline Bench Press", "Decline Press"],
-  "chest-low-cable-fly": ["Low Cable Fly", "Cable Fly"],
-  "chest-pushups": ["Push Up", "Push-Up"],
-  "back-deadlift": ["Deadlift", "Barbell Deadlift"],
-  "back-lat-pulldown": ["Lat Pulldown", "Pull Down"],
-  "back-row-barbell": ["Barbell Row", "Bent Over Barbell Row"],
-  "back-row-seated": ["Seated Cable Row", "Seated Row"],
-  "back-straight-arm": ["Straight Arm Lat Pulldown", "Straight-Arm Pulldown"],
-  "back-shrugs": ["Dumbbell Shrug", "Shrug"],
-  "back-pullups": ["Pull Up", "Pull-Up"],
-  "shoulder-lateral-raise": ["Lateral Raise", "Dumbbell Lateral Raise"],
-  "shoulder-face-pull": ["Face Pull", "Face Pulls"],
-  "shoulder-reverse-fly": ["Reverse Fly", "Reverse Flyes"],
-  "shoulder-front-raise": ["Front Raise", "Dumbbell Front Raise"],
-  "shoulder-handstand-pushup": ["Handstand Push Up", "Handstand Push-Up"],
-  "arms-pushdown": ["Triceps Pushdown", "Triceps Push Down"],
-  "arms-hammer-curl": ["Hammer Curl", "Hammer Curls"],
-  "arms-barbell-curl": ["Barbell Curl", "Barbell Curls"],
-  "arms-close-grip-bench": ["Close Grip Bench Press", "Close-Grip Bench Press"],
-  "arms-skull-crusher": ["Skullcrusher", "Skull Crusher"],
-  "arms-wrist-curl": ["Wrist Curl", "Wrist Curls"],
-  "arms-preacher-curl": ["Preacher Curl", "Preacher Curls"],
-  "arms-reverse-curl": ["Reverse Curl", "Reverse Curls"],
-  "arms-reverse-grip-pushdown": ["Reverse Grip Triceps Pushdown", "Reverse Grip Pushdown"],
-  "arms-diamond-pushup": ["Diamond Push Up", "Diamond Push-Up"],
-  "arms-chin-up": ["Chin Up", "Chin-Up"],
-  "arms-farmers-carry": ["Farmer Carry", "Farmer's Walk"],
-  "arms-bench-dips": ["Bench Dip", "Bench Dips"],
-  "legs-squat": ["Squat", "Barbell Squat"],
-  "legs-press": ["Leg Press", "Machine Leg Press"],
-  "legs-lunge": ["Lunge", "Dumbbell Lunge"],
-  "legs-curl": ["Leg Curl", "Machine Leg Curl"],
-  "legs-calf-raise": ["Calf Raise", "Standing Calf Raise"],
-  "legs-adductor-machine": ["Adductor Machine", "Hip Adduction"],
-  "legs-bodyweight-squat": ["Bodyweight Squat", "Air Squat"],
-  "core-machine-crunch": ["Crunch", "Machine Crunch"],
-  "core-russian-twist": ["Russian Twist", "Russian Twists"],
-  "core-side-plank": ["Side Plank", "Side Bridge"],
-  "core-wood-chop": ["Wood Chop", "Cable Wood Chop"],
-  "core-mountain-climbers": ["Mountain Climber", "Mountain Climbers"],
-  "core-bicycle-crunch": ["Bicycle Crunch", "Bicycle Crunches"],
-  "neck-flexion": ["Neck Flexion"],
-  "neck-extension": ["Neck Extension"],
-  "neck-lateral-flexion": ["Neck Lateral Flexion"],
-  "back-cable-shrug": ["Cable Shrug", "Shrug"],
-  "legs-toe-raise-walk": ["Heel Walk", "Toe Raise Walk"]
+  "chest-bench": [
+    "Bench Press",
+    "Barbell Bench Press"
+  ],
+  "chest-incline-dumbbell": [
+    "Incline Dumbbell Bench Press",
+    "Incline Dumbbell Press"
+  ],
+  "chest-cable-fly": [
+    "Cable Fly",
+    "Cable Flyes"
+  ],
+  "chest-dips": [
+    "Dips",
+    "Chest Dip"
+  ],
+  "chest-machine-press": [
+    "Chest Press",
+    "Machine Chest Press"
+  ],
+  "chest-incline-press": [
+    "Incline Bench Press",
+    "Incline Chest Press"
+  ],
+  "chest-decline-press": [
+    "Decline Bench Press",
+    "Decline Press"
+  ],
+  "chest-low-cable-fly": [
+    "Low Cable Fly",
+    "Cable Fly"
+  ],
+  "chest-pushups": [
+    "Push Up",
+    "Push-Up"
+  ],
+  "back-deadlift": [
+    "Deadlift",
+    "Barbell Deadlift"
+  ],
+  "back-lat-pulldown": [
+    "Lat Pulldown",
+    "Pull Down"
+  ],
+  "back-row-barbell": [
+    "Barbell Row",
+    "Bent Over Barbell Row"
+  ],
+  "back-row-seated": [
+    "Seated Cable Row",
+    "Seated Row"
+  ],
+  "back-straight-arm": [
+    "Straight Arm Lat Pulldown",
+    "Straight-Arm Pulldown"
+  ],
+  "back-shrugs": [
+    "Dumbbell Shrug",
+    "Shrug"
+  ],
+  "back-pullups": [
+    "Pull Up",
+    "Pull-Up"
+  ],
+  "shoulder-lateral-raise": [
+    "Lateral Raise",
+    "Dumbbell Lateral Raise"
+  ],
+  "shoulder-face-pull": [
+    "Face Pull",
+    "Face Pulls"
+  ],
+  "shoulder-reverse-fly": [
+    "Reverse Fly",
+    "Reverse Flyes"
+  ],
+  "shoulder-front-raise": [
+    "Front Raise",
+    "Dumbbell Front Raise"
+  ],
+  "shoulder-handstand-pushup": [
+    "Handstand Push Up",
+    "Handstand Push-Up"
+  ],
+  "arms-pushdown": [
+    "Triceps Pushdown",
+    "Triceps Push Down"
+  ],
+  "arms-hammer-curl": [
+    "Hammer Curl",
+    "Hammer Curls"
+  ],
+  "arms-barbell-curl": [
+    "Barbell Curl",
+    "Barbell Curls"
+  ],
+  "arms-close-grip-bench": [
+    "Close Grip Bench Press",
+    "Close-Grip Bench Press"
+  ],
+  "arms-skull-crusher": [
+    "Skullcrusher",
+    "Skull Crusher"
+  ],
+  "arms-wrist-curl": [
+    "Wrist Curl",
+    "Wrist Curls"
+  ],
+  "arms-preacher-curl": [
+    "Preacher Curl",
+    "Preacher Curls"
+  ],
+  "arms-reverse-curl": [
+    "Reverse Curl",
+    "Reverse Curls"
+  ],
+  "arms-reverse-grip-pushdown": [
+    "Reverse Grip Triceps Pushdown",
+    "Reverse Grip Pushdown"
+  ],
+  "arms-diamond-pushup": [
+    "Diamond Push Up",
+    "Diamond Push-Up"
+  ],
+  "arms-chin-up": [
+    "Chin Up",
+    "Chin-Up"
+  ],
+  "arms-farmers-carry": [
+    "Farmer Carry",
+    "Farmer's Walk"
+  ],
+  "arms-bench-dips": [
+    "Bench Dip",
+    "Bench Dips"
+  ],
+  "legs-squat": [
+    "Squat",
+    "Barbell Squat"
+  ],
+  "legs-press": [
+    "Leg Press",
+    "Machine Leg Press"
+  ],
+  "legs-lunge": [
+    "Lunge",
+    "Dumbbell Lunge"
+  ],
+  "legs-curl": [
+    "Leg Curl",
+    "Machine Leg Curl"
+  ],
+  "legs-calf-raise": [
+    "Calf Raise",
+    "Standing Calf Raise"
+  ],
+  "legs-adductor-machine": [
+    "Adductor Machine",
+    "Hip Adduction"
+  ],
+  "legs-bodyweight-squat": [
+    "Bodyweight Squat",
+    "Air Squat"
+  ],
+  "core-machine-crunch": [
+    "Crunch",
+    "Machine Crunch"
+  ],
+  "core-russian-twist": [
+    "Russian Twist",
+    "Russian Twists"
+  ],
+  "core-side-plank": [
+    "Side Plank",
+    "Side Bridge"
+  ],
+  "core-wood-chop": [
+    "Wood Chop",
+    "Cable Wood Chop"
+  ],
+  "core-mountain-climbers": [
+    "Mountain Climber",
+    "Mountain Climbers"
+  ],
+  "core-bicycle-crunch": [
+    "Bicycle Crunch",
+    "Bicycle Crunches"
+  ],
+  "neck-flexion": [
+    "Neck Flexion"
+  ],
+  "neck-extension": [
+    "Neck Extension"
+  ],
+  "neck-lateral-flexion": [
+    "Neck Lateral Flexion"
+  ],
+  "back-cable-shrug": [
+    "Cable Shrug",
+    "Shrug"
+  ],
+  "legs-toe-raise-walk": [
+    "Heel Walk",
+    "Toe Raise Walk"
+  ],
+  "chest-dumbbell-floor-press": [
+    "Dumbbell Floor Press",
+    "Floor Press"
+  ],
+  "chest-dumbbell-bench-press": [
+    "Dumbbell Bench Press",
+    "Flat Dumbbell Bench Press"
+  ],
+  "chest-dumbbell-fly": [
+    "Dumbbell Fly",
+    "Flat Dumbbell Fly"
+  ],
+  "chest-band-press": [
+    "Resistance Band Chest Press",
+    "Standing Band Chest Press",
+    "Door Anchor Band Chest Press",
+    "Resistance Band Press"
+  ],
+  "chest-band-fly": [
+    "Resistance Band Chest Fly",
+    "Standing Band Chest Fly",
+    "Door Anchor Band Chest Fly",
+    "Band Fly"
+  ],
+  "back-one-arm-dumbbell-row": [
+    "One Arm Dumbbell Row",
+    "Single Arm Dumbbell Row",
+    "Dumbbell Row"
+  ],
+  "back-band-row": [
+    "Resistance Band Row",
+    "Band Row"
+  ],
+  "back-inverted-row": [
+    "Inverted Row",
+    "Bodyweight Row"
+  ],
+  "back-band-lat-pulldown": [
+    "Resistance Band Lat Pulldown",
+    "Band Lat Pulldown",
+    "Kneeling Band Pulldown",
+    "Door Anchor Band Lat Pulldown"
+  ],
+  "back-band-straight-arm-pulldown": [
+    "Resistance Band Straight Arm Pulldown",
+    "Band Straight Arm Pulldown",
+    "Straight Arm Band Pulldown"
+  ],
+  "shoulder-dumbbell-press": [
+    "Dumbbell Shoulder Press",
+    "Seated Dumbbell Shoulder Press"
+  ],
+  "shoulder-band-pull-apart": [
+    "Band Pull Apart",
+    "Resistance Band Pull Apart"
+  ],
+  "shoulder-band-lateral-raise": [
+    "Band Lateral Raise",
+    "Resistance Band Lateral Raise"
+  ],
+  "shoulder-band-face-pull": [
+    "Resistance Band Face Pull",
+    "Band Face Pull",
+    "Door Anchor Band Face Pull"
+  ],
+  "shoulder-band-external-rotation": [
+    "Resistance Band External Rotation",
+    "Band External Rotation",
+    "Shoulder External Rotation Band"
+  ],
+  "arms-cable-curl": [
+    "Cable Curl",
+    "Cable Biceps Curl",
+    "Low Cable Curl"
+  ],
+  "arms-band-curl": [
+    "Resistance Band Curl",
+    "Band Biceps Curl"
+  ],
+  "arms-band-pushdown": [
+    "Band Triceps Pushdown",
+    "Resistance Band Pushdown"
+  ],
+  "arms-band-overhead-triceps-extension": [
+    "Resistance Band Overhead Triceps Extension",
+    "Band Overhead Triceps Extension",
+    "Overhead Band Triceps Extension"
+  ],
+  "arms-band-triceps-kickback": [
+    "Resistance Band Triceps Kickback",
+    "Band Triceps Kickback",
+    "Band Kickback"
+  ],
+  "legs-leg-extension": [
+    "Leg Extension",
+    "Machine Leg Extension"
+  ],
+  "legs-hack-squat": [
+    "Hack Squat",
+    "Hack Squat Machine"
+  ],
+  "legs-goblet-squat": [
+    "Goblet Squat",
+    "Dumbbell Goblet Squat"
+  ],
+  "legs-step-up": [
+    "Step Up",
+    "Dumbbell Step Up",
+    "Box Step Up"
+  ],
+  "legs-band-walk": [
+    "Lateral Band Walk",
+    "Mini Band Walk"
+  ],
+  "legs-band-good-morning": [
+    "Band Good Morning",
+    "Resistance Band Good Morning"
+  ],
+  "legs-band-glute-kickback": [
+    "Resistance Band Glute Kickback",
+    "Band Glute Kickback",
+    "Door Anchor Band Glute Kickback"
+  ],
+  "legs-band-hamstring-curl": [
+    "Resistance Band Hamstring Curl",
+    "Band Leg Curl",
+    "Band Hamstring Curl"
+  ],
+  "legs-band-leg-extension": [
+    "Resistance Band Leg Extension",
+    "Band Leg Extension",
+    "Seated Band Leg Extension"
+  ],
+  "legs-band-glute-bridge": [
+    "Band Glute Bridge",
+    "Mini Band Glute Bridge",
+    "Resistance Band Glute Bridge"
+  ],
+  "core-band-pallof-press": [
+    "Resistance Band Pallof Press",
+    "Band Pallof Press",
+    "Anti Rotation Band Press"
+  ],
+  "core-band-wood-chop": [
+    "Resistance Band Wood Chop",
+    "Band Wood Chop",
+    "High To Low Band Wood Chop"
+  ],
+  "core-dead-bug": [
+    "Dead Bug",
+    "Deadbug"
+  ],
+  "core-reverse-crunch": [
+    "Reverse Crunch",
+    "Reverse Crunches"
+  ],
+  "legs-abductor-machine": [
+    "Abductor Machine",
+    "Hip Abduction Machine"
+  ],
+  "shoulder-machine-press": [
+    "Machine Shoulder Press",
+    "Shoulder Press Machine"
+  ],
+  "back-machine-row": [
+    "Machine Row",
+    "Seated Machine Row"
+  ],
+  "legs-front-squat": [
+    "Front Squat",
+    "Barbell Front Squat"
+  ],
+  "legs-sumo-deadlift": [
+    "Sumo Deadlift",
+    "Barbell Sumo Deadlift"
+  ],
+  "back-dumbbell-pullover": [
+    "Dumbbell Pullover",
+    "Flat Bench Dumbbell Pullover"
+  ],
+  "arms-dumbbell-triceps-kickback": [
+    "Dumbbell Triceps Kickback",
+    "Triceps Kickback"
+  ],
+  "core-v-up": [
+    "V-Up",
+    "V Ups"
+  ],
+  "core-bird-dog": [
+    "Bird Dog",
+    "Bird-Dog"
+  ],
+  "chest-dumbbell-squeeze-press": [
+    "Dumbbell Squeeze Press",
+    "Hex Press"
+  ],
+  "back-renegade-row": [
+    "Renegade Row",
+    "Dumbbell Renegade Row"
+  ],
+  "shoulder-landmine-press": [
+    "Half Kneeling Landmine Press",
+    "Landmine Press"
+  ],
+  "arms-ez-bar-curl": [
+    "EZ-Bar Curl",
+    "EZ Curl"
+  ],
+  "legs-smith-machine-squat": [
+    "Smith Machine Squat",
+    "Smith Squat"
+  ],
+  "legs-lying-leg-curl": [
+    "Lying Leg Curl",
+    "Prone Leg Curl"
+  ],
+  "legs-walking-lunge": [
+    "Walking Lunge",
+    "Bodyweight Walking Lunge"
+  ],
+  "core-hollow-hold": [
+    "Hollow Hold",
+    "Hollow Body Hold"
+  ],
+  "core-plank-shoulder-tap": [
+    "Plank Shoulder Tap",
+    "Shoulder Taps"
+  ],
+  "legs-single-leg-glute-bridge": [
+    "Single-Leg Glute Bridge",
+    "Single Leg Glute Bridge"
+  ],
+  "legs-single-leg-rdl": [
+    "Single-Leg Romanian Deadlift",
+    "Single-Leg Dumbbell RDL"
+  ],
+  "legs-cable-abduction": [
+    "Cable Hip Abduction",
+    "Cable Abduction"
+  ],
+  "legs-single-leg-calf-raise": [
+    "Single-Leg Calf Raise",
+    "Single Leg Calf Raise"
+  ],
+  "back-superman": [
+    "Superman",
+    "Superman Exercise"
+  ],
+  "back-good-morning": [
+    "Barbell Good Morning",
+    "Good Morning"
+  ],
+  "shoulder-pike-pushup": [
+    "Pike Push-Up",
+    "Pike Push Up"
+  ],
+  "chest-knee-pushup": [
+    "Knee Push-Up",
+    "Knee Push Up"
+  ],
+  "chest-smith-machine-bench-press": [
+    "Smith Machine Bench Press",
+    "Smith Machine Chest Press"
+  ],
+  "chest-incline-dumbbell-fly": [
+    "Incline Dumbbell Fly",
+    "Incline Dumbbell Flye"
+  ],
+  "chest-cable-press": [
+    "Cable Chest Press",
+    "Standing Cable Chest Press"
+  ],
+  "chest-wide-pushup": [
+    "Wide Push-Up",
+    "Wide Grip Push-Up"
+  ],
+  "chest-deficit-pushup": [
+    "Deficit Push-Up",
+    "Push-Up Handles Deficit Push-Up"
+  ],
+  "chest-single-arm-cable-press": [
+    "Single-Arm Cable Chest Press",
+    "Standing Single Arm Cable Press"
+  ],
+  "chest-archer-pushup": [
+    "Archer Push-Up",
+    "Archer Push Up"
+  ],
+  "chest-high-to-low-cable-fly": [
+    "High-to-Low Cable Fly",
+    "High To Low Cable Crossover"
+  ],
+  "chest-close-grip-pushup": [
+    "Close-Grip Push-Up",
+    "Narrow Push-Up"
+  ],
+  "chest-single-arm-dumbbell-bench-press": [
+    "Single-Arm Dumbbell Bench Press",
+    "One Arm Dumbbell Bench Press"
+  ],
+  "chest-staggered-pushup": [
+    "Staggered Push-Up",
+    "Offset Push-Up"
+  ],
+  "chest-typewriter-pushup": [
+    "Typewriter Push-Up",
+    "Typewriter Push Up"
+  ],
+  "back-neutral-grip-pulldown": [
+    "Neutral Grip Lat Pulldown",
+    "Parallel Grip Lat Pulldown"
+  ],
+  "back-meadows-row": [
+    "Meadows Row",
+    "Landmine Meadows Row"
+  ],
+  "back-barbell-seal-row": [
+    "Barbell Seal Row",
+    "Seal Row"
+  ],
+  "back-underhand-barbell-row": [
+    "Underhand Barbell Row",
+    "Reverse Grip Barbell Row"
+  ],
+  "back-assisted-pullup": [
+    "Assisted Pull-Up",
+    "Assisted Pull-Up Machine"
+  ],
+  "back-kneeling-single-arm-pulldown": [
+    "Kneeling Single-Arm Cable Pulldown",
+    "Single Arm Cable Pulldown Kneeling"
+  ],
+  "back-scapular-pullup": [
+    "Scapular Pull-Up",
+    "Scapular Pull Up"
+  ],
+  "back-dead-hang": [
+    "Dead Hang",
+    "Passive Hang"
+  ],
+  "back-prone-swimmer": [
+    "Prone Swimmer",
+    "Swimmer Exercise"
+  ],
+  "back-bird-dog-row": [
+    "Bird-Dog Dumbbell Row",
+    "Bird Dog Row"
+  ],
+  "back-half-kneeling-single-arm-cable-row": [
+    "Half-Kneeling Single-Arm Cable Row",
+    "Half Kneeling Cable Row"
+  ],
+  "back-wide-grip-lat-pulldown": [
+    "Wide-Grip Lat Pulldown",
+    "Wide Grip Lat Pulldown"
+  ],
+  "back-standing-single-arm-cable-row": [
+    "Standing Single-Arm Cable Row",
+    "Standing One Arm Cable Row"
+  ],
+  "shoulder-cuban-rotation": [
+    "Dumbbell Cuban Rotation",
+    "Cuban Rotation"
+  ],
+  "shoulder-incline-dumbbell-y-raise": [
+    "Incline Dumbbell Y Raise",
+    "Prone Incline Y Raise"
+  ],
+  "shoulder-push-press": [
+    "Barbell Push Press",
+    "Push Press"
+  ],
+  "shoulder-cable-front-raise": [
+    "Cable Front Raise",
+    "Low Cable Front Raise"
+  ],
+  "shoulder-prone-t-raise": [
+    "prone t raise",
+    "incline t raise",
+    "prone dumbbell t raise",
+    "t raise schraegbank",
+    "brustgestuetztes t heben"
+  ],
+  "shoulder-cable-external-rotation": [
+    "Cable External Rotation",
+    "Shoulder Cable External Rotation"
+  ],
+  "shoulder-cable-internal-rotation": [
+    "Cable Internal Rotation",
+    "Shoulder Cable Internal Rotation"
+  ],
+  "shoulder-band-internal-rotation": [
+    "Resistance Band Internal Rotation",
+    "Band Internal Shoulder Rotation"
+  ],
+  "shoulder-side-lying-external-rotation": [
+    "Side-Lying Dumbbell External Rotation",
+    "Side Lying Shoulder External Rotation"
+  ],
+  "shoulder-scapular-wall-slide": [
+    "Scapular Wall Slide",
+    "Shoulder Wall Slide"
+  ],
+  "shoulder-dumbbell-scaption": [
+    "Dumbbell Scaption Raise",
+    "Scaption Raise"
+  ],
+  "shoulder-scapular-pushup": [
+    "Scapular Push-Up",
+    "Push-Up Plus"
+  ],
+  "shoulder-leaning-cable-lateral-raise": [
+    "Leaning Cable Lateral Raise",
+    "Lean Away Cable Lateral Raise"
+  ],
+  "shoulder-dumbbell-z-press": [
+    "Dumbbell Z Press",
+    "Z Press Dumbbell"
+  ],
+  "shoulder-band-pass-through": [
+    "Resistance Band Shoulder Pass Through",
+    "Band Pass Through"
+  ],
+  "shoulder-cable-y-raise": [
+    "Cable Y Raise",
+    "Cable Y-Raise"
+  ],
+  "shoulder-wall-walk": [
+    "Wall Walk",
+    "Handstand Wall Walk"
+  ],
+  "arms-spider-curl": [
+    "Dumbbell Spider Curl",
+    "Spider Curl"
+  ],
+  "arms-zottman-curl": [
+    "Zottman Curl",
+    "Dumbbell Zottman Curl"
+  ],
+  "arms-drag-curl": [
+    "Barbell Drag Curl",
+    "Drag Curl"
+  ],
+  "arms-cable-triceps-kickback": [
+    "Cable Triceps Kickback",
+    "Single Arm Cable Triceps Kickback"
+  ],
+  "arms-lying-dumbbell-triceps-extension": [
+    "Lying Dumbbell Triceps Extension",
+    "Dumbbell Skull Crusher"
+  ],
+  "arms-tate-press": [
+    "Dumbbell Tate Press",
+    "Tate Press"
+  ],
+  "arms-overhead-cable-curl": [
+    "Overhead Cable Curl",
+    "High Cable Curl"
+  ],
+  "arms-cross-body-cable-triceps-extension": [
+    "Cross-Body Cable Triceps Extension",
+    "Cross Body Triceps Extension"
+  ],
+  "arms-reverse-dumbbell-wrist-curl": [
+    "Reverse Dumbbell Wrist Curl",
+    "Reverse Wrist Curl"
+  ],
+  "arms-sphinx-pushup": [
+    "Sphinx Push-Up",
+    "Bodyweight Triceps Extension Push Up"
+  ],
+  "arms-dumbbell-pronation-supination": [
+    "Dumbbell Pronation Supination",
+    "Forearm Pronation Supination"
+  ],
+  "arms-single-arm-overhead-cable-triceps-extension": [
+    "Single-Arm Overhead Cable Triceps Extension",
+    "One Arm Overhead Cable Triceps Extension"
+  ],
+  "legs-reverse-lunge": [
+    "Reverse Lunge",
+    "Bodyweight Reverse Lunge"
+  ],
+  "legs-wall-sit": [
+    "Wall Sit",
+    "Wall Squat Hold"
+  ],
+  "legs-frog-pump": [
+    "frog pump",
+    "bodyweight frog pump",
+    "frog glute bridge",
+    "frosch hip thrust",
+    "frosch glute bridge"
+  ],
+  "legs-dumbbell-split-squat": [
+    "Dumbbell Split Squat",
+    "Split Squat Dumbbells"
+  ],
+  "legs-seated-leg-curl": [
+    "Seated Leg Curl",
+    "Seated Hamstring Curl"
+  ],
+  "legs-lateral-lunge": [
+    "Lateral Lunge",
+    "Bodyweight Side Lunge"
+  ],
+  "legs-curtsy-lunge": [
+    "Curtsy Lunge",
+    "Bodyweight Curtsy Lunge"
+  ],
+  "legs-clamshell": [
+    "Clamshell Exercise",
+    "Side Lying Clamshell"
+  ],
+  "legs-side-lying-hip-abduction": [
+    "Side-Lying Hip Abduction",
+    "Side Lying Leg Raise"
+  ],
+  "legs-cable-pull-through": [
+    "Cable Pull-Through",
+    "Cable Pull Through"
+  ],
+  "legs-lateral-step-down": [
+    "Lateral Step-Down",
+    "Side Step Down"
+  ],
+  "legs-reverse-nordic-curl": [
+    "Reverse Nordic Curl",
+    "Reverse Nordic"
+  ],
+  "legs-hip-airplane": [
+    "Hip Airplane",
+    "Single-Leg Hip Airplane"
+  ],
+  "legs-copenhagen-plank": [
+    "Copenhagen Plank",
+    "Copenhagen Side Plank"
+  ],
+  "legs-spanish-squat": [
+    "Spanish Squat",
+    "Band Spanish Squat"
+  ],
+  "legs-sissy-squat": [
+    "Sissy Squat",
+    "Bodyweight Sissy Squat"
+  ],
+  "legs-standing-cable-hamstring-curl": [
+    "Standing Cable Hamstring Curl",
+    "Standing Cable Leg Curl"
+  ],
+  "legs-front-foot-elevated-split-squat": [
+    "Front-Foot Elevated Split Squat",
+    "Front Foot Elevated Split Squat"
+  ],
+  "legs-slider-hamstring-curl": [
+    "Slider Hamstring Curl",
+    "Towel Hamstring Curl"
+  ],
+  "legs-single-leg-hip-thrust": [
+    "Single-Leg Hip Thrust",
+    "Single Leg Hip Thrust"
+  ],
+  "legs-90-90-hip-switch": [
+    "90/90 Hip Switch",
+    "90 90 Hip Switch"
+  ],
+  "legs-skater-squat": [
+    "Skater Squat",
+    "Bodyweight Skater Squat"
+  ],
+  "legs-hamstring-walkout": [
+    "Hamstring Walkout",
+    "Glute Bridge Hamstring Walkout"
+  ],
+  "core-toe-touch-crunch": [
+    "Toe Touch Crunch",
+    "Toe Touches Abs"
+  ],
+  "core-flutter-kicks": [
+    "Flutter Kicks",
+    "Flutter Kick Exercise"
+  ],
+  "core-heel-taps": [
+    "Heel Taps",
+    "Oblique Heel Taps"
+  ],
+  "core-sit-up": [
+    "Sit-Up",
+    "Classic Sit-Up"
+  ],
+  "core-standing-cable-rotation": [
+    "Standing Cable Rotation",
+    "Cable Torso Rotation"
+  ],
+  "core-half-kneeling-cable-lift": [
+    "Half-Kneeling Cable Lift",
+    "Low To High Cable Lift"
+  ],
+  "core-half-kneeling-cable-chop": [
+    "Half-Kneeling Cable Chop",
+    "High To Low Cable Chop"
+  ],
+  "core-half-kneeling-pallof-press": [
+    "Half-Kneeling Pallof Press",
+    "Cable Pallof Press"
+  ],
+  "core-landmine-rotation": [
+    "Landmine Rotation",
+    "Landmine 180"
+  ],
+  "core-side-plank-rotation": [
+    "Side Plank Rotation",
+    "Side Plank Thread The Needle"
+  ],
+  "core-plank-hip-dips": [
+    "Plank Hip Dips",
+    "Forearm Plank Hip Dips"
+  ],
+  "core-cable-anti-rotation-walkout": [
+    "Cable Anti-Rotation Walkout",
+    "Pallof Walkout"
+  ],
+  "core-quadruped-thoracic-rotation": [
+    "Quadruped Thoracic Rotation",
+    "Thread The Needle Exercise"
+  ],
+  "core-bear-crawl": [
+    "Bear Crawl",
+    "Bear Walk"
+  ],
+  "core-suitcase-carry": [
+    "Suitcase Carry",
+    "Single Arm Suitcase Carry"
+  ],
+  "core-dumbbell-windmill": [
+    "Dumbbell Windmill",
+    "Windmill Exercise"
+  ],
+  "core-hanging-knee-raise": [
+    "Hanging Knee Raise",
+    "Hanging Knee Raises"
+  ],
+  "core-dumbbell-turkish-get-up": [
+    "Dumbbell Turkish Get-Up",
+    "Turkish Get-Up"
+  ],
+  "core-side-plank-hip-abduction": [
+    "Side Plank Hip Abduction",
+    "Side Plank Leg Raise"
+  ],
+  "core-dead-bug-pullover": [
+    "Dead Bug Dumbbell Pullover",
+    "Dead Bug Pullover"
+  ],
+  "core-plank-reach": [
+    "Plank Reach",
+    "Plank Arm Reach"
+  ],
+  "core-standing-dumbbell-side-bend": [
+    "Standing Dumbbell Side Bend",
+    "Dumbbell Side Bend"
+  ],
+  "core-standing-band-rotation": [
+    "Standing Band Rotation",
+    "Band Torso Rotation"
+  ],
+  "core-body-saw": [
+    "Body Saw",
+    "Plank Body Saw"
+  ],
+  "core-bird-dog-crunch": [
+    "Bird-Dog Crunch",
+    "Bird Dog Crunch"
+  ],
+  "chest-standing-landmine-press": [
+    "Standing Landmine Chest Press",
+    "Landmine Chest Press"
+  ],
+  "back-pendlay-row": [
+    "Pendlay Row",
+    "Dead Stop Barbell Row"
+  ],
+  "back-snatch-grip-deadlift": [
+    "Snatch-Grip Deadlift",
+    "Wide Grip Deadlift"
+  ],
+  "back-reverse-hyperextension": [
+    "Reverse Hyperextension",
+    "Reverse Hyper"
+  ],
+  "shoulder-wall-angel": [
+    "Wall Angel",
+    "Wall Angels"
+  ],
+  "arms-cable-reverse-curl": [
+    "Cable Reverse Curl",
+    "Reverse Cable Curl"
+  ],
+  "arms-machine-preacher-curl": [
+    "Machine Preacher Curl",
+    "Preacher Curl Machine"
+  ],
+  "legs-zercher-squat": [
+    "Zercher Squat",
+    "Barbell Zercher Squat"
+  ],
+  "legs-box-squat": [
+    "Barbell Box Squat",
+    "Box Squat"
+  ],
+  "legs-single-leg-leg-press": [
+    "Single-Leg Leg Press",
+    "One Leg Leg Press"
+  ],
+  "legs-belt-squat": [
+    "Belt Squat",
+    "Belt Squat Machine"
+  ],
+  "core-hanging-windshield-wiper": [
+    "Hanging Windshield Wiper",
+    "Hanging Windshield Wipers"
+  ],
+  "arms-cable-wrist-curl": [
+    "Cable Wrist Curl",
+    "Cable Forearm Wrist Curl"
+  ],
+  "chest-incline-pushup": [
+    "Incline Push-Up",
+    "Hands Elevated Push-Up"
+  ],
+  "back-machine-pullover": [
+    "Machine Pullover",
+    "Lat Pullover Machine"
+  ],
+  "shoulder-bent-over-rear-delt-row": [
+    "Bent-Over Rear-Delt Row",
+    "Dumbbell Rear Delt Row"
+  ],
+  "shoulder-cable-face-pull-external-rotation": [
+    "Face Pull External Rotation",
+    "Cable Face Pull External Rotation"
+  ],
+  "legs-kickstand-dumbbell-rdl": [
+    "Kickstand Dumbbell RDL",
+    "B-Stance Dumbbell Romanian Deadlift"
+  ],
+  "legs-seated-good-morning": [
+    "Seated Good Morning",
+    "Barbell Seated Good Morning"
+  ],
+  "legs-single-leg-box-squat": [
+    "Single-Leg Box Squat",
+    "Single Leg Squat To Box"
+  ],
+  "core-band-dead-bug-pulldown": [
+    "Band Dead Bug Pulldown",
+    "Dead Bug Band Pulldown"
+  ],
+  "core-dragon-flag": [
+    "Dragon Flag",
+    "Bench Dragon Flag"
+  ],
+  "core-lying-windshield-wiper": [
+    "Lying Windshield Wiper",
+    "Floor Windshield Wiper"
+  ],
+  "core-plank-jack": [
+    "Plank Jack",
+    "High Plank Jack"
+  ],
+  "neck-chin-tuck": [
+    "Chin Tuck",
+    "Neck Chin Tuck"
+  ],
+  "neck-isometric-flexion": [
+    "Isometric Neck Flexion",
+    "Neck Isometric Flexion"
+  ],
+  "neck-isometric-extension": [
+    "Isometric Neck Extension",
+    "Neck Isometric Extension"
+  ],
+  "neck-isometric-lateral-flexion": [
+    "Isometric Neck Lateral Flexion",
+    "Neck Side Isometric"
+  ],
+  "neck-band-rotation": [
+    "Band Neck Rotation",
+    "Resistance Band Neck Rotation"
+  ],
+  "neck-isometric-rotation": [
+    "Isometric Neck Rotation",
+    "Neck Rotation Isometric"
+  ],
+  "arms-cable-concentration-curl": [
+    "Cable Concentration Curl",
+    "Seated Cable Concentration Curl",
+    "One-Arm Cable Concentration Curl"
+  ],
+  "arms-incline-hammer-curl": [
+    "Incline Hammer Curl",
+    "Incline Dumbbell Hammer Curl",
+    "Neutral Grip Incline Curl"
+  ],
+  "arms-single-arm-cable-pushdown": [
+    "Single-Arm Cable Pushdown",
+    "One-Arm Cable Triceps Pushdown",
+    "Single Arm Triceps Pushdown"
+  ],
+  "back-machine-high-row": [
+    "Machine High Row",
+    "Plate Loaded High Row",
+    "Iso-Lateral High Row"
+  ],
+  "chest-decline-dumbbell-press": [
+    "Decline Dumbbell Press",
+    "Decline Dumbbell Bench Press",
+    "Negative Bench Dumbbell Press"
+  ],
+  "chest-incline-cable-fly": [
+    "Incline Cable Fly",
+    "Incline Cable Flye",
+    "Low Cable Incline Fly"
+  ],
+  "core-cable-side-bend": [
+    "Cable Side Bend",
+    "Standing Cable Side Bend",
+    "Oblique Cable Side Bend"
+  ],
+  "core-forearm-plank-leg-lift": [
+    "Forearm Plank Leg Lift",
+    "Plank Leg Lift",
+    "Forearm Plank Hip Extension"
+  ],
+  "legs-machine-glute-kickback": [
+    "Machine Glute Kickback",
+    "Glute Kickback Machine",
+    "Hip Extension Machine"
+  ],
+  "legs-single-leg-leg-extension": [
+    "Single-Leg Leg Extension",
+    "Single Leg Extension",
+    "Unilateral Leg Extension"
+  ],
+  "neck-incline-dumbbell-shrug": [
+    "Incline Dumbbell Shrug",
+    "Chest Supported Dumbbell Shrug",
+    "Incline Bench Dumbbell Shrug"
+  ],
+  "shoulder-cable-rear-delt-fly": [
+    "Cable Rear Delt Fly",
+    "Reverse Cable Fly",
+    "Cable Rear Delt Flye"
+  ],
+  "shoulder-dumbbell-l-raise": [
+    "Dumbbell L-Raise",
+    "Dumbbell L Raise",
+    "Front And Lateral Raise"
+  ],
+  "arms-machine-dip": [
+    "machine dip exercise",
+    "dip machine triceps",
+    "trizeps dip maschine",
+    "maschinen dip"
+  ],
+  "arms-machine-triceps-extension": [
+    "machine triceps extension exercise",
+    "triceps extension machine",
+    "trizepsstrecken maschine",
+    "trizepsmaschine"
+  ],
+  "arms-rope-triceps-pushdown": [
+    "rope triceps pushdown exercise",
+    "rope pushdown",
+    "trizepsdruecken seil",
+    "triceps rope pressdown"
+  ],
+  "back-reverse-grip-lat-pulldown": [
+    "reverse grip lat pulldown exercise",
+    "underhand lat pulldown",
+    "untergriff latzug",
+    "latzug untergriff"
+  ],
+  "back-v-bar-seated-cable-row": [
+    "v bar seated cable row exercise",
+    "close grip seated cable row",
+    "v griff kabelrudern",
+    "enges kabelrudern"
+  ],
+  "back-trap-bar-deadlift": [
+    "trap bar deadlift exercise",
+    "hex bar deadlift",
+    "trapbar kreuzheben",
+    "neutral grip deadlift"
+  ],
+  "shoulder-seated-dumbbell-lateral-raise": [
+    "seated dumbbell lateral raise exercise",
+    "seated lateral raise",
+    "sitzendes seitheben",
+    "dumbbell lateral raise seated"
+  ],
+  "shoulder-cable-upright-row": [
+    "cable upright row exercise",
+    "upright row cable",
+    "aufrechtes rudern kabel",
+    "kabel upright row"
+  ],
+  "legs-wide-stance-leg-press": [
+    "wide stance leg press exercise",
+    "wide leg press",
+    "breite beinpresse",
+    "sumo leg press"
+  ],
+  "legs-glute-ham-raise": [
+    "glute ham raise exercise",
+    "ghr exercise",
+    "glute ham developer",
+    "beinbeuger ghd"
+  ],
+  "legs-smith-machine-calf-raise": [
+    "smith machine calf raise exercise",
+    "smith calf raise",
+    "wadenheben multipresse",
+    "smith wadenheben"
+  ],
+  "core-decline-sit-up": [
+    "decline sit up exercise",
+    "decline sit-up",
+    "negativbank sit up",
+    "decline bench abs"
+  ],
+  "core-captains-chair-knee-raise": [
+    "captains chair knee raise exercise",
+    "captain chair knee raise",
+    "roman chair knee raise",
+    "knieheben captain chair"
+  ],
+  "core-seated-cable-rotation": [
+    "seated cable rotation exercise",
+    "seated torso cable rotation",
+    "sitzende kabelrotation",
+    "cable trunk rotation seated"
+  ],
+  "chest-smith-machine-incline-bench-press": [
+    "smith machine incline bench press exercise",
+    "incline smith press",
+    "smith machine schraegbankdruecken",
+    "upper chest smith press"
+  ],
+  "back-single-arm-machine-row": [
+    "single arm machine row exercise",
+    "one arm machine row",
+    "unilateral machine row",
+    "einarmiges maschinenrudern"
+  ],
+  "back-deficit-deadlift": [
+    "deficit deadlift exercise",
+    "deficit kreuzheben",
+    "deadlift from deficit",
+    "barbell deficit deadlift"
+  ],
+  "shoulder-90-90-cable-external-rotation": [
+    "90 90 cable external rotation exercise",
+    "90/90 cable external rotation",
+    "shoulder external rotation cable 90 90",
+    "rotator cuff cable external rotation"
+  ],
+  "shoulder-dumbbell-halo": [
+    "dumbbell halo exercise",
+    "shoulder dumbbell halo",
+    "kurzhantel halo",
+    "halo rotation shoulder"
+  ],
+  "arms-cable-lying-triceps-extension": [
+    "cable lying triceps extension exercise",
+    "lying cable triceps extension",
+    "cable skull crusher",
+    "liegende trizepsstreckung kabel"
+  ],
+  "arms-seated-dumbbell-curl": [
+    "seated dumbbell curl exercise",
+    "seated db curl",
+    "sitzender kurzhantel curl",
+    "strict seated curl"
+  ],
+  "legs-donkey-calf-raise": [
+    "donkey calf raise exercise",
+    "donkey calf machine",
+    "donkey wadenheben",
+    "bent over calf raise"
+  ],
+  "legs-standing-leg-curl-machine": [
+    "standing leg curl machine exercise",
+    "standing hamstring curl",
+    "stehender beinbeuger",
+    "single leg standing curl machine"
+  ],
+  "legs-machine-hip-thrust": [
+    "machine hip thrust exercise",
+    "hip thrust machine",
+    "glute drive machine",
+    "maschinen hip thrust"
+  ],
+  "core-cable-russian-twist": [
+    "cable russian twist exercise",
+    "russian twist cable",
+    "cable oblique twist",
+    "kabel russian twist"
+  ],
+  "core-dumbbell-russian-twist": [
+    "dumbbell russian twist exercise",
+    "weighted russian twist",
+    "kurzhantel russian twist",
+    "db oblique twist"
+  ],
+  "chest-smith-machine-decline-bench-press": [
+    "smith machine decline bench press exercise",
+    "decline smith press",
+    "negativbank smith machine",
+    "smith lower chest press"
+  ],
+  "chest-single-arm-machine-press": [
+    "single arm machine chest press exercise",
+    "one arm chest press machine",
+    "einarmige brustpresse maschine",
+    "unilateral chest press machine"
+  ],
+  "back-close-grip-lat-pulldown": [
+    "close grip lat pulldown exercise",
+    "v grip lat pulldown",
+    "enger latzug",
+    "neutral grip close pulldown"
+  ],
+  "back-seated-rope-cable-row": [
+    "seated rope cable row exercise",
+    "rope seated row",
+    "seil kabelrudern",
+    "rope handle cable row"
+  ],
+  "shoulder-seated-barbell-press": [
+    "seated barbell shoulder press exercise",
+    "seated overhead press barbell",
+    "sitzendes langhantel schulterdruecken",
+    "front barbell shoulder press seated"
+  ],
+  "shoulder-single-arm-dumbbell-press": [
+    "single arm dumbbell shoulder press exercise",
+    "one arm dumbbell press",
+    "einarmiges kurzhantel schulterdruecken",
+    "unilateral dumbbell overhead press"
+  ],
+  "arms-cable-preacher-curl": [
+    "cable preacher curl exercise",
+    "preacher cable curl",
+    "kabel scott curl",
+    "cable scott curl"
+  ],
+  "arms-machine-biceps-curl": [
+    "machine biceps curl exercise",
+    "biceps curl machine",
+    "bizepsmaschine curl",
+    "maschinen curl"
+  ],
+  "legs-smith-machine-lunge": [
+    "smith machine lunge exercise",
+    "smith machine split lunge",
+    "multipresse ausfallschritt",
+    "guided bar lunge"
+  ],
+  "legs-smith-machine-romanian-deadlift": [
+    "smith machine romanian deadlift exercise",
+    "smith machine rdl",
+    "rum?nisches kreuzheben multipresse",
+    "smith hip hinge"
+  ],
+  "core-cable-crunch-twist": [
+    "cable crunch twist exercise",
+    "oblique cable crunch",
+    "kabel crunch rotation",
+    "kneeling cable crunch twist"
+  ],
+  "core-standing-cable-high-to-low-chop": [
+    "standing cable high to low chop exercise",
+    "high to low cable chop",
+    "kabel chop von oben nach unten",
+    "diagonal cable wood chop"
+  ],
+  "chest-barbell-floor-press": [
+    "barbell floor press exercise",
+    "floor press barbell",
+    "langhantel floor press",
+    "boden bankdruecken"
+  ],
+  "chest-cable-crossover": [
+    "cable crossover exercise",
+    "dual cable crossover",
+    "kabel crossover brust",
+    "standing cable chest crossover"
+  ],
+  "back-single-arm-landmine-row": [
+    "single arm landmine row exercise",
+    "one arm landmine row",
+    "landmine rudern einarmig",
+    "barbell sleeve row"
+  ],
+  "back-wide-grip-seated-cable-row": [
+    "wide grip seated cable row exercise",
+    "wide handle cable row",
+    "breites kabelrudern sitzend",
+    "seated wide grip row"
+  ],
+  "shoulder-behind-back-cable-lateral-raise": [
+    "behind back cable lateral raise exercise",
+    "behind the back cable lateral raise",
+    "seitheben kabel hinter dem ruecken",
+    "behind body cable raise"
+  ],
+  "shoulder-90-90-cable-internal-rotation": [
+    "90 90 cable internal rotation exercise",
+    "90/90 cable internal rotation",
+    "innenrotation kabel 90 90",
+    "rotator cuff high cable internal rotation"
+  ],
+  "arms-cross-body-cable-curl": [
+    "cross body cable curl exercise",
+    "diagonal cable curl",
+    "kabel curl quer vor dem koerper",
+    "single handle cross body curl"
+  ],
+  "arms-rope-overhead-triceps-extension": [
+    "rope overhead triceps extension exercise",
+    "cable rope overhead triceps extension",
+    "seil ueberkopf trizepsstrecken",
+    "overhead rope extension"
+  ],
+  "legs-landmine-squat": [
+    "landmine squat exercise",
+    "landmine kniebeuge",
+    "barbell landmine squat",
+    "landmine goblet squat"
+  ],
+  "legs-dumbbell-step-up": [
+    "dumbbell step up exercise",
+    "weighted step up dumbbells",
+    "kurzhantel step up",
+    "dumbbell box step up"
+  ],
+  "core-landmine-rainbow": [
+    "landmine rainbow exercise",
+    "landmine 180 exercise",
+    "barbell landmine 180",
+    "landmine oblique rotation"
+  ],
+  "core-standing-cable-low-to-high-chop": [
+    "standing cable low to high chop exercise",
+    "low to high cable chop",
+    "cable lift standing",
+    "kabel chop von unten nach oben"
+  ],
+  "chest-single-arm-cable-fly": [
+    "single arm cable fly exercise",
+    "one arm cable fly",
+    "unilateral cable fly",
+    "einarmiger kabel fly"
+  ],
+  "chest-single-arm-machine-fly": [
+    "single arm machine fly exercise",
+    "unilateral pec deck",
+    "one arm machine fly",
+    "einarmiger maschinen fly"
+  ],
+  "back-dumbbell-seal-row": [
+    "dumbbell seal row exercise",
+    "seal row dumbbells",
+    "chest supported dumbbell row flat bench",
+    "brustgestuetztes kurzhantelrudern"
+  ],
+  "back-smith-machine-row": [
+    "smith machine row exercise",
+    "smith machine bent over row",
+    "smith row",
+    "multipresse rudern"
+  ],
+  "shoulder-barbell-front-raise": [
+    "barbell front raise exercise",
+    "front raise barbell",
+    "langhantel frontheben",
+    "barbell shoulder front raise"
+  ],
+  "shoulder-band-y-raise": [
+    "band y raise exercise",
+    "resistance band y raise",
+    "band y-raise",
+    "schulter y raise band"
+  ],
+  "arms-dumbbell-pjr-pullover": [
+    "dumbbell pjr pullover exercise",
+    "pjr pullover dumbbell",
+    "dumbbell triceps pullover",
+    "kurzhantel pjr pullover"
+  ],
+  "arms-incline-cable-triceps-extension": [
+    "incline cable triceps extension exercise",
+    "cable incline triceps extension",
+    "incline cable skull crusher",
+    "schraegbank trizepsstrecken kabel"
+  ],
+  "legs-smith-machine-split-squat": [
+    "smith machine split squat exercise",
+    "smith split squat",
+    "smith machine static lunge",
+    "multipresse split squat"
+  ],
+  "legs-cable-front-squat": [
+    "cable front squat exercise",
+    "front squat cable",
+    "low cable squat",
+    "kabel front squat"
+  ],
+  "core-high-plank-knee-to-elbow": [
+    "high plank knee to elbow exercise",
+    "plank knee to elbow",
+    "plank oblique knee drive",
+    "hoher plank knie ellbogen"
+  ],
+  "core-hanging-oblique-knee-raise": [
+    "hanging oblique knee raise exercise",
+    "hanging side knee raise",
+    "diagonal hanging knee raise",
+    "haengendes schraeges knieheben"
+  ],
+  "chest-assisted-machine-dip": [
+    "assisted machine chest dip",
+    "assisted chest dip",
+    "brust dip maschine",
+    "unterstuetzter dip",
+    "dip maschine brust"
+  ],
+  "chest-clap-pushup": [
+    "clap push up",
+    "clap pushup",
+    "klatsch liegestuetz",
+    "plyometric push up",
+    "explosive liegestuetz"
+  ],
+  "back-archer-pullup": [
+    "archer pull up",
+    "archer pullup",
+    "bogenschuetzen klimmzug",
+    "wide archer pull up",
+    "einarmige klimmzug vorstufe"
+  ],
+  "back-cable-kayak-row": [
+    "cable kayak row",
+    "kayak row",
+    "diagonal cable row",
+    "diagonales kabelrudern",
+    "rotierendes kabelrudern"
+  ],
+  "shoulder-landmine-lateral-raise": [
+    "landmine lateral raise",
+    "landmine seitheben",
+    "landmine side raise",
+    "seitheben landmine",
+    "angled bar lateral raise"
+  ],
+  "shoulder-dumbbell-cuban-press": [
+    "dumbbell cuban press",
+    "cuban press",
+    "cuban rotation press",
+    "kurzhantel cuban press",
+    "rotatoren press"
+  ],
+  "arms-band-hammer-curl": [
+    "band hammer curl",
+    "resistance band hammer curl",
+    "hammer curl band",
+    "band hammercurl",
+    "neutralgriff band curl"
+  ],
+  "arms-dumbbell-incline-triceps-extension": [
+    "incline dumbbell triceps extension",
+    "dumbbell incline triceps extension",
+    "schraegbank trizepsstrecken kurzhantel",
+    "incline db skull crusher",
+    "kurzhantel trizeps schraegbank"
+  ],
+  "legs-cable-deadlift": [
+    "cable deadlift",
+    "kabel deadlift",
+    "kabelzug kreuzheben",
+    "low cable deadlift",
+    "kabel hinge"
+  ],
+  "legs-glute-bridge-march": [
+    "glute bridge march",
+    "bridge march",
+    "glute bridge marsch",
+    "hueftbruecke marsch",
+    "marching glute bridge"
+  ],
+  "core-cable-standing-crunch": [
+    "standing cable crunch",
+    "cable standing crunch",
+    "stehender kabel crunch",
+    "standing rope crunch",
+    "bauch kabel stehend"
+  ],
+  "core-band-seated-twist": [
+    "band seated twist",
+    "seated band twist",
+    "sitzende bandrotation",
+    "band rumpfrotation sitzend",
+    "resistance band seated twist"
+  ],
+  "chest-pseudo-planche-pushup": [
+    "pseudo planche push up",
+    "pseudo planche pushup",
+    "planche lean push up",
+    "planche liegestuetz",
+    "vorwaerts gelehnter pushup"
+  ],
+  "chest-landmine-floor-press": [
+    "landmine floor press",
+    "one arm landmine floor press",
+    "bodenpresse landmine",
+    "landmine chest press floor",
+    "schraeges landmine pressen boden"
+  ],
+  "back-incline-dumbbell-row": [
+    "incline dumbbell row",
+    "incline db row",
+    "chest supported incline row",
+    "schraegbank kurzhantel rudern",
+    "brustgestuetztes kurzhantelrudern"
+  ],
+  "back-cable-high-row": [
+    "cable high row",
+    "high cable row",
+    "hohes kabelrudern",
+    "upper back cable high row",
+    "kabel high row"
+  ],
+  "shoulder-prone-w-raise": [
+    "prone w raise",
+    "w raise",
+    "bauchlage w raise",
+    "prone w shoulder",
+    "rotatoren w raise"
+  ],
+  "shoulder-leaning-dumbbell-lateral-raise": [
+    "leaning dumbbell lateral raise",
+    "lean away dumbbell lateral raise",
+    "leaning db lateral raise",
+    "angelehntes seitheben kurzhantel",
+    "dumbbell lean lateral raise"
+  ],
+  "arms-barbell-jm-press": [
+    "barbell jm press",
+    "jm press",
+    "triceps jm press",
+    "langhantel jm press",
+    "jm press trizeps"
+  ],
+  "arms-dumbbell-waiter-curl": [
+    "dumbbell waiter curl",
+    "waiter curl",
+    "waiter curls",
+    "kurzhantel waiter curl",
+    "plate grip dumbbell curl"
+  ],
+  "legs-dumbbell-front-rack-reverse-lunge": [
+    "dumbbell front rack reverse lunge",
+    "front rack reverse lunge dumbbell",
+    "kurzhantel reverse lunge front rack",
+    "front rack ausfallschritt rueckwaerts",
+    "db front rack lunge"
+  ],
+  "legs-cable-lateral-lunge": [
+    "cable lateral lunge",
+    "lateral lunge cable",
+    "cable side lunge",
+    "seitlicher ausfallschritt kabel",
+    "adductor cable lateral lunge"
+  ],
+  "core-plank-to-pushup": [
+    "plank to push up",
+    "plank to pushup",
+    "up down plank",
+    "forearm to high plank",
+    "unterarmstuetz in liegestuetz"
+  ],
+  "legs-dumbbell-suitcase-deadlift": [
+    "dumbbell suitcase deadlift",
+    "suitcase deadlift",
+    "one arm dumbbell deadlift",
+    "einarmiger kurzhantel deadlift",
+    "koffer kreuzheben"
+  ],
+  "chest-reverse-grip-bench-press": [
+    "reverse grip bench press",
+    "reverse-grip bench press",
+    "underhand bench press",
+    "untergriff bankdruecken",
+    "upper chest reverse grip"
+  ],
+  "chest-band-resisted-pushup": [
+    "band resisted push up",
+    "band resisted pushup",
+    "band push up",
+    "pushup mit band",
+    "widerstandsband liegestuetz"
+  ],
+  "back-sternum-pullup": [
+    "sternum pull up",
+    "sternum pullup",
+    "chest to bar pull up",
+    "brust zur stange klimmzug",
+    "high pull up"
+  ],
+  "back-lying-cable-pullover": [
+    "lying cable pullover",
+    "cable pullover lying",
+    "liegender kabel pullover",
+    "cable lat pullover bench",
+    "kabel ueberzug liegend"
+  ],
+  "shoulder-cable-scarecrow": [
+    "cable scarecrow",
+    "scarecrow external rotation",
+    "cable external rotation scarecrow",
+    "kabel scarecrow",
+    "rotatoren scarecrow"
+  ],
+  "shoulder-dumbbell-powell-raise": [
+    "dumbbell powell raise",
+    "powell raise",
+    "powell raise dumbbell",
+    "rear delt powell raise",
+    "kurzhantel powell raise"
+  ],
+  "arms-cable-drag-curl": [
+    "cable drag curl",
+    "drag curl cable",
+    "kabel drag curl",
+    "bizeps drag curl kabel",
+    "cable body drag curl"
+  ],
+  "arms-dumbbell-rolling-triceps-extension": [
+    "dumbbell rolling triceps extension",
+    "rolling triceps extension",
+    "rolling dumbbell extension",
+    "rollende trizepsstreckung",
+    "rolling db triceps"
+  ],
+  "legs-cable-reverse-lunge": [
+    "cable reverse lunge",
+    "reverse lunge cable",
+    "kabel reverse lunge",
+    "rueckwaerts ausfallschritt kabel",
+    "cable step back lunge"
+  ],
+  "legs-dumbbell-cossack-squat": [
+    "dumbbell cossack squat",
+    "cossack squat dumbbell",
+    "goblet cossack squat",
+    "kurzhantel cossack squat",
+    "seitliche tiefe kniebeuge"
+  ],
+  "core-kneeling-band-crunch": [
+    "kneeling band crunch",
+    "band kneeling crunch",
+    "kniender band crunch",
+    "band crunch high anchor",
+    "resistance band crunch"
+  ],
+  "core-hollow-rock": [
+    "hollow rock",
+    "hollow body rock",
+    "hollow rocks",
+    "hollow schaukeln",
+    "bauch hollow rock"
+  ],
+  "chest-hindu-pushup": [
+    "hindu push up",
+    "hindu pushup",
+    "dive bomber push up",
+    "dive bomber liegestuetz",
+    "yoga push up"
+  ],
+  "chest-spiderman-pushup": [
+    "spiderman push up",
+    "spiderman pushup",
+    "push up knee to elbow",
+    "liegestuetz knie ellbogen",
+    "spider pushup"
+  ],
+  "back-commando-pullup": [
+    "commando pull up",
+    "commando pullup",
+    "side to side pull up",
+    "klimmzug seitlich zur stange",
+    "neutral grip alternating pullup"
+  ],
+  "back-single-arm-cable-straight-arm-pulldown": [
+    "single arm straight arm pulldown",
+    "one arm straight arm pulldown",
+    "einarmiger gestreckter latzug",
+    "single arm cable pullover",
+    "lat isolation one arm cable"
+  ],
+  "shoulder-cable-cross-body-rear-delt-fly": [
+    "cross body rear delt fly",
+    "cable cross body rear delt",
+    "rear delt cable fly cross body",
+    "hintere schulter kabel quer",
+    "einarmiger rear delt fly kabel"
+  ],
+  "shoulder-dumbbell-iron-cross": [
+    "dumbbell iron cross",
+    "iron cross raise",
+    "kurzhantel iron cross",
+    "t hold dumbbell raise",
+    "isometric lateral raise"
+  ],
+  "arms-cable-spider-curl": [
+    "cable spider curl",
+    "spider curl cable",
+    "schraegbank cable curl",
+    "kabel spider curl",
+    "chest supported cable curl"
+  ],
+  "arms-bodyweight-triceps-extension": [
+    "bodyweight triceps extension",
+    "triceps extension bodyweight",
+    "bodyweight skull crusher",
+    "eigengewicht trizepsstreckung",
+    "bar triceps extension"
+  ],
+  "legs-cyclist-squat": [
+    "cyclist squat",
+    "heel elevated squat",
+    "heels elevated squat",
+    "slant board squat",
+    "quadrizeps kniebeuge fersen erhoeht"
+  ],
+  "legs-landmine-romanian-deadlift": [
+    "landmine romanian deadlift",
+    "landmine rdl",
+    "landmine hinge",
+    "landmine rumaenisches kreuzheben",
+    "angled barbell rdl"
+  ],
+  "core-cable-pallof-rotation": [
+    "cable pallof rotation",
+    "pallof rotation cable",
+    "standing cable rotation pallof",
+    "anti rotation with rotation",
+    "kabel pallof rotation"
+  ],
+  "core-oblique-v-up": [
+    "oblique v up",
+    "side v up",
+    "side jackknife",
+    "seitlicher v up",
+    "seitliches klappmesser"
+  ],
+  "chest-decline-dumbbell-fly": [
+    "decline dumbbell fly",
+    "decline db fly",
+    "negative bench dumbbell fly",
+    "kurzhantel fly negativbank",
+    "untere brust fly"
+  ],
+  "chest-one-arm-pushup": [
+    "one arm push up",
+    "one arm pushup",
+    "single arm pushup",
+    "einarmige liegestuetz",
+    "einarmige liegestuetze"
+  ],
+  "back-wide-grip-pullup": [
+    "wide grip pull up",
+    "wide grip pullup",
+    "wide overhand pull up",
+    "breiter klimmzug",
+    "breiter obergriff klimmzug"
+  ],
+  "back-kneeling-straight-arm-pulldown": [
+    "kneeling straight arm pulldown",
+    "kneeling cable pullover",
+    "kneeling lat pulldown straight arm",
+    "kniender straight arm pulldown",
+    "kniender kabel pullover"
+  ],
+  "shoulder-dumbbell-around-the-world": [
+    "dumbbell around the world",
+    "around the world raise",
+    "shoulder around the world",
+    "kurzhantel around the world",
+    "schulter kreisheben"
+  ],
+  "shoulder-dumbbell-upright-row": [
+    "dumbbell upright row",
+    "upright row dumbbell",
+    "db upright row",
+    "aufrechtes rudern kurzhantel",
+    "kurzhantel upright row"
+  ],
+  "arms-ez-bar-preacher-curl": [
+    "ez bar preacher curl",
+    "sz preacher curl",
+    "preacher curl ez bar",
+    "sz stange preacher curl",
+    "scott curl sz"
+  ],
+  "arms-cable-incline-curl": [
+    "cable incline curl",
+    "incline cable curl",
+    "low cable incline curl",
+    "schraegbank cable curl",
+    "kabel incline curl"
+  ],
+  "legs-landmine-reverse-lunge": [
+    "landmine reverse lunge",
+    "reverse lunge landmine",
+    "landmine step back lunge",
+    "landmine rueckwaerts ausfallschritt",
+    "angled barbell reverse lunge"
+  ],
+  "legs-heel-elevated-goblet-squat": [
+    "heel elevated goblet squat",
+    "heels elevated goblet squat",
+    "goblet cyclist squat",
+    "goblet squat slant board",
+    "kurzhantel kniebeuge fersen erhoeht"
+  ],
+  "core-reverse-plank": [
+    "reverse plank",
+    "back plank",
+    "rueckwaertiger plank",
+    "reverse plank hold",
+    "posterior plank"
+  ],
+  "neck-prone-neck-extension": [
+    "prone neck extension",
+    "lying neck extension",
+    "bench neck extension",
+    "nackenstreckung bauchlage",
+    "bodyweight neck extension"
+  ],
+  "chest-incline-cable-press": [
+    "incline cable press",
+    "incline cable chest press",
+    "low cable incline press",
+    "schraegbank kabelpresse",
+    "kabel schraegbank druecken"
+  ],
+  "back-underhand-seated-cable-row": [
+    "underhand seated cable row",
+    "supinated seated row",
+    "seated cable row underhand",
+    "sitzendes kabelrudern untergriff",
+    "untergriff kabelrudern"
+  ],
+  "back-band-pullover": [
+    "band pullover",
+    "resistance band pullover",
+    "lying band pullover",
+    "band ueberzug",
+    "lat pullover band"
+  ],
+  "shoulder-half-kneeling-landmine-press": [
+    "half kneeling landmine press",
+    "landmine press half kneeling",
+    "kneeling landmine shoulder press",
+    "halb kniend landmine press",
+    "landmine schulterdruecken kniend"
+  ],
+  "shoulder-band-front-raise": [
+    "band front raise",
+    "resistance band front raise",
+    "front raise band",
+    "frontheben band",
+    "schulter frontheben band"
+  ],
+  "arms-single-arm-dumbbell-preacher-curl": [
+    "single arm dumbbell preacher curl",
+    "one arm preacher curl dumbbell",
+    "single arm scott curl",
+    "einarmiger preacher curl",
+    "einarmiger kurzhantel scott curl"
+  ],
+  "arms-dumbbell-cross-body-triceps-extension": [
+    "dumbbell cross body triceps extension",
+    "cross body dumbbell extension",
+    "lying cross body triceps extension",
+    "kurzhantel cross body trizeps",
+    "diagonale trizepsstreckung"
+  ],
+  "legs-barbell-hip-thrust": [
+    "barbell hip thrust",
+    "hip thrust barbell",
+    "langhantel hip thrust",
+    "glute hip thrust barbell",
+    "barbell glute thrust"
+  ],
+  "legs-dumbbell-lateral-lunge": [
+    "dumbbell lateral lunge",
+    "lateral lunge dumbbell",
+    "side lunge dumbbells",
+    "seitlicher ausfallschritt kurzhantel",
+    "kurzhantel side lunge"
+  ],
+  "legs-single-leg-wall-sit": [
+    "single leg wall sit",
+    "one leg wall sit",
+    "single leg wall squat hold",
+    "einbeiniger wall sit",
+    "wand sit einbeinig"
+  ],
+  "core-long-lever-plank": [
+    "long lever plank",
+    "long lever forearm plank",
+    "extended plank elbows forward",
+    "langer hebel plank",
+    "unterarmstuetz langer hebel"
+  ],
+  "neck-side-lying-neck-lateral-flexion": [
+    "side lying neck lateral flexion",
+    "side lying neck side raise",
+    "lying neck lateral flexion",
+    "seitliche nackenbeugung seitenlage",
+    "side neck raise bodyweight"
+  ],
+  "chest-incline-machine-press": [
+    "incline machine press",
+    "machine incline chest press",
+    "upper chest machine press",
+    "schraegbank maschinenpresse",
+    "maschine obere brust"
+  ],
+  "chest-decline-machine-press": [
+    "decline machine press",
+    "machine decline chest press",
+    "lower chest machine press",
+    "negativbank maschinenpresse",
+    "maschine untere brust"
+  ],
+  "back-neutral-grip-pullup": [
+    "neutral grip pull up",
+    "neutral grip pullup",
+    "parallel grip pull up",
+    "klimmzug neutralgriff",
+    "paralleler klimmzug"
+  ],
+  "back-gorilla-row": [
+    "gorilla row",
+    "dumbbell gorilla row",
+    "alternating dumbbell row from floor",
+    "gorilla rudern",
+    "kurzhantel gorilla row"
+  ],
+  "arms-seated-overhead-dumbbell-triceps-extension": [
+    "seated overhead dumbbell triceps extension",
+    "overhead dumbbell triceps extension seated",
+    "two hand dumbbell triceps extension",
+    "sitzende ueberkopf trizepsstreckung",
+    "kurzhantel ueberkopf trizeps"
+  ],
+  "arms-barbell-reverse-wrist-curl": [
+    "barbell reverse wrist curl",
+    "reverse wrist curl barbell",
+    "forearm extensor curl",
+    "langhantel reverse wrist curl",
+    "unterarmstreckung langhantel"
+  ],
+  "legs-pendulum-squat": [
+    "pendulum squat",
+    "pendulum squat machine",
+    "pendulum machine squat",
+    "pendulum kniebeuge",
+    "pendulum squat maschine"
+  ],
+  "core-v-sit-hold": [
+    "v sit hold",
+    "v hold",
+    "boat hold",
+    "v sit halten",
+    "v sit rumpf halten"
+  ],
+  "core-plank-dumbbell-drag": [
+    "plank dumbbell drag",
+    "plank drag through",
+    "dumbbell plank pull through",
+    "plank kurzhantel ziehen",
+    "anti rotation plank drag"
+  ],
+  "neck-seated-neck-rotation": [
+    "seated neck rotation",
+    "neck rotation seated",
+    "unloaded neck rotation",
+    "nackenrotation sitzend",
+    "kopfrotation sitzend"
+  ],
+  "back-feet-elevated-inverted-row": [
+    "feet elevated inverted row",
+    "inverted row feet elevated",
+    "bodyweight row feet on bench",
+    "inverted row fuesse erhoeht",
+    "rudern unter stange fuesse erhoeht"
+  ],
+  "core-side-plank-crunch": [
+    "side plank crunch",
+    "side plank knee to elbow",
+    "side plank oblique crunch",
+    "seitstuetz crunch",
+    "side plank knie ellbogen"
+  ],
+  "chest-single-arm-dumbbell-fly": [
+    "single arm dumbbell fly",
+    "one arm dumbbell fly",
+    "einarmiger kurzhantel fly",
+    "unilateral dumbbell fly",
+    "single arm chest fly"
+  ],
+  "back-underhand-inverted-row": [
+    "underhand inverted row",
+    "supinated inverted row",
+    "inverted row underhand",
+    "untergriff inverted row",
+    "bodyweight row untergriff"
+  ],
+  "back-chest-supported-cable-row": [
+    "chest supported cable row",
+    "incline bench cable row",
+    "cable row chest supported",
+    "brustgestuetztes kabelrudern",
+    "schraegbank kabelrudern"
+  ],
+  "shoulder-cable-shoulder-press": [
+    "cable shoulder press",
+    "cable overhead press",
+    "kabel schulterdruecken",
+    "shoulder press cable",
+    "standing cable press"
+  ],
+  "shoulder-plate-front-raise": [
+    "plate front raise",
+    "weight plate front raise",
+    "frontheben scheibe",
+    "scheiben frontheben",
+    "plate shoulder raise"
+  ],
+  "arms-lying-cable-biceps-curl": [
+    "lying cable biceps curl",
+    "lying cable curl",
+    "supine cable curl",
+    "liegender kabelcurl",
+    "bizeps curl liegend kabel"
+  ],
+  "legs-leg-press-calf-raise": [
+    "leg press calf raise",
+    "calf raise leg press",
+    "wadenheben beinpresse",
+    "beinpresse wadenheben",
+    "machine calf press"
+  ],
+  "legs-barbell-standing-calf-raise": [
+    "barbell standing calf raise",
+    "standing calf raise barbell",
+    "langhantel wadenheben",
+    "wadenheben langhantel",
+    "barbell calf raise"
+  ],
+  "legs-single-leg-seated-calf-raise": [
+    "single leg seated calf raise",
+    "one leg seated calf raise",
+    "einbeiniges sitzendes wadenheben",
+    "single leg dumbbell calf raise seated",
+    "seated calf raise one leg"
+  ],
+  "core-seated-knee-tuck": [
+    "seated knee tuck",
+    "bench knee tuck",
+    "seated tuck crunch",
+    "sitzender knee tuck",
+    "bank knie tuck"
+  ],
+  "core-tuck-l-sit-hold": [
+    "tuck l sit hold",
+    "tuck l-sit",
+    "parallette tuck hold",
+    "tuck l sit halten",
+    "l sit tuck hold"
+  ],
+  "neck-prone-neck-rotation": [
+    "prone neck rotation",
+    "lying neck rotation",
+    "bench neck rotation",
+    "nackenrotation bauchlage",
+    "kopfrotation bauchlage"
+  ],
+  "shoulder-plate-bus-driver": [
+    "plate bus driver",
+    "weight plate bus driver",
+    "bus driver exercise",
+    "scheibe lenkrad",
+    "shoulder plate rotation"
+  ],
+  "shoulder-band-overhead-press": [
+    "band overhead press",
+    "band shoulder press",
+    "standing band overhead press",
+    "widerstandsband schulterdruecken",
+    "shoulder press resistance band"
+  ],
+  "arms-reverse-preacher-curl": [
+    "reverse preacher curl",
+    "ez bar reverse preacher curl",
+    "overhand preacher curl",
+    "obergriff preacher curl",
+    "reverse scott curl"
+  ],
+  "arms-wrist-roller": [
+    "wrist roller",
+    "forearm wrist roller",
+    "wrist roller exercise",
+    "unterarm roller",
+    "forearm roller"
+  ],
+  "legs-sled-push": [
+    "sled push",
+    "prowler push",
+    "push sled",
+    "weighted sled push",
+    "schlitten schieben"
+  ],
+  "legs-sled-drag": [
+    "backward sled drag",
+    "sled drag",
+    "reverse sled drag",
+    "sled pull backwards",
+    "schlitten rueckwaerts ziehen"
+  ],
+  "legs-barbell-step-up": [
+    "barbell step up",
+    "barbell step-up",
+    "box step up barbell",
+    "langhantel step up",
+    "barbell box step-up"
+  ],
+  "legs-barbell-overhead-squat": [
+    "barbell overhead squat",
+    "overhead squat",
+    "snatch grip overhead squat",
+    "ueberkopfkniebeuge",
+    "langhantel overhead squat"
+  ],
+  "core-hanging-toes-to-bar": [
+    "hanging toes to bar",
+    "toes to bar",
+    "toes-to-bar",
+    "strict toes to bar",
+    "haengendes zehen zur stange"
+  ],
+  "core-captains-chair-straight-leg-raise": [
+    "captains chair straight leg raise",
+    "captain chair straight leg raise",
+    "roman chair straight leg raise",
+    "dip station straight leg raise",
+    "gestrecktes beinheben captain chair"
+  ],
+  "core-crab-toe-touch": [
+    "crab toe touch",
+    "crab reach toe touch",
+    "reverse tabletop toe touch",
+    "crab toe taps",
+    "krabben toe touch"
+  ],
+  "core-stir-the-pot": [
+    "stir the pot",
+    "stability ball stir the pot",
+    "swiss ball plank circles",
+    "plank ball circles",
+    "stability ball plank circles"
+  ],
+  "back-barbell-clean-pull": [
+    "barbell clean pull exercise",
+    "clean pull high pull",
+    "langhantel clean pull",
+    "barbell power pull"
+  ],
+  "core-barbell-rollout": [
+    "barbell rollout exercise",
+    "barbell ab rollout",
+    "langhantel rollout",
+    "kneeling barbell rollout"
+  ],
+  "core-cable-resisted-dead-bug": [
+    "cable resisted dead bug",
+    "cable dead bug exercise",
+    "dead bug cable pullover",
+    "kabelzug dead bug"
+  ],
+  "core-stability-ball-pike": [
+    "stability ball pike exercise",
+    "swiss ball pike",
+    "gym ball pike plank",
+    "stabilitaetsball pike"
+  ],
+  "core-stability-ball-rollout": [
+    "stability ball rollout exercise",
+    "swiss ball rollout",
+    "gym ball rollout abs",
+    "stabilitaetsball rollout"
+  ],
+  "legs-stability-ball-hamstring-curl": [
+    "stability ball hamstring curl exercise",
+    "swiss ball leg curl",
+    "gym ball hamstring curl",
+    "beinbeuger stabilitaetsball"
+  ],
+  "legs-barbell-hack-squat": [
+    "barbell hack squat exercise",
+    "free barbell hack squat",
+    "hack squat with barbell",
+    "langhantel hack squat"
+  ],
+  "legs-dumbbell-thruster": [
+    "dumbbell thruster exercise",
+    "dumbbell squat to press",
+    "kurzhantel thruster",
+    "dumbbell front squat press"
+  ],
+  "legs-barbell-thruster": [
+    "barbell thruster exercise",
+    "barbell squat to press",
+    "langhantel thruster",
+    "front squat to overhead press"
+  ],
+  "shoulder-barbell-push-jerk": [
+    "barbell push jerk exercise",
+    "push jerk technique",
+    "langhantel push jerk",
+    "barbell dip drive overhead"
+  ],
+  "shoulder-prone-i-raise": [
+    "prone i raise exercise",
+    "lying i raise lower traps",
+    "prone i-raise bench",
+    "bauchlage i raise"
+  ],
+  "shoulder-sots-press": [
+    "sots press exercise",
+    "sots press barbell",
+    "press in deep squat",
+    "schulterdruecken tiefe kniebeuge"
+  ],
+  "chest-svend-press": [
+    "svend press exercise",
+    "weight plate svend press",
+    "plate squeeze press chest",
+    "scheiben press brust"
+  ],
+  "back-two-arm-dumbbell-row": [
+    "two arm dumbbell row exercise",
+    "two-arm dumbbell row",
+    "bent over dumbbell row both arms",
+    "beidarmiges kurzhantelrudern"
+  ],
+  "back-dumbbell-shrug": [
+    "dumbbell shrug exercise",
+    "dumbbell shrugs traps",
+    "kurzhantel shrug",
+    "schulterheben kurzhanteln"
+  ],
+  "back-machine-low-row": [
+    "machine low row exercise",
+    "low row machine back",
+    "plate loaded low row",
+    "low row maschine"
+  ],
+  "shoulder-bradford-press": [
+    "bradford press exercise",
+    "barbell bradford press",
+    "front to back shoulder press",
+    "langhantel bradford press"
+  ],
+  "shoulder-barbell-z-press": [
+    "barbell z press exercise",
+    "z-press barbell",
+    "seated floor barbell press",
+    "langhantel z press"
+  ],
+  "legs-single-leg-hamstring-curl-machine": [
+    "single leg hamstring curl machine",
+    "single-leg lying leg curl",
+    "one leg leg curl machine",
+    "einbeiniger beinbeuger maschine"
+  ],
+  "legs-box-jump": [
+    "box jump exercise",
+    "plyometric box jump",
+    "boxsprung",
+    "sprung auf box"
+  ],
+  "legs-band-squat": [
+    "band squat exercise",
+    "resistance band squat",
+    "squat mit widerstandsband",
+    "band kniebeuge"
+  ],
+  "core-cable-reverse-crunch": [
+    "cable reverse crunch exercise",
+    "low cable reverse crunch",
+    "reverse crunch ankle strap cable",
+    "kabel reverse crunch"
+  ],
+  "core-bear-plank-kick-through": [
+    "bear plank kick through exercise",
+    "bear kick through core",
+    "kick through abs exercise",
+    "rotierender bear plank"
+  ],
+  "core-plank-to-side-plank": [
+    "plank to side plank exercise",
+    "forearm plank to side plank",
+    "plank rotation to side plank",
+    "unterarmstuetz zu seitstuetz"
+  ],
+  "core-cable-judo-flip": [
+    "cable judo flip exercise",
+    "judo flip cable abs",
+    "diagonal cable crunch rotation",
+    "kabelzug judo flip"
+  ],
+  "core-cable-seated-twist": [
+    "cable seated twist exercise",
+    "seated cable rotation abs",
+    "sitzende kabelrotation",
+    "cable twist core"
+  ],
+  "core-band-standing-twisting-crunch": [
+    "band standing twisting crunch",
+    "standing band oblique crunch",
+    "diagonal band crunch",
+    "stehender band crunch rotation"
+  ],
+  "core-band-kneeling-twisting-crunch": [
+    "band kneeling twisting crunch",
+    "kneeling band oblique crunch",
+    "kniender band crunch rotation",
+    "diagonal kneeling band crunch"
+  ],
+  "legs-band-pull-through": [
+    "band pull through exercise",
+    "resistance band pull through glutes",
+    "band hip hinge glutes",
+    "band hueftstreckung"
+  ],
+  "legs-barbell-jump-squat": [
+    "barbell jump squat exercise",
+    "weighted jump squat",
+    "langhantel sprungkniebeuge",
+    "explosive barbell squat"
+  ],
+  "legs-cable-standing-hip-extension": [
+    "cable standing hip extension",
+    "standing cable glute extension",
+    "cable hip extension ankle strap",
+    "kabel hueftstreckung stehend"
+  ],
+  "back-band-assisted-pullup": [
+    "band assisted pull up",
+    "band assisted pullup exercise",
+    "pull up with resistance band",
+    "klimmzug mit band"
+  ],
+  "back-band-one-arm-twisting-seated-row": [
+    "band one arm twisting seated row",
+    "one arm band seated row with rotation",
+    "twisting band row",
+    "einarmiges bandrudern rotation"
+  ],
+  "chest-cable-seated-chest-press": [
+    "cable seated chest press",
+    "seated cable chest press",
+    "cable chest press bench",
+    "sitzende kabel brustpresse"
+  ],
+  "shoulder-band-reverse-fly": [
+    "band reverse fly exercise",
+    "bent over band reverse fly",
+    "resistance band rear delt fly",
+    "vorgebeugte band reverse fly"
+  ],
+  "arms-cable-rope-lying-triceps-extension": [
+    "cable rope lying triceps extension",
+    "lying rope triceps extension cable",
+    "rope cable skull crusher",
+    "liegende seil trizepsstreckung"
+  ],
+  "chest-band-one-arm-twisting-chest-press": [
+    "band one arm twisting chest press",
+    "one arm band chest press twist",
+    "einarmiges band brustdruecken rotation",
+    "rotierender band press brust",
+    "resistance band twisting press"
+  ],
+  "shoulder-band-twisting-overhead-press": [
+    "band twisting overhead press",
+    "one arm band overhead press twist",
+    "band schulterdruecken rotation",
+    "rotierendes band overhead press",
+    "band shoulder press twist"
+  ],
+  "back-band-kneeling-one-arm-pulldown": [
+    "band kneeling one arm pulldown",
+    "kneeling band lat pulldown one arm",
+    "kniender einarmiger band latzug",
+    "band one arm pulldown",
+    "latzug band kniend"
+  ],
+  "back-band-shrug": [
+    "band shrug",
+    "resistance band shrug",
+    "schulterheben band",
+    "trapez band shrug",
+    "band traps shrug"
+  ],
+  "legs-band-step-up": [
+    "band step up",
+    "resistance band step up",
+    "step up mit band",
+    "band box step up",
+    "band kasten step up"
+  ],
+  "legs-band-single-leg-split-squat": [
+    "band single leg split squat",
+    "band split squat",
+    "split squat mit band",
+    "resistance band lunge squat",
+    "band ausfallschritt squat"
+  ],
+  "legs-band-bent-over-hip-extension": [
+    "band bent over hip extension",
+    "band hip extension bent over",
+    "vorgebeugte band hueftstreckung",
+    "band glute kickback bent over",
+    "band gesaess hueftstreckung"
+  ],
+  "core-band-vertical-pallof-press": [
+    "band vertical pallof press",
+    "vertical pallof press band",
+    "pallof press vertikal band",
+    "anti rotation band overhead",
+    "vertikale anti rotation band"
+  ],
+  "core-band-bicycle-crunch": [
+    "band bicycle crunch",
+    "resistance band bicycle crunch",
+    "bicycle crunch mit band",
+    "band diagonal crunch",
+    "band fahrrad crunch"
+  ],
+  "core-cable-twist-up-down": [
+    "cable twist up down",
+    "cable high low twist",
+    "kabel rotation hoch tief",
+    "diagonal cable twist",
+    "kabelzug twist diagonal"
+  ],
+  "back-cable-palm-rotational-row": [
+    "cable palm rotational row",
+    "rotational cable row",
+    "kabelrudern handrotation",
+    "einarmiges kabelrudern rotation hand",
+    "cable row palm rotation"
+  ],
+  "chest-cable-decline-one-arm-press": [
+    "cable decline one arm press",
+    "one arm decline cable press",
+    "einarmiges kabel brustdruecken abwaerts",
+    "low chest cable press one arm",
+    "decline cable chest press"
+  ],
+  "core-front-plank-with-twist": [
+    "front plank with twist",
+    "plank with twist",
+    "high plank rotation",
+    "frontstuetz rotation",
+    "plank twist"
+  ],
+  "core-lunge-with-twist": [
+    "lunge with twist",
+    "twisting lunge",
+    "ausfallschritt rotation",
+    "rotierender ausfallschritt",
+    "bodyweight lunge twist"
+  ],
+  "core-hanging-straight-twisting-leg-hip-raise": [
+    "hanging straight twisting leg hip raise",
+    "hanging twisting leg raise",
+    "haengendes beinheben rotation",
+    "oblique hanging leg raise",
+    "twisting hanging leg raise"
+  ],
+  "core-band-alternating-v-up": [
+    "band alternating v up",
+    "alternating v up with band",
+    "band v up diagonal",
+    "v up mit band",
+    "diagonaler band v up"
+  ],
+  "core-band-assisted-wheel-rollout": [
+    "band assisted wheel rollout",
+    "band assisted ab wheel",
+    "ab wheel mit band",
+    "band rollout",
+    "assisted ab wheel rollout"
+  ],
+  "legs-band-squat-row": [
+    "band squat row",
+    "resistance band squat row",
+    "kniebeuge rudern band",
+    "band squat to row",
+    "squat row mit band"
+  ],
+  "back-cable-standing-twist-row-vbar": [
+    "cable standing twist row v bar",
+    "standing cable twist row",
+    "v bar cable twist row",
+    "rotierendes kabelrudern v griff",
+    "standing twist row cable"
+  ],
+  "back-cable-twisting-pull": [
+    "cable twisting pull",
+    "twisting cable pull",
+    "diagonal cable pull back",
+    "rotierender kabelzug ruecken",
+    "cable pull with rotation"
+  ],
+  "back-cable-squat-row-rope": [
+    "cable squat row rope",
+    "squat row with rope cable",
+    "kabel squat row seil",
+    "rope cable squat row",
+    "cable row from squat"
+  ],
+  "legs-dumbbell-contralateral-forward-lunge": [
+    "dumbbell contralateral forward lunge",
+    "contralateral dumbbell lunge",
+    "kurzhantel ausfallschritt gegengleich",
+    "offset dumbbell lunge",
+    "anti rotation dumbbell lunge"
+  ],
+  "shoulder-dumbbell-alternate-side-press": [
+    "dumbbell alternate side press",
+    "alternating dumbbell shoulder press",
+    "abwechselndes kurzhantel schulterdruecken",
+    "alternate side press dumbbell",
+    "alternating overhead press"
+  ],
+  "core-barbell-side-bend": [
+    "barbell side bend",
+    "langhantel seitbeuge",
+    "side bend barbell",
+    "barbell oblique bend",
+    "seitbeuge mit langhantel"
+  ],
+  "arms-band-alternating-biceps-curl": [
+    "band alternating biceps curl",
+    "alternating resistance band curl",
+    "abwechselnder band bizeps curl",
+    "single arm alternating band curl",
+    "band curl alternating arms"
+  ],
+  "back-band-close-grip-pulldown": [
+    "band close grip pulldown",
+    "close grip resistance band lat pulldown",
+    "enger band latzug",
+    "kneeling close grip band pulldown",
+    "resistance band close pulldown"
+  ],
+  "back-dumbbell-palm-rotational-bent-over-row": [
+    "dumbbell palm rotational bent over row",
+    "rotational dumbbell row",
+    "kurzhantel rudern mit handdrehung",
+    "bent over dumbbell row rotation",
+    "palms rotating dumbbell row"
+  ],
+  "chest-dumbbell-decline-twist-fly": [
+    "dumbbell decline twist fly",
+    "decline dumbbell fly twist",
+    "negative bank fly mit drehung",
+    "decline fly wrist rotation",
+    "twisting dumbbell chest fly"
+  ],
+  "core-band-jack-knife-sit-up": [
+    "band jack knife sit up",
+    "resistance band jackknife sit up",
+    "band klappmesser sit up",
+    "band assisted v sit up",
+    "band jackknife abs"
+  ],
+  "core-barbell-standing-twist": [
+    "barbell standing twist",
+    "standing barbell trunk rotation",
+    "langhantel rumpfdrehung stehend",
+    "barbell oblique twist",
+    "standing twist with barbell"
+  ],
+  "core-cable-russian-twists-on-stability-ball": [
+    "cable russian twists on stability ball",
+    "stability ball cable russian twist",
+    "kabel russian twist auf gymnastikball",
+    "swiss ball cable torso rotation",
+    "cable oblique twist stability ball"
+  ],
+  "core-twisted-leg-raise": [
+    "twisted leg raise",
+    "lying leg raise with twist",
+    "beinheben mit drehung",
+    "oblique leg raise twist",
+    "hip twist leg raise"
+  ],
+  "legs-band-lying-hip-internal-rotation": [
+    "band lying hip internal rotation",
+    "resistance band hip internal rotation lying",
+    "band huefte innenrotation liegend",
+    "lying hip rotation band",
+    "hip internal rotation with band"
+  ],
+  "legs-band-stiff-leg-deadlift": [
+    "band stiff leg deadlift",
+    "resistance band stiff leg deadlift",
+    "band stiff leg kreuzheben",
+    "band straight leg deadlift",
+    "resistance band hamstring deadlift"
+  ],
+  "legs-smith-hack-squat": [
+    "smith hack squat",
+    "smith machine hack squat",
+    "smith machine hackenschmidt knieebeuge",
+    "guided smith squat hack",
+    "smith machine quad squat"
+  ],
+  "shoulder-cable-alternate-shoulder-press": [
+    "cable alternate shoulder press",
+    "alternating cable shoulder press",
+    "abwechselndes kabel schulterdruecken",
+    "single arm alternating cable press",
+    "cable overhead press alternating"
+  ]
 }

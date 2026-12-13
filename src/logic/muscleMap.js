@@ -16,8 +16,8 @@ export const SUBMUSCLE_OPTIONS = [
   { id: 'chest-lower', label: 'Untere Brust', muscle: 'Brust', bodyParts: ['chest'] },
 
   { id: 'lats', label: 'Lats', muscle: 'Ruecken', bodyParts: ['upper-back'] },
-  { id: 'upper-back', label: 'Oberer Ruecken', muscle: 'Ruecken', bodyParts: ['upper-back'] },
-  { id: 'lower-back', label: 'Unterer Ruecken', muscle: 'Ruecken', bodyParts: ['lower-back'] },
+  { id: 'upper-back', label: 'Oberer Rücken', muscle: 'Ruecken', bodyParts: ['upper-back'] },
+  { id: 'lower-back', label: 'Unterer Rücken', muscle: 'Ruecken', bodyParts: ['lower-back'] },
   { id: 'traps', label: 'Trapez', muscle: 'Ruecken', bodyParts: ['trapezius'] },
 
   { id: 'delts-front', label: 'Vordere Schulter', muscle: 'Schulter', bodyParts: ['deltoids'] },
@@ -34,7 +34,7 @@ export const SUBMUSCLE_OPTIONS = [
 
   { id: 'quadriceps', label: 'Quadrizeps', muscle: 'Beine', bodyParts: ['quadriceps'] },
   { id: 'hamstrings', label: 'Beinbeuger', muscle: 'Beine', bodyParts: ['hamstring'] },
-  { id: 'glutes', label: 'Gesaess', muscle: 'Beine', bodyParts: ['gluteal'] },
+  { id: 'glutes', label: 'Gesäß', muscle: 'Beine', bodyParts: ['gluteal'] },
   { id: 'adductors', label: 'Adduktoren', muscle: 'Beine', bodyParts: ['adductors'] },
   { id: 'calves', label: 'Waden', muscle: 'Beine', bodyParts: ['calves'] },
   { id: 'tibialis', label: 'Schienbeinmuskel', muscle: 'Beine', bodyParts: ['tibialis'] },
